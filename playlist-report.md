@@ -1,22 +1,21 @@
-# IPTV Playlist Update Report
+# IPTV Playlist Report
 
-Total kandidat: 1030
-Total entri playlist: 747
-Channel Indonesia unik: 101
-Channel Indonesia sebelumnya: 58
+- Total entries: 2659
+- Unique channels: 2477
+- Indonesian channels: 257
+- Entries with logo metadata: 1926
 
-## Status pemeriksaan
+## Stream checks
 
-- OK: 580
-- Geo-blocked: 49
-- Belum terverifikasi: 118
+- OK: 1631
+- Geo restricted: 303
+- Unknown / temporary failure: 725
 
-## Logo
+## Source errors
 
-- Memiliki metadata logo: 73
-- Tanpa metadata logo: 674
+- None
 
-## Distribusi kategori
+## Category counts
 
 - ASEAN - Brunei: 2
 - ASEAN - Filipina: 12
@@ -26,26 +25,51 @@ Channel Indonesia sebelumnya: 58
 - ASEAN - Myanmar: 17
 - ASEAN - Singapura: 13
 - ASEAN - Thailand: 82
-- ASEAN - Vietnam: 101
-- Anime Jepang: 5
-- Film Gratis: 73
+- ASEAN - Vietnam: 99
+- Animation & Kids: 42
+- Anime Jepang: 4
+- Business & Economy: 12
+- Education & Documentary: 37
+- Entertainment: 73
+- Film Gratis: 45
+- Free Movies: 38
+- Free TV Series: 12
 - Indonesia - Daerah & Lokal: 92
-- Indonesia - Nasional: 27
-- Internasional - Berita: 110
-- Internasional - Edukasi & Dokumenter: 11
-- Internasional - Flora & Fauna: 18
-- Internasional - Hiburan: 70
+- Indonesia - Nasional: 34
+- Indonesia - Regional: 149
+- Internasional - Berita: 74
+- Internasional - Edukasi & Dokumenter: 6
+- Internasional - Flora & Fauna: 16
+- Internasional - Hiburan: 52
 - Internasional - Kartun & Anak: 20
-- Internasional - Sains & Teknologi: 13
-- Internasional - Sejarah: 26
-- Serial TV Gratis: 7
+- Internasional - Sains & Teknologi: 12
+- Internasional - Sejarah: 23
+- International - News: 134
+- Japanese Anime: 14
+- Nature, Wildlife & Environment: 28
+- Other - Classic: 3
+- Other - Culture: 21
+- Other - Family: 4
+- Other - Free TV: 944
+- Other - General: 321
+- Other - Legislative: 12
+- Other - Lifestyle: 12
+- Other - Music: 43
+- Other - Outdoor: 2
+- Other - Religious: 27
+- Other - Shop: 10
+- Other - Weather: 6
+- Science & Technology: 1
+- Serial TV Gratis: 6
+- Sports: 57
 
-## Catatan
+## Interpretation
 
-- OK berarti pemeriksaan teknis berhasil, bukan jaminan uptime.
-- Geo-blocked berarti akses ditolak berdasarkan respons HTTP.
-- Unknown berarti stream belum dapat diverifikasi.
-- Logo hanya memakai metadata sumber yang tersedia.
-- Subtitle Indonesia tidak diklaim tanpa metadata subtitle yang valid.
-- Kategori film, serial, dan anime didasarkan pada nama channel.
-- Status gratis dan legalitas tetap perlu diverifikasi pada penyedia resmi.
+- OK means a media response or HLS segment was detected.
+- Geo means access was denied with HTTP 403 or 451.
+- Unknown means playback could not be conclusively tested.
+- Logo is optional and does not affect channel selection.
+- A successful probe does not guarantee continuous playback.
+- Subtitle availability is not inferred from audio language.
+- Category labels do not guarantee the channel is currently airing that content.
+- Geo testing from GitHub Actions does not represent Indonesian access.
