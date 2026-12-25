@@ -33,18 +33,39 @@ jobs:
           LOCAL = {"id": "Indonesia", "my": "Malaysia", "sg": "Singapura", "th": "Thailand",
                    "ph": "Filipina", "vn": "Vietnam", "bn": "Brunei", "kh": "Kamboja",
                    "la": "Laos", "mm": "Myanmar", "tl": "Timor-Leste"}
-          INTL_FILES = ["us", "uk", "qa", "de", "fr", "jp", "kr", "tr", "cn"]
-          # Internasional: hanya siaran gratis. Nama dicocokkan di AWAL nama channel.
+          INTL_FILES = ["us", "uk", "au", "qa", "de", "fr", "jp", "kr", "tr", "cn",
+                        # layanan gratis beriklan (FAST), mayoritas berbahasa Inggris
+                        "us_pluto", "us_samsung", "us_xumo", "us_plex", "us_stirr", "us_abcnews",
+                        "uk_samsung", "uk_pluto", "uk_rakuten"]
+          # Nama dicocokkan di AWAL nama channel.
           INTL = {
-              "Berita": ["Al Jazeera", "DW English", "France 24", "Euronews", "TRT World",
-                         "Bloomberg", "ABC News Live", "CBS News", "NBC News NOW", "Sky News",
-                         "NHK World", "Arirang", "CGTN", "CNA"],
-              "Dokumenter": ["CGTN Documentary", "DW Deutsch", "NASA", "Love Nature",
-                             "Real Wild", "Wild Earth", "Docurama", "PBS Nature"],
-              "Hiburan": ["Red Bull TV", "FashionTV", "Tastemade", "FailArmy", "MTV Biggest Pop"],
-              "Kartun & Anak": ["PBS Kids", "Toon Goggles", "Kartoon Channel", "Pocket.watch",
-                                "BabyFirst", "Ryan and Friends"],
+              "Internasional - Berita": ["Al Jazeera English", "DW English", "France 24 English",
+                  "Euronews English", "TRT World", "Bloomberg TV", "Bloomberg Originals", "ABC News",
+                  "BBC News", "CBS News", "NBC News NOW", "Sky News", "NHK World", "Arirang",
+                  "CGTN", "CNA"],
+              "Internasional - Pengetahuan": ["BBC Earth", "PBS Nature", "PBS America",
+                  "PBS Antiques Roadshow", "Love Nature", "Real Wild", "Wild Planet", "Wild Earth",
+                  "Earth Touch", "Evolution Earth", "NatureTime", "Adventure Earth", "Naturescape",
+                  "Brave Wilderness", "History Hit", "History Hunters", "True History", "Autentic",
+                  "Curiosity Now", "Pluto TV History", "Pluto TV Science", "Modern Marvels",
+                  "Docu Vision", "Documentary+", "Docurama", "The Explorers", "4K Travel",
+                  "INTRAVEL", "INWILD", "Travel Escapes", "CGTN Documentary", "Al Jazeera Documentary",
+                  "Al Jazeera Mubasher", "NASA", "TED"],
+              "Internasional - Hiburan": ["BBC Comedy", "BBC Food", "BBC Home", "BBC Top Gear",
+                  "Top Gear", "Tastemade", "Foodxp", "Travelxp", "FailArmy", "People are Awesome",
+                  "Red Bull TV", "FashionTV", "Challenge Accepted", "Antiques Roadshow"],
+              "Internasional - Kartun & Anak": ["PBS Kids", "Toon Goggles", "Kartoon Channel",
+                  "Pocket.watch", "BabyFirst", "Ryan and Friends", "Mr Bean Animated", "HappyKids",
+                  "Moonbug", "Kidoodle"],
           }
+          NASIONAL = re.compile(r"(TVRI|TVRI Nasional|TVRI World|RCTI|SCTV|Indosiar|ANTV|GTV|MNCTV|"
+              r"iNews|Trans ?TV|Trans ?7|tvOne|Metro ?TV|Kompas ?TV|RTV|Rajawali TV|NET|MDTV|Moji|"
+              r"Mentari TV|BTV|DAAI TV|Magna Channel|BeritaSatu|CNN Indonesia|CNBC Indonesia|"
+              r"CNA Indonesia|Indonesiana\.TV)( HD)?", re.I)
+          # Bahasa lain, serta sumber yang tidak resmi atau menampilkan "not available in region".
+          LAIN = re.compile(r"Arabic|Arabia|Espa|Latin|Latino|Brasil|Brazil|Deutsch|Fran[cç]ais|"
+                            r"T[uü]rk|Czech|Hungary|Romania|Polska|Italia|Explora|Animales|Motores", re.I)
+          URL_BURUK = ("7782e205e72f43aeb4a48ec97f66ebbe", "freem3u", "tangotv", "malingtv")
           # Channel berbayar: dibuang walau ada di sumber (restream tanpa izin).
           BLOCK = re.compile(r"\b(HBO|Cinemax|Disney|Cartoon Network|Nickelodeon|Nick Jr|"
                              r"Discovery|Nat Geo|National Geographic|ESPN|beIN|Fox Sports|"
@@ -112,12 +133,16 @@ jobs:
                       continue
                   for ch in parse(text):
                       name = clean(ch["name"])
-                      if BLOCK.search(name):
+                      if BLOCK.search(name) or any(x in ch["url"] for x in URL_BURUK):
                           continue
                       local = LOCAL.get(code) or (ch.get("grp") if ch.get("grp") in LOCAL.values() else None)
                       if local:
-                          group = local
+                          group = f"ASEAN - {local}"
+                          if local == "Indonesia":
+                              group = "Indonesia - Nasional" if NASIONAL.fullmatch(name) else "Indonesia - Daerah & Lokal"
                       else:
+                          if LAIN.search(name) or "[Geo-blocked]" in ch["name"]:
+                              continue
                           hits = [(len(w), g) for g, words in INTL.items() for w in words
                                   if re.match(re.escape(w) + r"\b", name, re.I)]
                           if not hits:
@@ -133,21 +158,26 @@ jobs:
               best = {}
               for (group, key, ch), status in zip(cands, results):
                   # Indonesia yang geo-block tetap disimpan: server GitHub ada di luar negeri.
-                  geo_id = group == "Indonesia" and status == "geo"
+                  geo_id = group.startswith("Indonesia") and status == "geo"
                   if status != "ok" and not geo_id:
                       continue
                   rank = 0 if status == "ok" else 1
                   if key not in best or rank < best[key][0]:  # link cadangan pertama yang hidup
-                      best[key] = (rank, "Indonesia (belum terverifikasi)" if geo_id else group, ch)
+                      best[key] = (rank, group, ch)
               if len(best) < MIN_CHANNELS:
                   sys.exit(f"Hanya {len(best)} channel lolos; playlist lama dipertahankan.")
-              order = ["Indonesia", "Indonesia (belum terverifikasi)"] + list(LOCAL.values())[1:] + list(INTL)
+              order = (["Indonesia - Nasional", "Indonesia - Daerah & Lokal"]
+                       + [f"ASEAN - {n}" for n in list(LOCAL.values())[1:]] + list(INTL))
               out = ["#EXTM3U"]
               for _, group, ch in sorted(best.values(), key=lambda b: (order.index(b[1]), b[2]["name"])):
                   out.append(f'#EXTINF:-1 tvg-id="{ch["id"]}" group-title="{group}",{clean(ch["name"])}')
                   for k, v in ch["headers"].items():
                       out.append(f"#EXTVLCOPT:http-{'referrer' if k == 'Referer' else 'user-agent'}={v}")
                   out.append(ch["url"])
+                  if group == "Indonesia - Nasional" and ch["headers"]:  # cadangan utk TiviMate/OTT Navigator
+                      pipa = "&".join(f"{k}={v}" for k, v in ch["headers"].items())
+                      out.append(f'#EXTINF:-1 tvg-id="{ch["id"]}" group-title="{group}",{clean(ch["name"])} (alt)')
+                      out.append(f'{ch["url"]}|{pipa}')
               with open("playlist.m3u", "w", encoding="utf-8") as f:
                   f.write("\n".join(out) + "\n")
               print(f"{len(best)} channel dari {len(cands)} kandidat")
