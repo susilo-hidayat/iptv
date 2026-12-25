@@ -19,7 +19,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 90
     steps:
       - name: Checkout repository
         uses: actions/checkout@v6
@@ -53,8 +53,8 @@ jobs:
           OUT = 'playlist.m3u'
           REPORT = 'playlist-report.json'
           TIMEOUT = (8, 14)
-          MAX_CANDIDATES = 5
-          MAX_WORKERS = 18
+          MAX_CANDIDATES = 4
+          MAX_WORKERS = 40
           TEST_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36'
 
           # Reputasi dan fokus editorial: hanya channel/brand yang dikenali secara eksplisit.
@@ -144,6 +144,43 @@ jobs:
           MIN_NATIONAL = 5
           RETENTION = 0.80
 
+          # Selain daftar nama di atas, kategori berikut diisi otomatis dari metadata iptv-org
+          # (hanya siaran berbahasa Inggris/Indonesia).
+          AUTO_CATEGORIES = [
+              ('Science & Technology', {'science'}, r'\b(science|space|nasa|tech|technology|engineering)\b'),
+              ('Japanese Anime', set(), r'\b(anime|retrocrush)\b'),
+              ('Kids & Family', {'kids'}, None),
+              ('Documentary & Knowledge', {'documentary'}, None),
+              ('Free Movies', {'movies'}, None),
+              ('Free TV Series', {'series'}, None),
+              ('Entertainment', {'entertainment'}, None),
+          ]
+          LANGUAGES = {'eng', 'ind'}
+          MAX_PER_CATEGORY = 80   # batas channel per kategori otomatis
+          MAX_PER_NETWORK = 6     # batas per jaringan per kategori, mis. Pluto TV
+          BLOCKED_NAMES = ['30A Loomered TV']  # tambahkan nama channel yang ingin dibuang
+
+          # Sumber di luar iptv-org. Hapus satu baris untuk mematikan sumber itu.
+          RAW = 'https://raw.githubusercontent.com'
+          FAST = f'{RAW}/BuddyChewChew/app-m3u-generator/main/playlists'
+          EXTRA_SOURCES = {
+              'free-tv': f'{RAW}/Free-TV/IPTV/master/playlist.m3u8',
+              'samsung-us': f'{FAST}/samsungtvplus_us.m3u',
+              'samsung-gb': f'{FAST}/samsungtvplus_gb.m3u',
+              'roku': f'{FAST}/roku_all.m3u',
+          }
+          GROUP_MAP = {
+              'documentary': ['Nature, History & Science', 'Documentaries', 'Documentary', 'Nature',
+                              'Animals', 'Educational', 'Environment'],
+              'movies': ['Movies'],
+              'series': ['TV Series', 'Action & Drama', 'Western & Classic TV', 'Crime',
+                         'Sci-Fi & Horror', 'Comedy'],
+              'kids': ['Kids'],
+              'entertainment': ['Entertainment', 'Reality TV', 'Reality', 'Home & Food', 'Food & Travel',
+                                'Lifestyle & Pop Culture', 'Game Shows', 'TV & Entertainment',
+                                'Anime & Gaming', 'Anime'],
+          }
+
           RADIO_RE = re.compile(r'\b(radio|fm\s*\d|am\s*\d|audio only)\b', re.I)
           BAD_NAME_RE = re.compile(r'\b(test|backup|backup\s*\d+|demo|sample|promo)\b', re.I)
 
@@ -156,6 +193,67 @@ jobs:
               r = requests.get(url, timeout=TIMEOUT, headers={'User-Agent': TEST_UA})
               r.raise_for_status()
               return r.json()
+
+          def get_text(url):
+              r = requests.get(url, timeout=TIMEOUT, headers={'User-Agent': TEST_UA})
+              r.raise_for_status()
+              return r.content.decode('utf-8-sig', 'replace')
+
+          def add_extra_sources(channels, streams, failures):
+              """Gabungkan sumber tambahan: nama sama = link cadangan, nama baru = channel baru."""
+              by_name = defaultdict(list)
+              for c in channels:
+                  by_name[norm(c.get('name'))].append(c)
+              feeds, counts = [], Counter()
+              categories = {g: cat for cat, groups in GROUP_MAP.items() for g in groups}
+              for source, url in EXTRA_SOURCES.items():
+                  try:
+                      lines = get_text(url).splitlines()
+                  except requests.RequestException as e:
+                      failures[source] = type(e).__name__
+                      continue
+                  info, options = None, {}
+                  for line in map(str.strip, lines):
+                      if line.startswith('#EXTINF'):
+                          info, options = line, {}
+                      elif line.startswith('#EXTVLCOPT:'):
+                          key, _, value = line[11:].partition('=')
+                          options[key.lower()] = value
+                      elif info and line.startswith('http'):
+                          title = info.rsplit('",', 1)[-1]
+                          group = (re.findall(r'group-title="([^"]*)"', info) or [''])[0]
+                          name = re.sub(r'[^\x20-\x7e]|\[.*?\]|\(\d+[pi]\)', '', title).strip()
+                          info = None
+                          found = by_name.get(norm(name), [])
+                          if source == 'free-tv':
+                              # hanya link cadangan; channel Indonesia dicocokkan ke channel ID
+                              country = {'Indonesia': 'ID', 'Malaysia': 'MY', 'Singapore': 'SG'}.get(group)
+                              found = [c for c in found if c.get('country') == country] if country else found
+                              if len(found) != 1:
+                                  continue
+                              target = found[0]
+                          else:
+                              if not name or group not in categories:
+                                  continue
+                              preferred = [c for c in found if c.get('country') in ('US', 'UK')]
+                              if preferred or len(found) == 1:
+                                  target = (preferred or found)[0]
+                              else:
+                                  target = {'id': f'{norm(name)}.fast', 'name': name, 'country': 'INT',
+                                            'alt_names': [], 'categories': [categories[group]]}
+                                  channels.append(target)
+                                  by_name[norm(name)].append(target)
+                          # Free-TV multibahasa: pakai bahasa asli channel, jangan dianggap Inggris
+                          feed = None if source == 'free-tv' else f'extra-{source}'
+                          if feed:
+                              feeds.append({'channel': target['id'], 'id': feed, 'languages': ['eng']})
+                          streams.append({'channel': target['id'], 'feed': feed, 'url': line,
+                                          'referrer': options.get('http-referrer'),
+                                          'user_agent': options.get('http-user-agent'),
+                                          'labels': ['Geo-blocked'] if '\u24bc' in title else []})
+                          counts[source] += 1
+              print('Sumber tambahan:', dict(counts), 'gagal:', failures)
+              return feeds
 
           def exact_alias_match(channel, aliases, use_alt=True):
               candidates = [channel.get('name', ''), channel.get('id', '').rsplit('.', 1)[0]]
@@ -191,7 +289,25 @@ jobs:
                   return indonesia_category(ch)
               if country in ('MY', 'SG'):
                   return 'Malaysia' if country == 'MY' else 'Singapore'
-              return intl_category(ch)
+              return intl_category(ch) or auto_category(ch)
+
+          def auto_category(ch):
+              categories = set(ch.get('categories') or [])
+              for group, wanted, pattern in AUTO_CATEGORIES:
+                  named = bool(pattern and re.search(pattern, ch.get('name') or '', re.I))
+                  # nama saja tidak cukup untuk Science (mis. Deep Space Nine adalah serial fiksi)
+                  if group == 'Science & Technology':
+                      named = named and 'documentary' in categories
+                  if categories & wanted or named:
+                      return group
+              return None
+
+          def network_of(ch):
+              name = ch.get('name') or ''
+              for brand in ('Pluto', 'Plex', 'Rakuten', 'Samsung', 'Xumo', 'FilmRise'):
+                  if brand.lower() in f"{ch.get('network') or ''} {name}".lower():
+                      return brand
+              return ch.get('network')
 
           def make_headers(stream):
               headers = {'User-Agent': stream.get('user_agent') or TEST_UA}
@@ -289,11 +405,19 @@ jobs:
           def main():
               channels = get_json(f'{API}/channels.json')
               streams = get_json(f'{API}/streams.json')
+              source_failures = {}
+              extra_feeds = add_extra_sources(channels, streams, source_failures)
               by_id = defaultdict(list)
               for s in streams:
                   cid = s.get('channel')
                   if cid and s.get('url'):
                       by_id[cid].append(s)
+
+              feed_languages = {(f.get('channel'), f.get('id')): set(f.get('languages') or [])
+                                for f in get_json(f'{API}/feeds.json') + extra_feeds}
+              main_languages = defaultdict(set)
+              for (cid, _), langs in feed_languages.items():
+                  main_languages[cid] |= langs
 
               selected = {}
               excluded = Counter()
@@ -301,7 +425,7 @@ jobs:
 
               for cid, ch in channel_by_id.items():
                   country = ch.get('country')
-                  if country not in ('ID', 'MY', 'SG') and not intl_category(ch):
+                  if country not in ('ID', 'MY', 'SG') and not choose_category(ch):
                       excluded['not_curated_international'] += 1
                       continue
                   if ch.get('is_nsfw') or ch.get('closed') or ch.get('replaced_by'):
@@ -334,8 +458,14 @@ jobs:
                           continue
                       usable.append(s)
                   usable.sort(key=quality_score, reverse=True)
+                  if country not in ('ID', 'MY', 'SG') and not intl_category(ch):
+                      usable = [s for s in usable if LANGUAGES &
+                                (feed_languages.get((cid, s.get('feed'))) or main_languages[cid])]
+                  if norm(name) in {norm(x) for x in BLOCKED_NAMES}:
+                      excluded['blocked_by_user'] += 1
+                      continue
                   if not usable:
-                      excluded['all_candidates_geo_labelled'] += 1
+                      excluded['geo_labelled_or_other_language'] += 1
                       continue
                   selected[cid] = (ch, category, usable[:MAX_CANDIDATES])
 
@@ -391,6 +521,24 @@ jobs:
                   deduped[item['id']] = item
                   seen_names.add(key)
               entries = list(deduped.values())
+
+              def rank(item):
+                  ch = channel_by_id[item['id']]
+                  return (intl_category(ch) is None, network_of(ch) == 'Pluto',
+                          -quality_score(item), item['name'].lower())
+
+              kept, per_category, per_network = [], Counter(), Counter()
+              for item in sorted(entries, key=rank):
+                  ch = channel_by_id[item['id']]
+                  group, network = item['category'], network_of(ch)
+                  if ch.get('country') not in ('ID', 'MY', 'SG') and group in {a[0] for a in AUTO_CATEGORIES}:
+                      if per_category[group] >= MAX_PER_CATEGORY or (network and per_network[group, network] >= MAX_PER_NETWORK):
+                          excluded['over_limit'] += 1
+                          continue
+                      per_category[group] += 1
+                      per_network[group, network] += 1
+                  kept.append(item)
+              entries = kept
 
               # Urutan kategori stabil dan satu channel hanya punya satu group-title.
               category_order = [
@@ -448,6 +596,7 @@ jobs:
                   'by_category': dict(Counter(x['category'] for x in entries)),
                   'by_country': dict(Counter(x['country'] for x in entries)),
                   'excluded': dict(excluded),
+                  'source_failures': source_failures,
                   'national_not_published': not_published,
                   'failed_stream_tests': dict(failed),
                   'validation_note': 'Tests ran from GitHub-hosted runner, not from Indonesia. A passing probe confirms playlist/segment access at test time, not guaranteed zero buffering.'
