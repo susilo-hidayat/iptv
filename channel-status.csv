@@ -1,0 +1,748 @@
+name,group,status,source,tvg_id,logo,url
+BTV,Indonesia - Nasional,ok,id,BTV.id,,https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8
+BeritaSatu,Indonesia - Nasional,unknown,id,BeritaSatu.id,,https://xtdslboppkkv-pull.bpmedialive.com/live/beritasatu/abr.m3u8
+BeritaSatu,Indonesia - Nasional,unknown,freetv,BeritaSatu.am,,https://b1news.beritasatumedia.com/Beritasatu/B1News_1280x720.m3u8
+CNBC Indonesia,Indonesia - Nasional,unknown,id,CNBCIndonesia.id,,https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8
+CNBC Indonesia,Indonesia - Nasional,unknown,freetv,CNBCIndonesia.am,,https://live.cnbcindonesia.com/livecnbc/smil:cnbctv.smil/chunklist.m3u8
+CNN Indonesia,Indonesia - Nasional,unknown,id,CNNIndonesia.id,,https://video.detik.com/livecnn/smil:cnntv/chunklist_w268557525_b384000_sleng.m3u8
+CNN Indonesia,Indonesia - Nasional,unknown,freetv,CNNIndonesia.am,,http://live.cnnindonesia.com/livecnn/smil:cnntv.smil/playlist.m3u8
+DAAI TV,Indonesia - Nasional,ok,id,DAAITV.id,,https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
+GTV HD,Indonesia - Nasional,geo,id,GTV.id,,https://linier-gtv.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8
+GTV HD,Indonesia - Nasional,unknown,id,GTV.id,,http://202.150.172.59/GTVHD/index.m3u8
+Indonesiana.TV,Indonesia - Nasional,ok,id,IndonesianaTV.id,,https://tvstreamcast.com/indonesiana.m3u8
+Indosiar HD,Indonesia - Nasional,unknown,id,Indosiar.id,,http://202.150.172.59/Indosiar/index.m3u8
+MDTV,Indonesia - Nasional,ok,id,MDTV.id,,https://op-flashcon-digdayahd-1.dens.tv/h/h223/index.m3u8
+Magna Channel,Indonesia - Nasional,ok,id,MagnaChannel.id,,https://edge.medcom.id/live-edge/smil:magna.smil/playlist.m3u8
+Magna Channel,Indonesia - Nasional,unknown,id,MagnaChannel.id,,http://202.150.172.59/MagnaChannel/index.m3u8
+Moji,Indonesia - Nasional,ok,id,Moji.id,,https://op-flashcon-digdayahd-1.dens.tv/h/h207/01.m3u8
+RCTI HD,Indonesia - Nasional,ok,id,RCTI.id,,https://rplus.inisemar.my.id/rcti.m3u8
+RCTI HD,Indonesia - Nasional,unknown,id,RCTI.id,,http://202.150.172.59/RCTIHD/index.m3u8
+Rajawali TV,Indonesia - Nasional,ok,id,,,https://rtvstream.rtv.co.id:4555/hls/rtv.m3u8
+Rajawali TV,Indonesia - Nasional,unknown,id,,,http://202.150.172.59/RajawaliTV/index.m3u8
+Rajawali TV,Indonesia - Nasional,unknown,id,,,http://175.158.57.130:8888/stream/channelid/412436804
+SCTV,Indonesia - Nasional,unknown,id,SCTV.id,,http://202.150.172.59/SCTV/tracks-v1a1/mono.m3u8
+TVRI,Indonesia - Nasional,ok,id,TVRI.id,,https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8
+TVRI World,Indonesia - Nasional,ok,id,TVRIWorld.id,,https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8
+Trans TV HD,Indonesia - Nasional,unknown,id,TransTV.id,,https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8
+Trans7 HD,Indonesia - Nasional,unknown,id,Trans7.id,,https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8
+tvOne HD,Indonesia - Nasional,ok,id,tvOne.id,,https://op-group1-densxvisionhd-1.dens.tv/h/h40/01.m3u8
+AFBTV Kupang,Indonesia - Daerah & Lokal,unknown,id,AFBTVKupang.id,,https://afbtv.siar.us/live/afbtv.m3u8
+AKTV,Indonesia - Daerah & Lokal,ok,id,AKTV.id,,https://akativi.siar.us/live/akativi.m3u8
+Ahsan TV,Indonesia - Daerah & Lokal,ok,id,AhsanTV.id,,https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8
+Al-Bahjah TV,Indonesia - Daerah & Lokal,ok,id,AlBahjahTV.id,,http://202.150.161.117:8000/play/AlBahjahTV
+Al-Iman TV,Indonesia - Daerah & Lokal,unknown,id,AlImanTV.id,,https://tv.aliman.id/aliman/live.m3u8
+Alwafa Tarim TV (Am Media),Indonesia - Daerah & Lokal,ok,id,AlWafaTarim.id,,https://ammedia.siar.us/ammedia/live/playlist.m3u8
+Ashiil TV,Indonesia - Daerah & Lokal,ok,id,AshiilTV.id,,https://5bf7b725107e5.streamlock.net/ashiiltv/ashiiltv/playlist.m3u8
+Ashiil TV,Indonesia - Daerah & Lokal,unknown,id,AshiilTV.id,,https://wahyu1ptv.pages.dev/AshiilTV-HD.m3u8
+Atambua TV,Indonesia - Daerah & Lokal,unknown,id,AtambuaTV.id,,http://122.248.43.242:1935/ATAMBUATV/_definst_/myStream/playlist.m3u8
+BN Channel,Indonesia - Daerah & Lokal,unknown,id,BNChannel.id,,https://flv.intechmedia.net/live/ch112.m3u8
+BN Channel,Indonesia - Daerah & Lokal,unknown,id,BNChannel.id,,http://175.158.57.130:8888/stream/channelid/1402218159
+BRTV,Indonesia - Daerah & Lokal,ok,id,BRTV.id,,https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8
+Balikpapan TV,Indonesia - Daerah & Lokal,unknown,id,BalikpapanTV.id,,http://122.248.43.242:1935/BALIKPAPANTV/_definst_/myStream/playlist.m3u8
+Bandung TV,Indonesia - Daerah & Lokal,ok,id,BandungTV.id,,http://202.150.153.254:65500/bandungtvWEBSITE.m3u8
+Banjar TV,Indonesia - Daerah & Lokal,ok,id,BanjarTV.id,,https://banjartv.siar.us/banjartv/live/playlist.m3u8
+Banten TV,Indonesia - Daerah & Lokal,ok,id,BantenTV.id,,https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8
+Banyumas TV,Indonesia - Daerah & Lokal,ok,id,BMSTV.id,,https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8
+Batam TV,Indonesia - Daerah & Lokal,unknown,id,BatamTV.id,,http://122.248.43.242:1935/BATAMTV/_definst_/myStream/playlist.m3u8
+Biznet Adventure,Indonesia - Daerah & Lokal,unknown,id,BiznetAdventure.id,,http://livestream.biznetvideo.net/biznet_adventure/smil:adventure.smil/playlist.m3u8
+Biznet Kids,Indonesia - Daerah & Lokal,unknown,id,BiznetKids.id,,http://livestream.biznetvideo.net/biznet_kids/smil:kids.smil/index.m3u8
+Biznet Lifestyle,Indonesia - Daerah & Lokal,unknown,id,BiznetLifestyle.id,,http://livestream.biznetvideo.net/biznet_lifestyle/smil:lifestyle.smil/index.m3u8
+Bungo TV,Indonesia - Daerah & Lokal,ok,id,BungoTV.id,,https://5bf7b725107e5.streamlock.net/bungotv/bungotv/playlist.m3u8
+Caruban TV,Indonesia - Daerah & Lokal,ok,id,CarubanTV.id,,https://stream.carubantv.id/hls/0/stream.m3u8
+Celebes TV,Indonesia - Daerah & Lokal,unknown,id,CelebesTV.id,,https://ams.juraganstreaming.com:5443/LiveApp/streams/celebesmedia.m3u8
+DMI TV,Indonesia - Daerah & Lokal,ok,id,DMITV.id,,https://tvstreamcast.com/tawaftv.m3u8
+Dens Food Channel,Indonesia - Daerah & Lokal,ok,id,DensFoodChannel.id,,https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8
+Dhamma TV,Indonesia - Daerah & Lokal,unknown,id,DhammaTV.id,,https://b.webcache.maxindo.net.id/dhamma/dhamma.m3u8
+Efarina TV,Indonesia - Daerah & Lokal,ok,id,EfarinaTV.id,,https://live.efarinatv.com/hls/bgtaufikganteng.m3u8
+Fajar TV,Indonesia - Daerah & Lokal,unknown,id,FajarTV.id,,http://122.248.43.242:1935/FAJARTV/_definst_/myStream/playlist.m3u8
+Galaxy Premium,Indonesia - Daerah & Lokal,unknown,id,GalaxyPremium.id,,https://proxy-v.rctiplus.id/live/web/galaxyprem/index.m3u8
+I Am Channel,Indonesia - Daerah & Lokal,ok,id,IAmChannel.id,,https://61146e7ab7a66.streamlock.net:8089/tes/1/chunklist.m3u8
+IDTV,Indonesia - Daerah & Lokal,unknown,id,,,https://b1world.beritasatumedia.com/Beritasatu/B1World_manifest.m3u8
+JTV,Indonesia - Daerah & Lokal,unknown,id,JTV.id,,http://122.248.43.242:1935/JTVSURABAYA/_definst_/myStream/playlist.m3u8
+JTV Kediri,Indonesia - Daerah & Lokal,unknown,id,JTV.id,,http://122.248.43.242:1935/JTVKEDIRI/_definst_/myStream/playlist.m3u8
+JTV Madiun,Indonesia - Daerah & Lokal,unknown,id,JTV.id,,http://122.248.43.242:1935/JTVMADIUN/_definst_/myStream/playlist.m3u8
+Jambi TV,Indonesia - Daerah & Lokal,ok,id,JambiTV.id,,https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8
+Jawa Pos TV Jakarta,Indonesia - Daerah & Lokal,unknown,id,JawaPosTV.id,,http://122.248.43.242:1935/JAWAPOSTVJKT/_definst_/myStream/playlist.m3u8
+Jek TV,Indonesia - Daerah & Lokal,ok,id,JekTV.id,,http://27.124.81.245:1935/jektv/myStream/playlist.m3u8
+Jogja Istimewa TV,Indonesia - Daerah & Lokal,unknown,id,JogjaIstimewaTV.id,,http://103.255.15.222:1935/tv/jitv_720p/playlist.m3u8
+Jogja TV,Indonesia - Daerah & Lokal,ok,id,JogjaTV.id,,https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8
+Kawanua TV,Indonesia - Daerah & Lokal,unknown,id,KawanuaTV.id,,http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8
+Kids TV,Indonesia - Daerah & Lokal,unknown,id,KidsTV.id,,http://origin5.mediacdn.ru/live/kidstv/index.m3u8
+Kilisuci TV,Indonesia - Daerah & Lokal,ok,id,KilisuciTV.id,,https://5bf7b725107e5.streamlock.net/kstv/kstv/playlist.m3u8
+Lingkar TV,Indonesia - Daerah & Lokal,ok,id,LingkarTV.id,,https://lingkartv.my.id/hls/lingkartv.m3u8
+MGI TV,Indonesia - Daerah & Lokal,unknown,id,MGITV.id,,https://tv.rodja.live/tasik/ngrp:mgitv_all/playlist.m3u8
+MGSTV,Indonesia - Daerah & Lokal,ok,id,MGSTV.id,,https://mgstv.siar.us/live/mgstv.m3u8
+MQTV,Indonesia - Daerah & Lokal,ok,id,MQTV.id,,https://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8
+Madani TV,Indonesia - Daerah & Lokal,ok,id,MadaniTV.id,,https://stream.asianastream.com/madani/madanitv.smil/playlist.m3u8
+Matrix TV Yogyakarta,Indonesia - Daerah & Lokal,unknown,id,MatrixTVYogyakarta.id,,https://stream.matrixtv.id/hls/0/stream.m3u8
+Music Information Channel,Indonesia - Daerah & Lokal,ok,id,MusicInformationChannel.id,,https://mic.siar.us/mic/live/mic.m3u8
+My Kidz,Indonesia - Daerah & Lokal,geo,id,MyKidz.id,,https://cdn10jtedge.indihometv.com/atm/DASH/mykids/manifest.mpd
+Nabawi TV,Indonesia - Daerah & Lokal,ok,id,NabawiTV.id,,http://202.150.161.117:8000/play/NabawiTV
+PKTV,Indonesia - Daerah & Lokal,ok,id,PKTV.id,,https://streaming.id18.tunnel.my.id/hls/stream.m3u8
+PONTV,Indonesia - Daerah & Lokal,unknown,id,PONTV.id,,http://122.248.43.242:1935/PONTV/_definst_/myStream/playlist.m3u8
+Padang TV,Indonesia - Daerah & Lokal,unknown,id,PadangTV.id,,http://122.248.43.242:1935/PADANGTV/_definst_/myStream/playlist.m3u8
+Puja TV Aceh,Indonesia - Daerah & Lokal,ok,id,PujaTVAceh.id,,https://pujatv.siar.us/live/pujatv.m3u8
+RCTV,Indonesia - Daerah & Lokal,ok,id,RCTV.id,,https://v10.siar.us/rctv/live/playlist.m3u8
+Radar Lampung TV,Indonesia - Daerah & Lokal,ok,id,RadarLampungTV.id,,https://www.streaming.radartv.co.id/hls/test.m3u8
+Riau TV,Indonesia - Daerah & Lokal,unknown,id,RiauTV.id,,http://122.248.43.242:1935/RIAUTV/_definst_/myStream/playlist.m3u8
+Rinjani TV,Indonesia - Daerah & Lokal,unknown,id,RinjaniTV.id,,https://rinjanitv.cloud/hls/tvkabel.m3u8
+Rodja TV,Indonesia - Daerah & Lokal,ok,id,RodjaTV.id,,https://rodjatv.com/rodjatv/live.m3u8
+SMTV,Indonesia - Daerah & Lokal,ok,id,SMTV.id,,https://e.siar.us/live/smtv.m3u8
+SMTV,Indonesia - Daerah & Lokal,unknown,id,SMTV.id,,http://122.248.43.242:1935/SMTV/_definst_/myStream/playlist.m3u8
+STV,Indonesia - Daerah & Lokal,unknown,id,STV.id,,http://122.248.43.242:1935/SAMARINDATV/_definst_/myStream/playlist.m3u8
+Salam TV,Indonesia - Daerah & Lokal,ok,id,SalamTV.id,,https://live.salamtelevisi.com/hls/0/stream.m3u8
+Salira TV,Indonesia - Daerah & Lokal,ok,id,SaliraTV.id,,https://live.salira.tv/p/3870/hybrid/play.m3u8
+Salira TV,Indonesia - Daerah & Lokal,ok,id,SaliraTV.id,,https://live.salira.tv:3870/stream/play.m3u8
+Sangaji TV,Indonesia - Daerah & Lokal,ok,id,SangajiTV.id,,https://cdn.adyadigitalteknologi.com:8090/vod/relay.m3u8
+Semarang TV,Indonesia - Daerah & Lokal,unknown,id,SemarangTV.id,,http://116.254.112.74/hls/cakralive.m3u8
+Simpang5 TV,Indonesia - Daerah & Lokal,unknown,id,Simpang5TV.id,,http://122.248.43.242:1935/SIMPANG5TV/_definst_/myStream/playlist.m3u8
+Sriwijaya TV,Indonesia - Daerah & Lokal,ok,id,SriwijayaTV.id,,https://sriwijayatv.siar.us/live/sriwijayatv.m3u8
+Stara TV,Indonesia - Daerah & Lokal,ok,id,StaraTV.id,,https://stream.staratv.id/hls/0/stream.m3u8
+Stara TV Bandung,Indonesia - Daerah & Lokal,ok,id,StaraTV.id,,https://bandung.staratv.id/hls/0/stream.m3u8
+Stara TV Bojonegoro,Indonesia - Daerah & Lokal,ok,id,StaraTV.id,,https://bojonegoro.staratv.id/hls/stream.m3u8
+Suara Surabaya Visual Radio,Indonesia - Daerah & Lokal,ok,id,SuaraSurabayaVisualRadio.id,,https://ssfm.siar.us/ssfm/live/playlist.m3u8
+Sultra TV,Indonesia - Daerah & Lokal,unknown,id,SultraTV.id,,http://122.248.43.242:1935/SULTRATV/_definst_/myStream/playlist.m3u8
+Surau TV,Indonesia - Daerah & Lokal,ok,id,SurauTV.id,,https://surau-tv-rtmp-surautv.ltjafv.easypanel.host/hls/surautv.m3u8
+Surau TV,Indonesia - Daerah & Lokal,unknown,id,SurauTV.id,,https://wahyu1ptv.pages.dev/SurauTV-HD.m3u8
+TV Mu,Indonesia - Daerah & Lokal,ok,id,TVMu.id,,https://e.siar.us/live/tvmu.m3u8
+TV Tabalong,Indonesia - Daerah & Lokal,ok,id,TVTabalong.id,,https://5bf7b725107e5.streamlock.net/tvtabalong/tvtabalong/playlist.m3u8
+TV9 Nusantara,Indonesia - Daerah & Lokal,ok,id,TV9Nusantara.id,,https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8
+TVR Parlemen,Indonesia - Daerah & Lokal,unknown,id,TVRParlemen.id,,http://103.18.181.69:1935/golive/livestream/playlist.m3u8
+TVR Parlemen,Indonesia - Daerah & Lokal,unknown,id,TVRParlemen.id,,https://ssv1.dpr.go.id/golive/livestream/playlist.m3u8
+TVRI Aceh,Indonesia - Daerah & Lokal,ok,id,TVRI.id,,https://ott-balancer.tvri.go.id/live/eds/Aceh/hls/Aceh.m3u8
+TVRI Bali,Indonesia - Daerah & Lokal,ok,id,TVRI.id,,https://ott-balancer.tvri.go.id/live/eds/Bali/hls/Bali.m3u8
+TVRI Sport,Indonesia - Daerah & Lokal,unknown,id,TVRISport.id,,http://202.150.172.59/TVRISport/index.m3u8
+The Indonesia Channel,Indonesia - Daerah & Lokal,ok,id,TheIndonesiaChannel.id,,https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221.m3u8
+U Channel,Indonesia - Daerah & Lokal,ok,id,UChannel.id,,https://srs.u-channel.tv/live/uchannel-tv.m3u8
+UGTV,Indonesia - Daerah & Lokal,ok,id,UGTV.id,,https://cdn.gunadarma.ac.id/streams/ugtv/ingestugtv.m3u8
+USM TV,Indonesia - Daerah & Lokal,ok,id,USMTV.id,,https://play.fsa-stream.my.id/hls/siaran.m3u8
+VTV,Indonesia - Daerah & Lokal,unknown,id,VTV.id,,https://flv.intechmedia.net/live/ch107.m3u8
+VTV HD,Indonesia - Daerah & Lokal,unknown,id,VTV.id,,http://202.150.172.59/VTVHD/index.m3u8
+Berita RTM,ASEAN - Malaysia,ok,my,BeritaRTM.my,,https://d25tgymtnqzu8s.cloudfront.net/smil:berita/playlist.m3u8?id=5
+CinemaWorld Vietnam,ASEAN - Malaysia,ok,my,CinemaWorld.my,,http://antm.dynu.net:14285/rtp/232.84.1.44:8244
+Maah TV,ASEAN - Malaysia,ok,my,MaahTV.my,,https://hls.maahtv.live/hls/stream.m3u8
+Okey,ASEAN - Malaysia,ok,my,Okey.my,,https://d25tgymtnqzu8s.cloudfront.net/smil:okey/playlist.m3u8?id=3
+TV1,ASEAN - Malaysia,ok,my,TV1.my,,https://d25tgymtnqzu8s.cloudfront.net/smil:tv1/playlist.m3u8?id=1
+TV1,ASEAN - Malaysia,unknown,my,TV1.my,,https://d25tgymtnqzu8s.cloudfront.net/smil:tv1/manifest.mpd
+TV2,ASEAN - Malaysia,ok,my,TV2.my,,https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/playlist.m3u8?id=2
+Upin & Ipin Channel,ASEAN - Malaysia,ok,my,UpinIpinChannel.my,,https://ta-sg1.vidinfra.com/ta-sg1/68569c4d-0568-4933-83b2-f3b3bc32fe45/master.m3u8
+Aniplus Asia,ASEAN - Singapura,ok,sg,AniplusAsia.sg,,https://amg18481-amg18481c1-amgplt0352.playout.now3.amagi.tv/playlist/amg18481-amg18481c1-amgplt0352/playlist.m3u8
+CNA Originals,ASEAN - Singapura,ok,sg,CNAOriginals.sg,,https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8
+CNA Originals,ASEAN - Singapura,ok,sg,CNAOriginals.sg,,https://amg01082-cna-amg01082c1-vidaa-gb-7580.playouts.now.amagi.tv/playlist.m3u8
+Cartoonito Asia,ASEAN - Singapura,ok,sg,CartoonitoAsia.sg,,http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
+Channel 8,ASEAN - Singapura,ok,sg,Channel8.sg,,https://cdn.qd.je/163189/ch8
+Channel U,ASEAN - Singapura,ok,sg,ChannelU.sg,,https://cdn.qd.je/163189/chu
+Crime + Investigation Asia HD,ASEAN - Singapura,unknown,sg,CrimePlusInvestigationAsia.sg,,https://cdn09jtedge.indihometv.com/joss/133/crimeinvestigation/index.m3u8
+KCM,ASEAN - Singapura,ok,sg,KCM.sg,,https://amg02159-amg02159c7-samsung-in-4001.playouts.now.amagi.tv/playlist/amg02159-kcglobal-kcm-samsungin/playlist.m3u8
+KCM,ASEAN - Singapura,ok,sg,KCM.sg,,https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8
+Suria,ASEAN - Singapura,unknown,sg,Suria.sg,,https://d11h6a6nhl9kj9.cloudfront.net/hls/clr4ctv_suria/master.m3u8
+ZooMoo,ASEAN - Singapura,ok,sg,ZooMoo.sg,,https://streaming.onnethn.com/ZooMoo/index.m3u8
+ZooMoo,ASEAN - Singapura,unknown,sg,ZooMoo.sg,,http://168.196.127.137:6001/play/a03k/index.m3u8
+meWATCH LIVE 1,ASEAN - Singapura,unknown,sg,meWATCHLIVE1.sg,,https://tglmp04.akamaized.net/out/v1/898b1cbac7c747e3b1f3deb460e9b67e/manifest.mpd
+13 Siam Thai,ASEAN - Thailand,ok,th,13SiamThai.th,,https://live.x2.co.th/live/13livetv-th.m3u8
+3HD,ASEAN - Thailand,ok,th,3HD.th,,https://live-us1.thaimomo.com/live-as/ch3hd-3/playlist.m3u8
+ALTV,ASEAN - Thailand,geo,th,ALTV.th,,https://thaipbs-ujxrch.cdn.byteark.com/live/playlist_1080p/index.m3u8
+ALTV 4,ASEAN - Thailand,geo,th,ALTV.th,,https://thaipbs-ujxrch.cdn.byteark.com/live/playlist.m3u8
+ASTV News 1,ASEAN - Thailand,ok,th,News1.th,,http://news1.live14.com/stream/news1.m3u8
+Amarin TV,ASEAN - Thailand,ok,th,AmarinTV.th,,https://live-us1.thaimomo.com/live-as/chamarin-3/playlist.m3u8
+Amarin TV,ASEAN - Thailand,geo,th,AmarinTV.th,,https://lb1-live-mv.v2h-cdn.com/hls/ffad/vibomi/vibomi.m3u8
+Baan Baan TV 73,ASEAN - Thailand,ok,th,BaanBaanTV73.th,,https://vdo.plathong.net/live8794/live8794/playlist.m3u8
+Boom,ASEAN - Thailand,ok,th,Boom.th,,https://live-us1.thaimomo.com/live-as/chboomerang-2/chunklist_w135479847.m3u8
+Boonniyom TV,ASEAN - Thailand,ok,th,BoonniyomTV.th,,https://live.x2.co.th/live/bntv.m3u8
+Channel 5,ASEAN - Thailand,ok,th,Channel5.th,,https://nodelive.thaitv5hd.com/hls/tv5hdlive-for-thaitv5hdcom/master.m3u8
+Channel 5,ASEAN - Thailand,ok,th,Channel5.th,,https://live-us1.thaimomo.com/live-as/ch5hd-2/playlist.m3u8
+Channel 5,ASEAN - Thailand,geo,th,Channel5.th,,https://639bc5877c5fe.streamlock.net/tv5hdlive/tv5hdlive/playlist.m3u8
+Channel 7,ASEAN - Thailand,ok,th,Channel7.th,,https://live-us1.thaimomo.com/live-as/ch7hd-3/playlist.m3u8
+Channel 7,ASEAN - Thailand,geo,th,Channel7.th,,https://lb1-live-mv.v2h-cdn.com/hls/ffac/gohg/gohg.m3u8
+Channel 7,ASEAN - Thailand,geo,th,Channel7.th,,https://live-cdn.ch7.com/out/v1/eafeb02c55b64a15b278b1e66c7fc776/playlist_10.m3u8
+Channel 8,ASEAN - Thailand,ok,th,Channel8.th,,https://live-us1.thaimomo.com/live-as/cheight-3/playlist.m3u8
+Channel 8,ASEAN - Thailand,ok,th,Channel8.th,,http://usa.login.in.th:1935/ch8/ch8/playlist.m3u8
+Channel 8,ASEAN - Thailand,geo,th,Channel8.th,,https://lb1-live-mv.v2h-cdn.com/hls/ffbe/jvcxf/jvcxf.m3u8
+Charoen Cable 37 TV,ASEAN - Thailand,ok,th,CharoenCable37TV.th,,http://www5.cabletv.co.th/StreamToCTV/cablechannel/playlist.m3u8
+Cool Channel,ASEAN - Thailand,ok,th,CoolChannel.th,,https://live-iptv.cool-channel.com/cool/live-720P.m3u8
+DLTV 1,ASEAN - Thailand,ok,th,DLTV1.th,,https://cdn-live.dltv.ac.th/dltv01.m3u8
+DLTV 10,ASEAN - Thailand,ok,th,DLTV10.th,,https://cdn-live.dltv.ac.th/dltv10.m3u8
+DLTV 11,ASEAN - Thailand,ok,th,DLTV11.th,,https://cdn-live.dltv.ac.th/dltv11.m3u8
+DLTV 12,ASEAN - Thailand,ok,th,DLTV12.th,,https://cdn-live.dltv.ac.th/dltv12.m3u8
+DLTV 13,ASEAN - Thailand,ok,th,DLTV13.th,,https://cdn-live.dltv.ac.th/dltv13.m3u8
+DLTV 14,ASEAN - Thailand,ok,th,DLTV14.th,,https://cdn-live.dltv.ac.th/dltv14.m3u8
+DLTV 15,ASEAN - Thailand,ok,th,DLTV15.th,,https://cdn-live.dltv.ac.th/dltv15.m3u8
+DLTV 2,ASEAN - Thailand,ok,th,DLTV2.th,,https://cdn-live.dltv.ac.th/dltv02.m3u8
+DLTV 3,ASEAN - Thailand,ok,th,DLTV3.th,,https://cdn-live.dltv.ac.th/dltv03.m3u8
+DLTV 4,ASEAN - Thailand,ok,th,DLTV4.th,,https://cdn-live.dltv.ac.th/dltv04.m3u8
+DLTV 5,ASEAN - Thailand,ok,th,DLTV5.th,,https://cdn-live.dltv.ac.th/dltv05.m3u8
+DLTV 6,ASEAN - Thailand,ok,th,DLTV6.th,,https://cdn-live.dltv.ac.th/dltv06.m3u8
+DLTV 7,ASEAN - Thailand,ok,th,DLTV7.th,,https://cdn-live.dltv.ac.th/dltv07.m3u8
+DLTV 8,ASEAN - Thailand,ok,th,DLTV8.th,,https://cdn-live.dltv.ac.th/dltv08.m3u8
+DLTV 9,ASEAN - Thailand,ok,th,DLTV9.th,,https://cdn-live.dltv.ac.th/dltv09.m3u8
+Dopa Channel,ASEAN - Thailand,unknown,th,DopaChannel.th,,http://dopachannel.truegse.com/live/dopatv03.m3u8
+ETV,ASEAN - Thailand,unknown,th,ETV.th,,http://150.95.66.20:1935/live/livestream/playlist.m3u8
+GMM 25,ASEAN - Thailand,ok,th,GMM25.th,,https://live-us1.thaimomo.com/live-as/chgmmchannel-3/playlist.m3u8
+Good Idea TV,ASEAN - Thailand,ok,th,GoodIdeaTV.th,,http://stream1.ai-net.net:1935/gtv1/_definst_/smil:gtv.smil/playlist.m3u8
+Halal TV,ASEAN - Thailand,ok,th,HalalTV.th,,https://vdo.plathong.net/Halaltv/Halaltv/playlist.m3u8
+Lanthung TV,ASEAN - Thailand,ok,th,LanthungTV.th,,https://live-us1.thaimomo.com/live-as/chlantung-2/playlist.m3u8
+MCOT HD,ASEAN - Thailand,ok,th,MCOTHD.th,,https://live-us1.thaimomo.com/live-as/chmcothd-3/playlist.m3u8
+MCOT HD,ASEAN - Thailand,ok,th,MCOTHD.th,,https://mcothd-streaming-edge-cdn.mcot.net/tencentmcot/smil:tencentmcot.smil/playlist.m3u8
+MCOT HD,ASEAN - Thailand,geo,th,MCOTHD.th,,https://lb1-live-mv.v2h-cdn.com/hls/ffbb/gdhk/gdhk.m3u8
+MONO 29,ASEAN - Thailand,ok,th,MONO29.th,,https://live-us1.thaimomo.com/live-as/chmono29-2/playlist.m3u8
+MONO 29,ASEAN - Thailand,geo,th,MONO29.th,,https://lb1-live-mv.v2h-cdn.com/hls/ffbc/ffolvgdhk/ffolvgdhk.m3u8
+MONO 29,ASEAN - Thailand,unknown,th,MONO29.th,,https://udn-streamer1.cdn.3bbtv.com:8443/3bb/live/29/29.mpd
+Mangorn,ASEAN - Thailand,unknown,th,Mangorn.th,,http://49.0.87.24:1936/HDDragon/Dragon/playlist.m3u8
+Maya Channel,ASEAN - Thailand,unknown,th,MayaChannel.th,,http://146.88.62.69:1935/Transcoder/มายาHD.stream_576p/playlist.m3u8
+NBT 2 HD,ASEAN - Thailand,ok,th,NBT2HD.th,,https://cdn-edge.iiptvcdn.com/live_event/smil:f180-054a-38d7-ce66-f7cf.smil/playlist.m3u8
+NBT TV Chiang Mai,ASEAN - Thailand,ok,th,NBTTVChiangMai.th,,https://cdn-edge.iiptvcdn.com/live_event/smil:4f6e-aa34-2034-5492-c82d.smil/playlist.m3u8
+NBT World,ASEAN - Thailand,ok,th,NBTWorld.th,,https://cdn-edge.iiptvcdn.com/live_event/smil:d36f-93c1-9c58-fdcc-427f.smil/playlist.m3u8
+Nation TV,ASEAN - Thailand,ok,th,NationTV.th,,https://live-us1.thaimomo.com/live-as/chNation-3/playlist.m3u8
+Nation TV,ASEAN - Thailand,geo,th,NationTV.th,,https://nationtv-1jdcjo.cdn.byteark.com/fleetstream/nationtvlive/index.m3u8
+New TM,ASEAN - Thailand,ok,th,NewTM.th,,https://vdo.plathong.net/flash7253/flash7253/playlist.m3u8
+News1,ASEAN - Thailand,ok,th,News1.th,,https://live-us1.thaimomo.com/live-as/chnews1-2/playlist.m3u8
+One 31,ASEAN - Thailand,ok,th,One31.th,,https://live-us1.thaimomo.com/live-as/chone-3/playlist.m3u8
+R Channel,ASEAN - Thailand,ok,th,RChannel.th,,http://180.180.243.239/streams/3/hls
+Rama Channel,ASEAN - Thailand,ok,th,RamaChannel.th,,https://ramach.ddns.net/live/ramalive/index.m3u8
+SBB TV,ASEAN - Thailand,ok,th,SBBTV.th,,https://cdn-th-vip2.livestreaming.in.th/watsanghathan/watsanghathan/playlist.m3u8
+SBT TV,ASEAN - Thailand,ok,th,SBTTV.th,,http://122.155.12.107:1935/live/sbt_tv_aac_300/playlist.m3u8
+STOU Channel,ASEAN - Thailand,ok,th,STOUChannel.th,,https://stream1.stou.ac.th/live/stou_720p/playlist.m3u8
+Suwannabhumi Channel,ASEAN - Thailand,unknown,th,SuwannabhumiChannel.th,,https://live.bangkokstream.com:19360/suwannabhumi/suwannabhumi.m3u8
+T Sports 7,ASEAN - Thailand,ok,th,TSports7.th,,https://live-us1.thaimomo.com/live-as/chtsport-1/playlist.m3u8
+TNN16,ASEAN - Thailand,ok,th,TNN16.th,,https://live-us1.thaimomo.com/live-as/chtnn24-2/playlist.m3u8
+TV Muslim Thailand,ASEAN - Thailand,ok,th,TVMuslimThailand.th,,https://vdo.plathong.net/tvmuslim/tvmuslim/playlist.m3u8
+Thai Chaiyo,ASEAN - Thailand,ok,th,ThaiChaiyo.th,,https://live.thaichaiyo.tv/tcy/live-transmux.m3u8
+Thai PBS,ASEAN - Thailand,ok,th,ThaiPBS.th,,https://live-us1.thaimomo.com/live-as/chThaipbshd-2/playlist.m3u8
+Thai PBS,ASEAN - Thailand,ok,th,ThaiPBS.th,,https://thaipbs-live.cdn.byteark.com/live/playlist.m3u8
+Thai Parliament TV,ASEAN - Thailand,ok,th,ThaiParliamentTelevision.th,,https://tv-live.tpchannel.org/live/tv.m3u8
+Thairath TV,ASEAN - Thailand,ok,th,ThairathTV.th,,https://live-us1.thaimomo.com/live-as/chthairathhd-3/playlist.m3u8
+Thairath TV,ASEAN - Thailand,geo,th,ThairathTV.th,,https://lb1-live-mv.v2h-cdn.com/hls/ffaf/thairath/thairath.m3u8
+Top News,ASEAN - Thailand,ok,th,TopNews.th,,https://live.topnews.co.th/hls/topnews_a_720.m3u8
+True4U,ASEAN - Thailand,ok,th,True4U.th,,https://live-us1.thaimomo.com/live-as/chTrue4u-2/playlist.m3u8
+Umm TV,ASEAN - Thailand,ok,th,UmmTV.th,,https://live-us1.thaimomo.com/live-as/chtvb-2/playlist.m3u8
+Vipa TV,ASEAN - Thailand,ok,th,VipaTV.th,,https://fastly.live.brightcove.com/1846248737588002042/ap-southeast-1/6075037809001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoibzRoaGc2LmVncmVzcy5zYjBmOGsiLCJhY2NvdW50X2lkIjoiNjA3NTAzNzgwOTAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDc1MDM3ODA5MDAxIl0sImp0aSI6IjE4NDYyNDg3Mzc1ODgwMDIwNDIifQ.HbjGHxGv87ivAdsCtAdEDjj2SVCfRnCUMYWn2fCkVPY/playlist-hls.m3u8
+White Channel,ASEAN - Thailand,ok,th,WhiteChannel.th,,http://symc-cdn.violin.co.th:1935/tndedge/whitechannel/chunklist.m3u8
+Workpoint TV,ASEAN - Thailand,ok,th,WorkpointTV.th,,https://live-us1.thaimomo.com/live-as/chworkpointt-3/playlist.m3u8
+Workpoint TV,ASEAN - Thailand,geo,th,WorkpointTV.th,,https://lb1-live-mv.v2h-cdn.com/hls/ffcb/gbinrvp/gbinrvp.m3u8
+World Entertainment TV 42,ASEAN - Thailand,ok,th,WorldEntertainmentTV42.th,,http://3bb.engatetv.com:25461/hstn/line/147
+Zabb Channel,ASEAN - Thailand,ok,th,ZabbChannel.th,,https://vdo.plathong.net/flash7057/flash7057/playlist.m3u8
+Abante News TV,ASEAN - Filipina,ok,ph,AbanteNewsTV.ph,,https://amg19223-amg19223c12-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-amg19223c12-amgplt0352/playlist.m3u8
+Bilyonaryo News Channel,ASEAN - Filipina,ok,ph,BilyonaryoNewsChannel.ph,,https://amg19223-amg19223c11-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-amg19223c11-amgplt0352/playlist.m3u8
+CCTN 47,ASEAN - Filipina,ok,ph,CCTN47.ph,,http://122.55.252.134:8443/live/bba5b536faeacb9b56a3239f1ee8e3b3/1.m3u8
+Cinema One Global,ASEAN - Filipina,ok,ph,CinemaOneGlobal.ph,,http://edge02.cdn.omxx.net/live/ar/ae/osn/c1/index.m3u8
+Hope Channel Philippines,ASEAN - Filipina,ok,ph,HopeChannelPhilippines.ph,,https://jstre.am/live/jsl:nX5eC7gQvZb.m3u8
+INC Radio,ASEAN - Filipina,ok,ph,INCRadio.ph,,https://stream-243529.castr.net/6842a712b68c56f675d988f1/live_b60a96e056fc11f084c05f5d0649296b/rewind-1800.m3u8
+INC TV,ASEAN - Filipina,ok,ph,INCTV.ph,,https://stream-243529.castr.net/6842a712b68c56f675d988f1/live_f5ac22b0566511f0805217b960326aaa/rewind-1800.m3u8
+Premier Sports,ASEAN - Filipina,ok,ph,PremierSports.ph,,https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8
+Premier Sports 2,ASEAN - Filipina,ok,ph,PremierSports2.ph,,https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8
+SMNI,ASEAN - Filipina,ok,ph,SMNI.ph,,https://stream.kdlc.click/hls/0/stream.m3u8
+TAP Sports,ASEAN - Filipina,ok,ph,TAPSports.ph,,https://amg19223-amg19223c2-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c2-amgplt0351/playlist.m3u8
+The Filipino Channel,ASEAN - Filipina,ok,ph,TheFilipinoChannel.ph,,http://edge02.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8
+ANTV,ASEAN - Vietnam,geo,vn,AnNinhTV.vn,,https://liveh12.vtvprime.vn/hls/ANNINHTV/index.m3u8
+An Giang TV 1,ASEAN - Vietnam,ok,vn,AnGiangTV1.vn,,https://luuchieu.truyenhinhso.vn/media/live/EC0F7C1B237EB60327827853/index.m3u8
+Binh Thuan TV,ASEAN - Vietnam,ok,vn,BinhThuanTV.vn,,https://dethich.pw/lamdong2/index.m3u8
+Binh Thuan TV,ASEAN - Vietnam,geo,vn,BinhThuanTV.vn,,https://1011154949.vnns.net/CDN-FPT02/BINHTHUAN-SD-720p/playlist.m3u8
+Box Hits,ASEAN - Vietnam,ok,vn,BoxHits.vn,,http://antm.dynu.net:14285/rtp/232.84.1.10:8034
+Can Tho TV,ASEAN - Vietnam,unknown,vn,CanThoTV.vn,,https://tldigital-lemonplay01-mrvibes-tl2848277.duckdns.org:8443/abr/ct1/v0/playlist.m3u8
+Can Tho TV 2,ASEAN - Vietnam,ok,vn,CanThoTV2.vn,,https://live.canthotv.vn/cs2/live.stream/playlist.m3u8
+Can Tho TV 2,ASEAN - Vietnam,unknown,vn,CanThoTV2.vn,,https://tldigital-lemonplay01-mrvibes-tl2848277.duckdns.org:8443/abr/ct2/v0/playlist.m3u8
+Can Tho TV 3,ASEAN - Vietnam,unknown,vn,CanThoTV3.vn,,https://tldigital-lemonplay01-mrvibes-tl2848277.duckdns.org:8443/abr/ct3/v0/playlist.m3u8
+Cà Mau TV,ASEAN - Vietnam,ok,vn,CaMauTV.vn,,https://tv.ctvcamau.vn/live/tv/tv.m3u8
+Cần Thơ TV1,ASEAN - Vietnam,ok,vn,CanThoTV.vn,,https://live.canthotv.vn/live/tv/chunklist.m3u8
+Cần Thơ TV3,ASEAN - Vietnam,ok,vn,CanThoTV3.vn,,https://live.canthotv.vn/cs3/tv/chunklist.m3u8
+Dien Bien TV,ASEAN - Vietnam,ok,vn,DienBienTV.vn,,https://stream.langsontv.vn/live/2855dfeccb7f49a41a2b0441b3bfeda413c/playlist.m3u8
+Dong Nai TV 1,ASEAN - Vietnam,ok,vn,DongNaiTV1.vn,,https://vtvgolive-ott3.vtvdigital.vn/live/dongnai1tv/chunklist_2.m3u8
+Dong Nai TV 1,ASEAN - Vietnam,ok,vn,DongNaiTV1.vn,,https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/dongnai1tv/playlist.m3u8
+Dong Nai TV 2,ASEAN - Vietnam,ok,vn,DongNaiTV2.vn,,https://vtvgolive-ott3.vtvdigital.vn/live/dongnai2tv/chunklist_2.m3u8
+Dong Nai TV 3,ASEAN - Vietnam,ok,vn,DongNaiTV3.vn,,https://dethich.pw/dongnai3/index.m3u8
+Dong Nai TV 3,ASEAN - Vietnam,ok,vn,DongNaiTV3.vn,,https://tv.vietanhtv.top/vieon/vieon.php?id=dong-nai-3
+Dong Thap TV,ASEAN - Vietnam,unknown,vn,DongThapTV.vn,,https://tldigital-babikieumypt-22th2.duckdns.org/THDT/thdttv/chunklist.m3u8
+Gia Lai TV,ASEAN - Vietnam,ok,vn,GiaLaiTV.vn,,http://tldigital-17th06day-tl9648290.duckdns.org/tv.m3u8
+HTV Sports,ASEAN - Vietnam,ok,vn,HTVSports.vn,,https://dethich.pw/htvthethao/index.m3u8
+HTV1,ASEAN - Vietnam,ok,vn,HTV1.vn,,https://dethich.pw/htv1/index.m3u8
+HTV2,ASEAN - Vietnam,ok,vn,HTV2.vn,,https://dethich.pw/htv2/index.m3u8
+HTV3,ASEAN - Vietnam,ok,vn,HTV3.vn,,https://dethich.pw/htv3/index.m3u8
+HTV4,ASEAN - Vietnam,ok,vn,HTV4.vn,,https://dethich.pw/htv4/index.m3u8
+HTV7,ASEAN - Vietnam,ok,vn,HTV7.vn,,https://dethich.pw/htv7/index.m3u8
+HTV7,ASEAN - Vietnam,geo,vn,HTV7.vn,,https://1011154949.vnns.net/CDN-FPT02/HTV7-HD-1080p/playlist.m3u8
+HTV9,ASEAN - Vietnam,ok,vn,HTV9.vn,,https://dethich.pw/htv9/index.m3u8
+HTVC Family,ASEAN - Vietnam,ok,vn,HTVCFamily.vn,,https://dethich.pw/htvcgiadinh/index.m3u8
+HTVC Movies,ASEAN - Vietnam,ok,vn,HTVCMovies.vn,,https://dethich.pw/htvcphim/index.m3u8
+HTVC Women,ASEAN - Vietnam,ok,vn,HTVCWomen.vn,,https://dethich.pw/htvcphunu/index.m3u8
+Ha Giang TV,ASEAN - Vietnam,ok,vn,HaGiangTV.vn,,https://vtvgolive-ott4.vtvdigital.vn/live/hagiangtv/chunklist_2.m3u8
+HanoiTV1,ASEAN - Vietnam,geo,vn,HanoiTV1.vn,,https://liveh34.vtvprime.vn/hls/HANOI1TV/index.m3u8
+Hung Yen TV,ASEAN - Vietnam,unknown,vn,HungYenTV.vn,,https://ott3.nethubtv.vn/live/hungyentv/playlist.m3u8
+Lang Son TV,ASEAN - Vietnam,ok,vn,LangSonTV.vn,,https://stream.langsontv.vn/live/285c78da0c246524c90917842f8de03bd21/playlist.m3u8
+Lào Cai TV,ASEAN - Vietnam,ok,vn,LaoCaiTV.vn,,https://live.baolaocai.vn/channel2/stream.m3u8
+Music Box SD,ASEAN - Vietnam,ok,vn,MusicBox.vn,,http://antm.dynu.net:14285/rtp/232.84.3.144:9588
+Nghe An TV,ASEAN - Vietnam,ok,vn,NgheAnTV.vn,,https://67tz1gnwrvxic.cmccdn.net/hls/NGHEANTV/03.m3u8
+Nghệ An TV,ASEAN - Vietnam,ok,vn,NgheAnTV.vn,,https://live.mediatech.vn/live/2859591eef2e92249b682db021f4247c364/chunklist.m3u8
+ON BiBi,ASEAN - Vietnam,ok,vn,ONBiBi.vn,,http://tldigital-vtvcab-tl4941320.duckdns.org:18080/263.m3u8?AdaptiveType=HLS
+ON Golf,ASEAN - Vietnam,ok,vn,ONGolf.vn,,https://vmttv.dpdns.org/tv360/?id=vtvcab-23-golf-channel
+ON Phim Viet,ASEAN - Vietnam,ok,vn,ONPhimViet.vn,,https://vmttv.dpdns.org/tv360?id=175
+ON Sports HD,ASEAN - Vietnam,ok,vn,ONSports.vn,,http://antm.dynu.net:14285/rtp/232.84.1.208:9222
+ON Sports+,ASEAN - Vietnam,ok,vn,ONSportsPlus.vn,,http://antm.dynu.net:14285/rtp/232.84.1.220:9294
+ON V Family,ASEAN - Vietnam,ok,vn,ONVFamily.vn,,https://vmttv.dpdns.org/tv360?id=187
+ON Vie Dramas,ASEAN - Vietnam,ok,vn,ONVieDramas.vn,,https://tv.vietanhtv.top/vieon/vieon.php?id=vie-dramas-hd
+ON Vie Giai Tri,ASEAN - Vietnam,ok,vn,ONVieGiaiTri.vn,,https://tv.vietanhtv.top/vieon/vieon.php?id=vie-giai-tri-hd
+QPVN HD,ASEAN - Vietnam,ok,vn,QPVN.vn,,https://qpvn.vn/live/qpvn/master.m3u8
+QPVN HD,ASEAN - Vietnam,geo,vn,QPVN.vn,,https://liveh12.vtvprime.vn/hls/QPTV/index.m3u8
+Quảng Ngãi TV1,ASEAN - Vietnam,ok,vn,QuangNgaiTV.vn,,https://live.mediatech.vn/live/285aaa79b4b265a457d81bb72bc32e2c114/chunklist.m3u8
+SCTV11,ASEAN - Vietnam,ok,vn,SCTV11.vn,,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv11/master.m3u8
+SCTV12,ASEAN - Vietnam,ok,vn,SCTV12.vn,,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv12/master.m3u8
+SCTV13,ASEAN - Vietnam,ok,vn,SCTV13.vn,,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv13/master.m3u8
+SCTV14,ASEAN - Vietnam,ok,vn,SCTV14.vn,,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv14/master.m3u8
+SCTV16,ASEAN - Vietnam,ok,vn,SCTV16.vn,,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv16/master.m3u8
+SCTV18,ASEAN - Vietnam,ok,vn,SCTV18.vn,,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv18/master.m3u8
+SCTV19,ASEAN - Vietnam,ok,vn,SCTV19.vn,,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv19/master.m3u8
+SCTV2,ASEAN - Vietnam,ok,vn,SCTV2.vn,,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv2/master.m3u8
+SCTV20,ASEAN - Vietnam,ok,vn,SCTV20.vn,,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv20/master.m3u8
+SCTV3,ASEAN - Vietnam,ok,vn,SCTV3.vn,,https://vtvgolive-sctvdrm.vtvdigital.vn/bsod999cuteptgyoutuber/1234567890/manifest/sctv3/master.m3u8
+SCTV4,ASEAN - Vietnam,ok,vn,SCTV4.vn,,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv4/master.m3u8
+SCTV6,ASEAN - Vietnam,ok,vn,SCTV6.vn,,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv6/master.m3u8
+SCTV7,ASEAN - Vietnam,ok,vn,SCTV7.vn,,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv7/master.m3u8
+SCTV9,ASEAN - Vietnam,ok,vn,SCTV9.vn,,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv9/master.m3u8
+TVB Vietnam,ASEAN - Vietnam,ok,vn,TVBVietnam.vn,,https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbvietnam-tvbanywhereus/playlist.m3u8
+Thái Nguyên TV,ASEAN - Vietnam,ok,vn,ThaiNguyenTV.vn,,https://streaming.thainguyentv.vn/hls/livestream.m3u8
+Tây Ninh TV,ASEAN - Vietnam,ok,vn,TayNinhTV.vn,,https://live-hq.evgcdn.net/live/2851dc2c9af68834814a89e61db0faee561/chunklist.m3u8
+VTV1 HD,ASEAN - Vietnam,ok,vn,VTV1.vn,,https://dethich.pw/vtv1/index.m3u8
+VTV1 HD,ASEAN - Vietnam,ok,vn,VTV1.vn,,https://luuchieu.truyenhinhso.vn/media/live/C90B082632CD4A75F4B3EDB3/index.m3u8
+VTV1 HD,ASEAN - Vietnam,geo,vn,VTV1.vn,,https://livesct.vtvprime.vn/Live_DASHDRM1/VTV1_HD/manifest.mpd
+VTV10,ASEAN - Vietnam,ok,vn,VTV10.vn,,https://dethich.pw/vtv10/index.m3u8
+VTV2 HD,ASEAN - Vietnam,ok,vn,VTV2.vn,,https://dethich.pw/vtv2/index.m3u8
+VTV2 HD,ASEAN - Vietnam,geo,vn,VTV2.vn,,http://125hvt.ddns.net:21585/vtv2/playlist.m3u8
+VTV3,ASEAN - Vietnam,geo,vn,VTV3.vn,,http://125hvt.ddns.net:21585/vtv3/playlist.m3u8
+VTV3 HD,ASEAN - Vietnam,ok,vn,VTV3.vn,,https://dethich.pw/vtv3/index.m3u8
+VTV4 HD,ASEAN - Vietnam,ok,vn,VTV4.vn,,https://dethich.pw/vtv4/index.m3u8
+VTV4 HD,ASEAN - Vietnam,ok,vn,VTV4.vn,,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv4/master.m3u8
+VTV5 HD,ASEAN - Vietnam,ok,vn,VTV5.vn,,https://dethich.pw/vtv5/index.m3u8
+VTV5 Tay Nam Bo HD,ASEAN - Vietnam,ok,vn,VTV5TayNamBo.vn,,https://dethich.pw/vtv5tnb/index.m3u8
+VTV5 Tay Nguyen HD,ASEAN - Vietnam,ok,vn,VTV5TayNguyen.vn,,http://dethich.pw/vtv5tn/index.m3u8
+VTV6,ASEAN - Vietnam,ok,vn,VTV6.vn,,https://dethich.pw/vtv6/index.m3u8
+VTV7 HD,ASEAN - Vietnam,ok,vn,VTV7.vn,,https://dethich.pw/vtv7/index.m3u8
+VTV7 HD,ASEAN - Vietnam,ok,vn,VTV7.vn,,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv7/master.m3u8
+VTV8 HD,ASEAN - Vietnam,ok,vn,VTV8.vn,,https://dethich.pw/vtv8/index.m3u8
+VTV8 HD,ASEAN - Vietnam,ok,vn,VTV8.vn,,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv8/master.m3u8
+VTV9 HD,ASEAN - Vietnam,ok,vn,VTV9.vn,,https://dethich.pw/vtv9/index.m3u8
+VTV9 HD,ASEAN - Vietnam,ok,vn,VTV9.vn,,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv9/master.m3u8
+Vietnam Today,ASEAN - Vietnam,ok,vn,VietnamToday.vn,,https://amagi-live.ondemandkorea.com/amgplt0456.m3u8
+Vietnam Today,ASEAN - Vietnam,unknown,vn,VietnamToday.vn,,https://live.tvon.vn/s8/hls/vntoday/index.m3u8
+Vinh Long TV 1,ASEAN - Vietnam,ok,vn,VinhLongTV1.vn,,https://dethich.pw/thvl1/index.m3u8
+Vinh Long TV 1,ASEAN - Vietnam,geo,vn,VinhLongTV1.vn,,http://125hvt.ddns.net:21585/thvl1/playlist.m3u8
+Vinh Long TV 2,ASEAN - Vietnam,ok,vn,VinhLongTV2.vn,,https://dethich.pw/thvl2/index.m3u8
+Vinh Long TV 2,ASEAN - Vietnam,geo,vn,VinhLongTV2.vn,,https://1011154949.vnns.net/CDN-FPT02/THVL2-HD-1080p/playlist.m3u8
+Vinh Long TV 3,ASEAN - Vietnam,ok,vn,VinhLongTV3.vn,,https://dethich.pw/thvl3/index.m3u8
+Vinh Long TV 4,ASEAN - Vietnam,ok,vn,VinhLongTV4.vn,,https://dethich.pw/thvl4/index.m3u8
+Vinh Long TV 5,ASEAN - Vietnam,ok,vn,VinhLongTV5.vn,,https://dethich.pw/thvl5/index.m3u8
+Đà Nẵng TV1,ASEAN - Vietnam,ok,vn,DaNangTV1.vn,,https://live.mediatech.vn/live/285b59a111d76974225a8e3004bfc31a509/chunklist.m3u8
+Đà Nẵng TV2,ASEAN - Vietnam,ok,vn,DaNangTV2.vn,,https://live.mediatech.vn/live/2859145290d0d7947ef88b6240123b62474/chunklist.m3u8
+Đắk Lắk TV,ASEAN - Vietnam,ok,vn,DakLakTV.vn,,https://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/chunklist.m3u8
+Đồng Tháp TV1,ASEAN - Vietnam,geo,vn,DongThapTV.vn,,https://liveh34.vtvprime.vn/hls/DONGTHAPTV/index.m3u8
+Đồng Tháp TV2,ASEAN - Vietnam,ok,vn,TienGiangTV.vn,,https://618b88f69e53b.streamlock.net/THDT2/thdttv2/chunklist.m3u8
+RTB Go,ASEAN - Brunei,geo,bn,RTBGo.bn,,https://d1211whpimeups.cloudfront.net/smil:rtbgo/playlist.m3u8
+RTB Sukmaindera,ASEAN - Brunei,geo,bn,RTBSukmaindera.bn,,https://d1211whpimeups.cloudfront.net/smil:rtb1/playlist.m3u8
+ARDB TV,ASEAN - Kamboja,ok,kh,ARDBTV.kh,,https://ardbtv.ardb.com.kh:8443/tv-live/tv-online.m3u8
+Apsara TV11,ASEAN - Kamboja,unknown,kh,ApsaraTV11.kh,,https://live.ams.com.kh/app/stream/playlist.m3u8
+BTV News,ASEAN - Kamboja,unknown,kh,BTVNews.kh,,https://server.dtvhd.com/memfs/cf0911cf-4ccc-47b1-8996-e5d705442b89.m3u8
+BTV News,ASEAN - Kamboja,unknown,kh,BTVNews.kh,,https://live.krongkhmernews.com.kh/livebayontv/btvhd.stream/playlist.m3u8
+Bayon TV,ASEAN - Kamboja,ok,kh,BayonTV.kh,,https://live-evg2.tv360.metfone.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8
+Bayon TV,ASEAN - Kamboja,unknown,kh,BayonTV.kh,,https://live.krongkhmernews.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8
+CTN,ASEAN - Kamboja,ok,kh,CTN.kh,,https://ip.pdtvhd.com/Khmer/streams/CTNHD.m3u8
+CTN,ASEAN - Kamboja,unknown,kh,CTN.kh,,https://live.happywatch99.com/ctnhdtv/c83cc584a878608f6b36a9717bd7a8ab.sdp/playlist.m3u8
+CTV 9,ASEAN - Kamboja,geo,kh,CTV9.kh,,https://stream.pdtvhd.com/live/streams/ctv9_hd_playlist.m3u8
+CTV 9,ASEAN - Kamboja,unknown,kh,CTV9.kh,,http://43.252.18.195:5080/live/streams/ctv9_hd_playlist.m3u8
+CTV8 HD,ASEAN - Kamboja,unknown,kh,CTV8HD.kh,,https://server.dtvhd.com/memfs/92d5968d-1b58-486d-a1ba-7b5a3f21c16c.m3u8
+D Music,ASEAN - Kamboja,unknown,kh,DMusic.kh,,http://43.252.18.195:5080/live/streams/WCVNews.playlist.m3u8
+EAC News TV,ASEAN - Kamboja,ok,kh,EACNewsTV.kh,,https://live.eac-news.com/LiveApp/streams/eacnews.m3u8
+EBC General Education,ASEAN - Kamboja,ok,kh,EBCGeneralEducation.kh,,https://iptv.ebc.edu.kh/iptv/channel/1.m3u8
+EBC Lifelong Learning,ASEAN - Kamboja,ok,kh,EBCLifelongLearning.kh,,https://iptv.ebc.edu.kh/iptv/channel/2.m3u8
+Fresh News,ASEAN - Kamboja,ok,kh,FreshNews.kh,,http://streaming-android.freshnewsasia.tv:1935/live/ngrp:myStream_all/playlist.m3u8
+Komsan TV,ASEAN - Kamboja,unknown,kh,KomsanTV.kh,,http://tv.cootel.com.kh:8077/streams/d/Komsan/playlist.m3u8
+MSJ TV,ASEAN - Kamboja,ok,kh,MSJTV.kh,,https://live.msjtv.com/live/streams/playlist.m3u8
+MSJ TV,ASEAN - Kamboja,unknown,kh,MSJTV.kh,,https://live-ali7.tv360.metfone.com.kh/live/myStream/playlist.m3u8
+MSJ TV,ASEAN - Kamboja,unknown,kh,MSJTV.kh,,http://124.248.165.18:1935/live/myStream.smil/playlist.m3u8
+My TV,ASEAN - Kamboja,unknown,kh,MyTV.kh,,https://live.happywatch99.com/mytvhdtv/c83cc584a878608f6b36a9717bd7a8ab.sdp/playlist.m3u8
+NTV,ASEAN - Kamboja,geo,kh,NTV.kh,,https://stream.pdtvhd.com/LiveApp/streams/ntvhd.m3u8
+NTV,ASEAN - Kamboja,unknown,kh,NTV.kh,,http://43.252.18.195:5080/LiveApp/streams/ntvhd.m3u8
+One TV E-School Cambodia,ASEAN - Kamboja,ok,kh,OneTVESchoolCambodia.kh,,http://49.156.33.114:5080/live/streams/elearning.playlist.m3u8
+SEATV,ASEAN - Kamboja,ok,kh,SEATV.kh,,https://seatv.netlinkbroadcaster.com/hls/test.m3u8
+Sangkem TV,ASEAN - Kamboja,ok,kh,SangkemTV.kh,,https://live.sangkemtv.com/memfs/sangkem.m3u8
+TVK,ASEAN - Kamboja,ok,kh,TVK.kh,,https://live.kh.malimarcdn.com/live/tvk.stream/playlist.m3u8
+TVK 2,ASEAN - Kamboja,ok,kh,TVK2.kh,,https://live.kh.malimarcdn.com/live/tvk2.stream/playlist.m3u8
+Town TV,ASEAN - Kamboja,geo,kh,TownTV.kh,,https://stream.pdtvhd.com/LiveApp/streams/Townfullhd.m3u8
+WIKI TV,ASEAN - Kamboja,ok,kh,WikiTV.kh,,https://stream.wikitv.asia/live/ngrp:myStream_all/playlist.m3u8
+iTV HD,ASEAN - Kamboja,ok,kh,iTVHD.kh,,https://ip.pdtvhd.com/Khmer/streams/ITVHD.m3u8
+iTV HD,ASEAN - Kamboja,unknown,kh,iTVHD.kh,,https://live.eac-news.com/Khmer/streams/ITVHD.m3u8
+Brian TV,ASEAN - Laos,ok,la,BrianTV.la,,https://livefta.malimarcdn.com/ftaedge00/briantv.sdp/playlist.m3u8
+Hmong Star TV,ASEAN - Laos,ok,la,HmongStarTV.us,,https://livefta.malimarcdn.com/ftaedge00/hmongstartv.sdp/playlist.m3u8
+ISTV,ASEAN - Laos,ok,la,ISTV.la,,https://livefta.malimarcdn.com/ftaedge00/ichannel.sdp/playlist.m3u8
+LS TV,ASEAN - Laos,ok,la,LSTV.la,,https://livefta.malimarcdn.com/ftaedge00/laostv.sdp/playlist.m3u8
+Look Thoong TV,ASEAN - Laos,ok,la,LookThoongTV.la,,https://livefta.malimarcdn.com/ftaedge00/lookthoongtv.sdp/playlist.m3u8
+NAT TV,ASEAN - Laos,ok,la,NATTV.us,,https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8
+Oh Muang Lao TV,ASEAN - Laos,ok,la,OhMuangLaoTV.la,,https://livefta.malimarcdn.com/ftaedge00/ohmuanglao.stream/playlist.m3u8
+Vati Lao TV,ASEAN - Laos,ok,la,VatiLao.la,,https://livefta.malimarcdn.com/ftaedge00/vatilaotv.stream/playlist.m3u8
+DVB TV,ASEAN - Myanmar,ok,mm,DVBTV.mm,,https://live-stream.dvb.no/hls/stream_src/index.m3u8
+FORTUNE TV,ASEAN - Myanmar,ok,mm,FortuneTV.mm,,http://103.215.194.93:8282/hls/fortunetv/vmix.m3u8
+Hluttaw S & D,ASEAN - Myanmar,ok,mm,HluttawSD.mm,,https://mrtvott.com/cache/MRTV-HLUTTAW/master.m3u8
+MCS,ASEAN - Myanmar,unknown,mm,,,https://l1-xl1.myanmarnet.com/relay2/mcs/ch1/stream.m3u8
+MRTV,ASEAN - Myanmar,ok,mm,MRTV.mm,,https://mrtvott.com/cache/MRTV-HD/master.m3u8
+MRTV,ASEAN - Myanmar,unknown,mm,MRTV.mm,,https://asia.sipradius.net/cache/SEAGames4/master.m3u8
+MRTV Entertainment,ASEAN - Myanmar,ok,mm,MRTVEntertainment.mm,,https://mrtvott.com/cache/MRTV-Ent-HD/master.m3u8
+MRTV Farmer,ASEAN - Myanmar,ok,mm,MRTVFarmer.mm,,https://mrtvott.com/cache/MRTV-FARMER/master.m3u8
+MRTV NRC,ASEAN - Myanmar,ok,mm,MRTVNRC.mm,,https://mrtvott.com/cache/MRTV-NRC-HD/master.m3u8
+MRTV News,ASEAN - Myanmar,unknown,mm,MRTVNews.mm,,https://mrtvott.com/cache/MRTV-NEWS-HD/master.m3u8
+MRTV Sports,ASEAN - Myanmar,unknown,mm,MRTVSports.mm,,https://mrtvott.com/cache/MRTV-SPORT/master.m3u8
+MWD,ASEAN - Myanmar,ok,mm,MWD.mm,,http://203.81.84.130/hls/mwd/index.m3u8
+MWD Documentary,ASEAN - Myanmar,ok,mm,MWDDocumentary.mm,,http://203.81.84.130/hls/mwd_document/index.m3u8
+MWD Movies,ASEAN - Myanmar,ok,mm,MWDMovies.mm,,http://203.81.84.130/hls/mwd_movie/index.m3u8
+MWD Variety,ASEAN - Myanmar,ok,mm,MWDVariety.mm,,http://203.81.84.130/hls/mwd_variety/index.m3u8
+Myanmar International TV,ASEAN - Myanmar,ok,mm,MyanmarInternationalTV.mm,,https://mrtvott.com/cache/MITV/master.m3u8
+Uni TV,ASEAN - Myanmar,geo,mm,UniTV.mm,,https://live.unitvmm.com/live/unitv01/playlist.m3u8
+ABC News,Internasional - Berita,ok,au,ABCNews.au,,https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
+ABC News,Internasional - Berita,ok,au,ABCNews.au,,https://c.mjh.nz/abc-news.m3u8
+ABC News,Internasional - Berita,ok,freetv,ABCNews.au,https://upload.wikimedia.org/wikipedia/en/thumb/d/df/ABC_News_Channel.svg/500px-ABC_News_Channel.svg.png,https://c.mjh.nz/abc-news.m3u8
+ABC News Live,Internasional - Berita,ok,us_samsung,ABCNewsLive.us,,https://pb-0n3n2ej0w8pl9.akamaized.net/ABCNewsLive_Disney.m3u8
+ABC News Live 1,Internasional - Berita,ok,us_abcnews,ABCNewsLive1.us,,https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8
+ABC News Live 10,Internasional - Berita,ok,us_abcnews,ABCNewsLive10.us,,https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8
+ABC News Live 2,Internasional - Berita,ok,us_abcnews,ABCNewsLive2.us,,https://abcnews-livestreams.akamaized.net/out/v1/d2152c41f0834ad585e5157619b5887b/abcn-live-02-cmaf-manifest/abcn-live-02-index.m3u8
+ABC News Live 3,Internasional - Berita,ok,us_abcnews,ABCNewsLive3.us,,https://abcnews-livestreams.akamaized.net/out/v1/db9dd7bcb4ae42a884cd9d77b3b2c672/abcn-live-03-cmaf-manifest/abcn-live-03-index.m3u8
+ABC News Live 4,Internasional - Berita,ok,us_abcnews,ABCNewsLive4.us,,https://abcnews-livestreams.akamaized.net/out/v1/73789642c651477a9dda4ddf9e97cebd/abcn-live-04-cmaf-manifest/abcn-live-04-index.m3u8
+ABC News Live 5,Internasional - Berita,ok,us_abcnews,ABCNewsLive5.us,,https://abcnews-livestreams.akamaized.net/out/v1/173a6e46d5c5423d9611bc7fb7899c73/abcn-live-05-cmaf-manifest/abcn-live-05-index.m3u8
+ABC News Live 6,Internasional - Berita,ok,us_abcnews,ABCNewsLive6.us,,https://abcnews-livestreams.akamaized.net/out/v1/9a9ee355c85a41139f57059aa69e2dbb/abcn-live-06-cmaf-manifest/abcn-live-06-index.m3u8
+ABC News Live 7,Internasional - Berita,ok,us_abcnews,ABCNewsLive7.us,,https://abcnews-livestreams.akamaized.net/out/v1/154d2c2958f641ebaff682b130320ea5/abcn-live-07-cmaf-manifest/abcn-live-07-index.m3u8
+ABC News Live 8,Internasional - Berita,ok,us_abcnews,ABCNewsLive8.us,,https://abcnews-livestreams.akamaized.net/out/v1/b95119c72ad7477ca49c4d9dfd1271d5/abcn-live-08-cmaf-manifest/abcn-live-08-index.m3u8
+ABC News Live 9,Internasional - Berita,ok,us_abcnews,ABCNewsLive9.us,,https://abcnews-livestreams.akamaized.net/out/v1/4122fc2fd19e4064861b3c6a096286fb/abcn-live-09-cmaf-manifest/abcn-live-09-index.m3u8
+Al Jazeera,Internasional - Berita,ok,qa,AlJazeera.qa,,https://live-hls-apps-aja-fa.getaj.net/AJA/01.m3u8
+Al Jazeera,Internasional - Berita,ok,qa,AlJazeera.qa,,https://live-hls-apps-aja-fa.getaj.net/AJA/index.m3u8
+Al Jazeera,Internasional - Berita,ok,qa,AlJazeera.qa,,https://live-hls-apps-aja-v3-fa.getaj.net/AJA/index.m3u8
+Al Jazeera,Internasional - Berita,ok,freetv,AlJazeeraEnglish.qa,https://i.imgur.com/BB93NQP.png,https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+Al Jazeera 2,Internasional - Berita,ok,qa,AlJazeera2.qa,,https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8
+Al Jazeera 2,Internasional - Berita,ok,freetv,AlJazeeraChannel2.qa,https://i.imgur.com/BB93NQP.png,https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8
+Al Jazeera Documentary,Internasional - Berita,geo,qa,AlJazeeraDocumentary.qa,,https://live-hls-apps-ajd-fa.getaj.net/AJD/index.m3u8
+Al Jazeera Documentary,Internasional - Berita,geo,qa,AlJazeeraDocumentary.qa,,https://live-hls-apps-ajd-v3-fa.getaj.net/AJD/index.m3u8
+Al Jazeera Documentary,Internasional - Berita,geo,qa,AlJazeeraDocumentary.qa,,https://live-hls-web-ajd-fa.thehlive.com/AJD/index.m3u8
+Al Jazeera Mubasher,Internasional - Berita,ok,qa,AlJazeeraMubasher.qa,,https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8
+Al Jazeera Mubasher,Internasional - Berita,ok,qa,AlJazeeraMubasher.qa,,https://live-hls-apps-ajm-v3-fa.getaj.net/AJM/index.m3u8
+Al Jazeera Mubasher,Internasional - Berita,ok,qa,AlJazeeraMubasher.qa,,https://live-hls-web-ajm-fa.thehlive.com/AJM/index.m3u8
+Al Jazeera Mubasher 24,Internasional - Berita,ok,qa,AlJazeeraMubasher24.qa,,https://live-hls-apps-ajm24-fa.getaj.net/AJM24/index.m3u8
+Al Jazeera Mubasher 24,Internasional - Berita,ok,qa,AlJazeeraMubasher24.qa,,https://live-hls-web-ajm24-fa.getaj.net/AJM24/index.m3u8
+Al Jazeera Mubasher 24,Internasional - Berita,ok,qa,AlJazeeraMubasher24.qa,,https://live-hls-web-ajm24-fa.thehlive.com/AJM24/index.m3u8
+Al Jazeera Mubasher Broadcast 2,Internasional - Berita,ok,qa,AlJazeeraMubasherBroadcast2.qa,,https://live-hls-apps-ajm2-fa.getaj.net/AJM2/index.m3u8
+Al Jazeera Mubasher Broadcast 2,Internasional - Berita,ok,qa,AlJazeeraMubasherBroadcast2.qa,,https://live-hls-web-ajm2-fa.getaj.net/AJM2/index.m3u8
+Al Jazeera Mubasher Broadcast 2,Internasional - Berita,ok,qa,AlJazeeraMubasherBroadcast2.qa,,https://live-hls-web-ajm2-fa.thehlive.com/AJM2/index.m3u8
+Al Jazeera العربية,Internasional - Berita,ok,freetv,AlJazeeraChannel.qa,https://i.imgur.com/BB93NQP.png,https://live-hls-web-aja.getaj.net/AJA/index.m3u8
+Arirang,Internasional - Berita,ok,freetv,ArirangTV.kr,https://i.imgur.com/RuHZ6Dx.png,http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+Arirang Radio,Internasional - Berita,ok,kr,ArirangRadio.kr,,http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
+Arirang Radio,Internasional - Berita,ok,kr,ArirangRadio.kr,,http://amdlive-ch02.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
+Arirang Radio,Internasional - Berita,ok,kr,ArirangRadio.kr,,http://amdlive-ch03.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
+Arirang TV Korea,Internasional - Berita,ok,kr,ArirangTV.kr,,https://amdlive-ch04-ctnd-com.akamaized.net/arirang_4ch/smil:arirang_4ch.smil/playlist.m3u8
+Arirang TV UN,Internasional - Berita,ok,kr,ArirangTV.kr,,https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
+Arirang World,Internasional - Berita,ok,freetv,ArirangWorld.kr,https://raw.githubusercontent.com/tv-logo/tv-logos/67cfa9368d2d135744732a3aed3baecb3fadcf13/countries/international/arirang-int.png,http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8
+BBC News,Internasional - Berita,ok,us_samsung,BBCNews.uk,,https://pb-iiczlgfysam0q.akamaized.net/v1/amcnetworks_bbcnews_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+BBC News,Internasional - Berita,ok,freetv,BBCNews.uk,https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/BBC_News_2022_%28Alt%29.svg/500px-BBC_News_2022_%28Alt%29.svg.png,https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
+BBC News South Asia,Internasional - Berita,ok,uk,BBCNews.uk,,https://mumbai-edge.smartplaytv.in/BBCNews/index.m3u8
+Bloomberg,Internasional - Berita,ok,freetv,BloombergTelevision.us,https://i.imgur.com/VnCcH73.png,https://bloomberg.com/media-manifest/streams/us.m3u8
+Bloomberg HT,Internasional - Berita,ok,tr,BloombergHT.tr,,https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8
+Bloomberg Originals,Internasional - Berita,ok,us,BloombergOriginals.us,,https://86fdc85a.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfQmxvb21iZXJnT3JpZ2luYWxzX0hMUw/playlist.m3u8
+Bloomberg Originals,Internasional - Berita,ok,us,BloombergOriginals.us,,https://bloomberg.com/media-manifest/streams/qt.m3u8
+Bloomberg Originals,Internasional - Berita,ok,us,BloombergOriginals.us,,https://dai.google.com/linear/hls/event/jKwfd4apQcuxQtyRI9Q6-Q/master.m3u8
+Bloomberg TV,Internasional - Berita,ok,us,BloombergTV.us,,http://23.237.104.106:8080/USA_BLOOMBERG/index.m3u8
+Bloomberg TV,Internasional - Berita,ok,us,BloombergTV.us,,https://mumbai-edge.smartplaytv.in/Bloomberg/index.m3u8
+Bloomberg TV,Internasional - Berita,ok,us,BloombergTV.us,,https://tvsen6.aynaott.com/bloombergtv/index.m3u8
+Bloomberg TV,Internasional - Berita,ok,freetv,BloombergTVEurope.uk,https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1074.png,https://bloomberg.com/media-manifest/streams/eu.m3u8
+Bloomberg TV Mongolia HD,Internasional - Berita,ok,freetv,BloombergTVMongolia.mn,,https://cdn4.skygo.mn/live/disk1/BloombergMon/HLSv3-FTA/BloombergMon.m3u8
+Bloomberg TV+,Internasional - Berita,ok,freetv,BloombergTVPlus.us,https://i.imgur.com/xGlToly.png,https://bloomberg.com/media-manifest/streams/phoenix-us.m3u8
+Bloomberg Television (Europe),Internasional - Berita,ok,freetv,BloombergTVEurope.uk,https://i.imgur.com/OuogLHx.png,https://bloomberg.com/media-manifest/streams/eu.m3u8
+CBS News,Internasional - Berita,ok,freetv,CBSNews.us,https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cbs-news-us.png,https://dai.google.com/linear/hls/event/Sid4xiTQTkCT1SLu6rjUSQ/master.m3u8
+CBS News Los Angeles,Internasional - Berita,ok,us,CBSNewsLosAngeles.us,,https://dai.google.com/linear/hls/pa/event/K_2aA7OVRTacJJli1oSi8w/stream/42e4ec14-fe53-469b-bc85-677ed0b245f4:ATL/variant/344ab3b460bc514714f94805d600b130/bandwidth/2121247.m3u8
+CBS News – Pluto TV,Internasional - Berita,ok,freetv,,https://i.imgur.com/ApsK6Eq.png,https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6231ec4b62cd1f0007093c7b/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+CGTN,Internasional - Berita,ok,cn,CGTN.cn,,https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
+CGTN,Internasional - Berita,ok,cn,CGTN.cn,,https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8
+CGTN,Internasional - Berita,ok,cn,CGTN.cn,,https://0472.org/hls/cgtn.m3u8
+CGTN Documentary,Internasional - Berita,ok,cn,CGTNDocumentary.cn,,https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
+CGTN Documentary,Internasional - Berita,ok,cn,CGTNDocumentary.cn,,https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8
+CGTN Documentary English,Internasional - Berita,unknown,freetv,CGTNDocumentary.cn,https://i.imgur.com/JHv0WxM.png,https://news.cgtn.com/resource/live/document/cgtn-doc.m3u8
+CGTN Pусский,Internasional - Berita,unknown,freetv,CGTNRussian.cn,https://i.imgur.com/fMsJYzl.png,https://news.cgtn.com/resource/live/russian/cgtn-r.m3u8
+CGTN Spanish,Internasional - Berita,ok,cn,CGTNSpanish.cn,,http://45.186.106.147:8880/play/a06f/index.m3u8
+CGTN Spanish,Internasional - Berita,geo,cn,CGTNSpanish.cn,,http://45.165.82.19/test/index.m3u8
+CGTN العربية,Internasional - Berita,unknown,freetv,CGTNArabic.cn,https://i.imgur.com/fMsJYzl.png,https://arabic-livews.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
+CNA,Internasional - Berita,geo,freetv,CNA.al,https://i.imgur.com/X3ukD5t.png,https://live1.mediadesk.al/cnatvlive.m3u8
+DW English,Internasional - Berita,ok,de,DW.de,,https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8
+DW English,Internasional - Berita,ok,de,DW.de,,https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
+DW English,Internasional - Berita,ok,de,DW.de,,http://170.83.16.50/DW/index.m3u8
+Euronews,Internasional - Berita,ok,freetv,Euronews.pl,https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/bc84c3b7-6008-4ee3-8f6a-e4bb4365f082-width200-quality90.jpeg,https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8
+Euronews English,Internasional - Berita,ok,fr,EuronewsEnglish.fr,,https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8
+Euronews French,Internasional - Berita,ok,fr,EuronewsFrench.fr,,https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlzX0hMUw/playlist.m3u8
+Euronews French,Internasional - Berita,ok,fr,EuronewsFrench.fr,,https://cdn-euronews.akamaized.net/live/eds/euronews-fr/25026/index.m3u8
+Euronews German,Internasional - Berita,ok,fr,EuronewsGerman.fr,,https://575b7833.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0RldXRzY2hfSExT/playlist.m3u8
+Euronews German,Internasional - Berita,ok,fr,EuronewsGerman.fr,,https://cdn-euronews.akamaized.net/live/eds/euronews-de/25027/index.m3u8
+Euronews Greek,Internasional - Berita,ok,fr,EuronewsGreek.fr,,https://cdn-euronews.akamaized.net/live/eds/euronews-el/25068/index.m3u8
+Euronews Hungarian,Internasional - Berita,ok,fr,EuronewsHungarian.fr,,https://cdn-euronews.akamaized.net/live/eds/euronews-hu/25075/index.m3u8
+Euronews Hungarian,Internasional - Berita,ok,fr,EuronewsHungarian.fr,,https://budapest-cache-1.antik.sk/live/test_euronews_hu_1200_atk/playlist.m3u8
+Euronews Hungarian,Internasional - Berita,ok,freetv,EuronewsHungarian.fr,https://upload.wikimedia.org/wikipedia/commons/7/7e/Euronews._2016_logo.png,https://cdn-euronews.akamaized.net/live/eds/euronews-hu/25075/index.m3u8
+Euronews Portuguese,Internasional - Berita,ok,fr,EuronewsPortuguese.fr,,https://6e52fb8b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c1BvcnR1Z3Vlc19ITFM/playlist.m3u8
+Euronews Portuguese,Internasional - Berita,ok,fr,EuronewsPortuguese.fr,,https://cdn-euronews.akamaized.net/live/eds/euronews-pt/25040/index.m3u8
+Euronews Russian,Internasional - Berita,ok,fr,EuronewsRussian.fr,,https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8
+Euronews Russian,Internasional - Berita,unknown,fr,EuronewsRussian.fr,,http://tmptv.sunduk.tv/CH31/index.m3u8
+Euronews Spanish,Internasional - Berita,ok,fr,EuronewsSpanish.fr,,https://iptv.bitred.cl/euronews/index.m3u8
+Euronews Spanish,Internasional - Berita,ok,fr,EuronewsSpanish.fr,,https://cdn-euronews.akamaized.net/live/eds/euronews-es/25053/index.m3u8
+Euronews Spanish,Internasional - Berita,ok,fr,EuronewsSpanish.fr,,https://69c8e7fb.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/WGlhb21pLWV1X0V1cm9uZXdzU3BhbmlzaF9ITFM/playlist.m3u8
+Euronews in diretta,Internasional - Berita,ok,freetv,EuronewsItalian.fr,https://i.imgur.com/DUUxsO7.jpeg,https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/61b86ea479a4390007c6d5fc/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+Euronews – Pluto TV,Internasional - Berita,ok,freetv,,https://i.imgur.com/Zpf2ykM.png,https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/61b86ea479a4390007c6d5fc/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+France 24 English,Internasional - Berita,ok,fr,France24.fr,,https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8
+France 24 English,Internasional - Berita,ok,fr,France24.fr,,https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8
+France 24 English,Internasional - Berita,ok,fr,France24.fr,,http://170.83.16.50/FRANCE_24/index.m3u8
+NBC News,Internasional - Berita,ok,freetv,NBCNewsNow.us,https://i.imgur.com/v48mMRT.png,https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99984003
+NBC News NOW,Internasional - Berita,ok,us,NBCNewsNOW.us,,https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99984003
+NBC News NOW,Internasional - Berita,ok,us,NBCNewsNOW.us,,https://livehub-voidnet.onrender.com/cluster/streamcore/us/NBC_REDIS.m3u8
+NHK WORLD JAPAN,Internasional - Berita,ok,freetv,NHKWorldJapan.jp,https://i.imgur.com/Mhw1Ihk.png,https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
+NHK World Premium,Internasional - Berita,ok,jp,NHKWorldPremium.jp,,https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
+NHK World-Japan,Internasional - Berita,ok,jp,NHKWorldJapan.jp,,https://cdn.pishow.tv/ott/live/455/master.m3u8
+NHK World-Japan,Internasional - Berita,ok,jp,NHKWorldJapan.jp,,https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
+Reuters,Internasional - Berita,ok,freetv,ReutersTV.us,https://i.imgur.com/6eQ2nCJ.png,https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-rakutenuk/playlist.m3u8
+Reuters Now,Internasional - Berita,ok,us_xumo,ReutersTV.us,,https://amg00453-reuters-amg00453c1-xumo-us-2073.playouts.now.amagi.tv/reuters-reuters-hls/playlist.m3u8
+Reuters TV,Internasional - Berita,ok,uk_samsung,ReutersTV.us,,https://amg00453-reuters-amg00453c1-samsung-gb-2113.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-samsunggb/playlist.m3u8
+Sky News,Internasional - Berita,geo,freetv,SkyNews.uk,,https://linear021-gb-hls1-prd-ak.cdn.skycdp.com/Content/HLS_001_hd/Live/channel(skynews)/index_mob.m3u8
+Sky News Weather,Internasional - Berita,ok,freetv,SkyNewsWeather.uk,https://pbs.twimg.com/profile_images/1604994875459518464/lGt2wEqM_400x400.jpg,https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8
+Sky News العربية,Internasional - Berita,ok,freetv,SkyNewsArabia.ae,,https://stream.skynewsarabia.com/hls/sna.m3u8
+TRT World,Internasional - Berita,ok,tr,TRTWorld.tr,,https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8
+TRT World,Internasional - Berita,ok,tr,TRTWorld.tr,,https://cdn.pishow.tv/ott/live/266/master.m3u8
+TRT World,Internasional - Berita,ok,tr,TRTWorld.tr,,https://fta.ektv.in/live/416/master.m3u8
+Curiosity Explora,Internasional - Sains & Teknologi,ok,us_samsung,,,https://d2bvy2sb4c0dbv.cloudfront.net/CuriosityEspanol.m3u8
+Curiosity NOW EN,Internasional - Sains & Teknologi,ok,de,CuriosityNOW.de,,https://eafbca58.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/U2VsZWN0VFZfQ3VyaW9zaXR5Tk9XVVNfSExT/playlist.m3u8
+Curiosity Now,Internasional - Sains & Teknologi,ok,uk_samsung,CuriosityNOW.de,,https://amg00170-amg00170c4-samsung-gb-4232.playouts.now.amagi.tv/playlist.m3u8
+Discovery Science,Internasional - Sains & Teknologi,ok,us,DiscoveryScience.us,,http://23.237.104.106:8080/USA_SCIENCE/index.m3u8
+Discovery Science,Internasional - Sains & Teknologi,ok,us,DiscoveryScience.us,,http://edge02.cdn.omxx.net/live/en/us/unit/science/index.m3u8
+Genesis Science Network,Internasional - Sains & Teknologi,ok,us,GenesisScienceNetwork.us,,https://2-fss-1.streamhoster.com/pl_122/amlst:206018-2645902/playlist.m3u8
+Iraq Future,Internasional - Sains & Teknologi,ok,freetv,IraqFuture.iq,https://i.imgur.com/Z7woTe5.png,https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_040/Stream/playlist.m3u8
+Mystery Science Theater 3000,Internasional - Sains & Teknologi,ok,us_samsung,MysteryScienceTheater3000.us,,https://d1c73nj8qxp55a.cloudfront.net/Mystery_Science_Theater_3000.m3u8
+Mystery Science Theater 3000,Internasional - Sains & Teknologi,ok,us_xumo,MST3K.us,,https://amg00163-shoutfactory-mst3k-xumo-r2pwd.amagi.tv/playlist.m3u8
+Science & Vie TV,Internasional - Sains & Teknologi,ok,fr,ScienceVieTV.fr,,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playlist.m3u8
+Space Live,Internasional - Sains & Teknologi,ok,uk_samsung,SpaceLivepoweredbysen.uk,,https://d111bsx9oooqoh.cloudfront.net/playlist.m3u8
+Space Live powered by sen,Internasional - Sains & Teknologi,ok,uk,SpaceLivepoweredbysen.uk,,https://linear-1224.frequency.stream/dist/lg-uk/1224/hls/master/playlist.m3u8
+TED,Internasional - Sains & Teknologi,ok,us_samsung,TED.us,,https://d1b16tvvxk3tnu.cloudfront.net/TED.m3u8
+Alone By History,Internasional - Sejarah,ok,us_samsung,,,https://d3181anftsyl2u.cloudfront.net/v1/aenetworks_alone_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+American Pickers by History,Internasional - Sejarah,ok,us_samsung,,,https://pb-k9ikw6ov8z4qi.akamaized.net/American_Pickers_by_History.m3u8
+Ancient Aliens,Internasional - Sejarah,ok,us_samsung,,,https://pb-pp8kvdgef1gx5.akamaized.net/v1/ae_networks_ancientaliens_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+Antiques Roadshow PBS,Internasional - Sejarah,ok,us_xumo,PBSAntiquesRoadshow.us,,https://amg00953-pbsusa-antiroadshow-xumo-x6ud5.amagi.tv/playlist.m3u8
+Antiques Roadshow UK,Internasional - Sejarah,ok,us_samsung,AntiquesRoadshowUK.us,,https://dbbg0ax8bgo7d.cloudfront.net/playlist.m3u8
+Antiques Roadshow UK,Internasional - Sejarah,ok,us_xumo,AntiquesRoadshowUK.us,,https://bbc-antiquesroadshowuk-1-us.xumo.wurl.tv/playlist.m3u8
+Autentic History,Internasional - Sejarah,ok,de,AutenticHistory.de,,https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/playlist.m3u8
+Autentic History,Internasional - Sejarah,ok,uk_samsung,AutenticHistory.de,,https://autentic-autentichistory-1-gb.samsung.wurl.tv/playlist.m3u8
+History,Internasional - Sejarah,ok,us,History.us,,http://212.5.144.156:8080/history/index.m3u8
+History,Internasional - Sejarah,ok,us,History.us,,http://edge02.cdn.omxx.net/live/en/us/unit/history/index.m3u8
+History & Warfare Now,Internasional - Sejarah,ok,us_samsung,,,https://d1nzda2a2b3swt.cloudfront.net/History_Warfare_Now.m3u8
+History (Poland),Internasional - Sejarah,unknown,freetv,History.pl,https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png,http://92.114.85.87:8015/play/a00c/index.m3u8
+History 365,Internasional - Sejarah,ok,us_samsung,,,https://pb-162j8hrspp1iq.akamaized.net/History_365.m3u8
+History Hit,Internasional - Sejarah,ok,us_plex,HistoryHit.uk,,https://lds-timeline-plex.amagi.tv/playlist.m3u8
+History Hit,Internasional - Sejarah,ok,uk_samsung,HistoryHit.uk,,https://timeline-samsung-uk.amagi.tv/playlist.m3u8
+History Hit,Internasional - Sejarah,ok,uk_rakuten,HistoryHit.uk,,https://lds-timeline-rakuten.amagi.tv/playlist.m3u8
+History Hunters,Internasional - Sejarah,ok,uk_samsung,,,https://amg00841-amg00841c9-samsung-gb-3032.playouts.now.amagi.tv/playlist/amg00841-aeemeafast-historyhunterssamsung-samsunggb/playlist.m3u8
+History Hunters,Internasional - Sejarah,ok,uk_rakuten,,,https://amg00841-amg00841c7-rakuten-uk-2820.playouts.now.amagi.tv/playlist/amg00841-aeemeafast-historyhuntersrakuten-rakutenuk/playlist.m3u8
+Military History,Internasional - Sejarah,ok,us,MilitaryHistory.us,,https://frndly.keralive.workers.dev/v1/master/840a24ccd7c75076211d060179b3ad0c64fdc6ca/militaryhistory_live_nr/ab44a8245afe413db1169317ee5cda08/index.m3u8?type=ae2
+Modern Marvels Presented by History,Internasional - Sejarah,ok,us_samsung,,,https://pb-m89wlp8flmjzf.akamaized.net/v1/aenetworks_modernmarvels_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+PBS Antiques Roadshow,Internasional - Sejarah,ok,us_samsung,PBSAntiquesRoadshow.us,,https://pb-ft51qiiwihqtb.akamaized.net/PBS_Antiques_Roadshow.m3u8
+Polsat Viasat History,Internasional - Sejarah,ok,freetv,PolsatViasatHistory.pl,https://i.imgur.com/X16UGUf.png,http://185.227.34.179:8080/polsat-viasat-history-hd/index.m3u8
+TVS Hollywood History,Internasional - Sejarah,ok,us,TVSHollywoodHistory.us,,https://rpn.bozztv.com/gusa/gusa-tvshollywoohistory/index.m3u8
+True History Channel,Internasional - Sejarah,ok,us_xumo,,,https://linear-188.frequency.stream/dist/xumo/188/hls/master/playlist.m3u8
+Viasat History,Internasional - Sejarah,unknown,freetv,ViasatHistory.hu,,http://141.94.193.53:80/Viasat_History_HD/index.m3u8
+Xtreme Outdoor Presented by HISTORY,Internasional - Sejarah,ok,us_samsung,,,https://dxagbr7yc4m1d.cloudfront.net/v1/aenetworks_skills_thrills_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+Documentary+,Internasional - Edukasi & Dokumenter,ok,us,DocumentaryPlus.us,,https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8
+Documentary+,Internasional - Edukasi & Dokumenter,ok,us_samsung,DocumentaryPlus.us,,https://d1kx9y4yhe8h6h.cloudfront.net/playlist.m3u8
+Docurama,Internasional - Edukasi & Dokumenter,unknown,freetv,Docurama.us,https://i.imgur.com/bNg8mze.png,https://cinedigm.vo.llnwd.net/conssui/amagi_hls_data_xumo1234A-docuramaA/CDN/master.m3u8
+Education TV,Internasional - Edukasi & Dokumenter,ok,freetv,EdutainmentTV.mn,,https://cdn4.skygo.mn/live/disk1/Education/HLSv3-FTA/Education.m3u8
+First Channel /Education/ (2TV),Internasional - Edukasi & Dokumenter,ok,freetv,2TV.ge,,https://tv.cdn.xsg.ge/gpb-2tv/index.m3u8
+Modern Marvels,Internasional - Edukasi & Dokumenter,ok,uk_samsung,,,https://e5fd8762.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9Nb2Rlcm5NYXJ2ZWxzX0hMUw/playlist.m3u8
+Monroe Community Media Education Channel,Internasional - Edukasi & Dokumenter,geo,us,MonroeCommunityMediaEducationChannel.us,,https://reflect-monroe-public-access.cablecast.tv/live-4/live/stream-2/live.m3u8
+Natick Education Channel,Internasional - Edukasi & Dokumenter,ok,us,NatickEducationChannel.us,,https://livestream.telvue.com/natickpegasus1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+PBS America,Internasional - Edukasi & Dokumenter,ok,uk,PBSAmerica.uk,,http://185.19.191.2:8090/PBS/index.m3u8
+Pluto TV Documentaries,Internasional - Edukasi & Dokumenter,ok,freetv,,https://i.imgur.com/Mr4ZsNZ.png,http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5b85a7582921777994caea63/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=91&deviceId=5b85a7582921777994caea63&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false
+RT Documentary English,Internasional - Edukasi & Dokumenter,ok,freetv,RTDoc.ru,https://i.imgur.com/ZEi1Wgn.png,https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8
+ANIMAL KINGDOM,Internasional - Flora & Fauna,unknown,de,ANIMALKINGDOM.de,,https://cdn6.goprimetime.info/feed/202306140918/LC18/index.m3u8
+Animal Planet,Internasional - Flora & Fauna,ok,us,AnimalPlanet.us,,http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
+Animal Planet,Internasional - Flora & Fauna,ok,uk,AnimalPlanet.uk,,http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
+Animal Planet Europe,Internasional - Flora & Fauna,ok,uk,AnimalPlanetEurope.uk,,http://edge02.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
+Better Life Nature Channel,Internasional - Flora & Fauna,ok,us,BetterLifeNatureChannel.us,,https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
+Brave Wilderness,Internasional - Flora & Fauna,ok,us_samsung,,,https://d95zc3i1pxhs7.cloudfront.net/playlist.m3u8
+Earth Touch,Internasional - Flora & Fauna,ok,uk_samsung,,,https://amg01823-earthtouch-amg01823c1-samsung-gb-862.playouts.now.amagi.tv/playlist/amg01823-earthtouch-earthtouch-samsunggb/playlist.m3u8
+Love Nature,Internasional - Flora & Fauna,ok,us_xumo,LoveNature.ca,,https://amg01515-amg01515c26-xumo-us-4765.playouts.now.amagi.tv/playlist.m3u8
+Love Nature 4K,Internasional - Flora & Fauna,ok,us_samsung,LoveNature.ca,,https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
+Ocean Vibes,Internasional - Flora & Fauna,ok,us_samsung,,,https://pb-vt93jy06rfty1.akamaized.net/SONOS45.m3u8
+PBS Nature,Internasional - Flora & Fauna,ok,us_samsung,PBSNature.us,,https://d3mr43kyql7wgk.cloudfront.net/PBS_Nature.m3u8
+PBS Nature,Internasional - Flora & Fauna,ok,us_xumo,PBSNature.us,,https://amg01597-wnetnewyorkpubl-pbsnature-xumo-8xorq.amagi.tv/playlist.m3u8
+Polsat Viasat Nature,Internasional - Flora & Fauna,unknown,freetv,PolsatViasatNature.pl,https://i.imgur.com/TUcM0oS.png,http://92.114.85.87:8016/play/a004/index.m3u8
+Real Wild,Internasional - Flora & Fauna,ok,uk_samsung,RealWild.uk,,https://lds-realwild-samsunguk.amagi.tv/playlist.m3u8
+Real Wild,Internasional - Flora & Fauna,ok,uk_rakuten,RealWild.uk,,https://lds-realwild-rakuten.amagi.tv/playlist.m3u8
+Viasat Nature,Internasional - Flora & Fauna,unknown,freetv,,,http://141.94.193.53:80/Viasat_Nature_HD/index.m3u8
+Wild Nature,Internasional - Flora & Fauna,ok,us_stirr,,,https://dhiy0zcig7ty1.cloudfront.net/scheduler/scheduleMaster/491.m3u8
+Wild Planet,Internasional - Flora & Fauna,ok,uk_samsung,,,https://d1h8whhtg5u7om.cloudfront.net/WildPlanet_GB.m3u8
+24 Hour Free Movies,Film Gratis,ok,us_stirr,24HourFreeMovies.us,,https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145.m3u8
+70s Cinema,Film Gratis,ok,freetv,,https://i.imgur.com/wk9Baz9.png,http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f4d878d3d19b30007d2e782/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=96&deviceId=5f4d878d3d19b30007d2e782&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false
+ABN Bible Movies,Film Gratis,ok,us,ABNBibleMoviesChannel.us,,https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8
+Action Hollywood Movies,Film Gratis,ok,freetv,,,https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
+Bizzarro Movies,Film Gratis,unknown,freetv,,https://i.imgur.com/EbDLnZB.png,https://minerva-bizzarromovies-1-it.samsung.wurl.tv/playlist.m3u8
+Black Cinema,Film Gratis,ok,freetv,,https://i.imgur.com/Zh1QGW9.png,http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/58af4c093a41ca9d4ecabe96/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=80&deviceId=58af4c093a41ca9d4ecabe96&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false
+CND Film Middle School Channel,Film Gratis,ok,cn,CNDFilmMiddleSchoolChannel.cn,,http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8
+CND Film Middle School Channel,Film Gratis,geo,cn,CNDFilmMiddleSchoolChannel.cn,,http://live2.rxip.sc96655.com/live/zxs_4000.m3u8?A=&E=&K=&P=&S=&U=
+CTB Perth Movies,Film Gratis,unknown,au,CTBPerthMoviesChannel.au,,https://movies.ctbperth.net.au/hls/stream.m3u8
+Cinema,Film Gratis,ok,freetv,Cinema.mn,,https://cdn4.skygo.mn/live/disk1/CinemaTV/HLSv3-FTA/CinemaTV.m3u8
+Cinema Segreto,Film Gratis,unknown,freetv,,https://i.imgur.com/pID3ZGx.png,https://minerva-cinemasegreto-1-it.samsung.wurl.tv/playlist.m3u8
+Classic Cinema,Film Gratis,ok,us,ClassicCinema.us,,https://rpn.bozztv.com/gusa/gusa-classiccinema/index.m3u8
+Classic Movies,Film Gratis,ok,freetv,,https://i.imgur.com/feWPHep.png,http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/561c5b0dada51f8004c4d855/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=106&deviceId=561c5b0dada51f8004c4d855&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false
+Enter-Film,Film Gratis,geo,freetv,EnterFilm.ua,,http://stream.mcquack.net/322/index.m3u8
+FMH Movies,Film Gratis,ok,us,FMHMovies.us,,http://45.186.254.75:8000/play/a07j/index.m3u8
+Film Azione – Pluto TV,Film Gratis,ok,freetv,PlutoTVFilmAzioneItaly.it,https://i.imgur.com/ZmAuf3H.png,https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608aa20a2e7f270007c4878d/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+Film Classici – Pluto TV,Film Gratis,ok,freetv,PlutoTVFilmClassiciItaly.it,https://i.imgur.com/jNyZPLV.png,https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608aa3c446d73500075f0e24/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+Film Commedia – Pluto TV,Film Gratis,ok,freetv,PlutoTVFilmCommediaItaly.it,https://i.imgur.com/cSKaVHW.png,https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608aa512d67fd900072323db/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+Film Drama – Pluto TV,Film Gratis,ok,freetv,PlutoTVFilmDramaItaly.it,https://i.imgur.com/X8jimKP.png,https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608aa42b5c2b8f0007197529/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+Film Romantici – Pluto TV,Film Gratis,ok,freetv,PlutoTVFilmRomanticiItaly.it,https://i.imgur.com/KxPsLG3.png,https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608aa4a4cc92820007b663af/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+Film Thriller – Pluto TV,Film Gratis,ok,freetv,PlutoTVFilmThrillerItaly.it,https://i.imgur.com/hIWMGRW.png,https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608aa5e995132a00075f7005/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+Film – Pluto TV,Film Gratis,ok,freetv,PlutoTVFilmItaly.it,https://i.imgur.com/QeFc7F3.png,https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608aa17fb9f4490007e6419a/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+Film+,Film Gratis,unknown,freetv,Film+.hu,https://www.tvmustra.hu/logok/csatikon/filmplussz.gif,http://141.94.193.53:80/Film+_HD/index.m3u8
+FilmRise Movies,Film Gratis,unknown,freetv,FilmRiseFreeMovies.us,https://i.imgur.com/jGzMaRD.png,http://dai2.xumo.com/xumocdn/p=roku/amagi_hls_data_xumo1212A-filmrisefreemovies/CDN/playlist.m3u8
+GREAT! movies,Film Gratis,ok,uk,GREATmovies.uk,,https://amg01753-narrativeuk-amg01753c3-lg-gb-1833.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatmovies-lggb/playlist.m3u8
+Genie K Movie,Film Gratis,ok,us_samsung,,,https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=US200001137&channel_id=newid_350&tp=samsung_tvplus
+Gravitas Movies,Film Gratis,ok,us_samsung,GravitasMovies.us,,https://d6dg3ebeih71x.cloudfront.net/Gravitas_Movies.m3u8
+Great! Movies,Film Gratis,ok,uk_samsung,GREATmovies.uk,,https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/playlist/amg01753-narrativeentert-greatmovies-samsunguk/playlist.m3u8
+Great! Movies,Film Gratis,ok,freetv,GreatMovies.uk,https://upload.wikimedia.org/wikipedia/en/thumb/9/92/Great%21_Movies_logo_2021.svg/500px-Great%21_Movies_logo_2021.svg.png,https://amg01753-narrativeuk-amg01753c3-lg-gb-1833.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatmovies-lggb/playlist.m3u8
+Grjngo Western Movies,Film Gratis,ok,uk_samsung,GrjngoWesternMovies.de,,https://amogonetworx-grjngo-3-gb.samsung.wurl.tv/playlist.m3u8
+Hallmark Movies & More,Film Gratis,ok,us,HallmarkMoviesMore.us,,https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709
+Hallmark Movies & More,Film Gratis,ok,us_samsung,HallmarkMoviesMore.us,,https://pb-clwlfvkqpn19r.akamaized.net/Hallmark_Movies_&_More.m3u8
+Harbin Movie Channel,Film Gratis,ok,cn,HarbinMovieChannel.cn,,http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8
+Icon Film Channel,Film Gratis,ok,uk_samsung,,,https://iconfilmsdistribution-iconfilmchannelclassics-1-gb.samsung.wurl.tv/playlist.m3u8
+Jiangxi Movie Channel,Film Gratis,geo,cn,JiangxiMovieChannel.cn,,https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv4.m3u8
+Jilin Movie Channel,Film Gratis,unknown,cn,JilinMovieChannel.cn,,https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c4bacdc89941eb85d12/index.m3u8
+La7 Cinema,Film Gratis,unknown,freetv,LA7.Cinema.it,https://i.imgur.com/khPweok.png,https://viamotionhsi.netplus.ch/live/eds/la7d/browser-HLS8/la7d.m3u8
+Lifetime Movie Favorites,Film Gratis,ok,us_samsung,,,https://pb-137agpk5fqieb.akamaized.net/v1/aenetworks_holidaymoviefavorites_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+Lifetime Movies,Film Gratis,ok,us,LifetimeMovies.us,,http://23.237.104.27:8080/USA_LMN/index.m3u8
+Lifetime Movies,Film Gratis,ok,uk_samsung,,,https://amg00276-amg00276c21-samsung-gb-5270.playouts.now.amagi.tv/playlist.m3u8
+Lifetime Movies Love & Drama,Film Gratis,ok,us_samsung,,,https://d1s7megtamek6r.cloudfront.net/Lifetime_Love_and_Drama.m3u8
+Maverick Black Cinema,Film Gratis,ok,us_samsung,MaverickBlackCinema.us,,https://maverick-maverick-black-cinema-1-us.samsung.wurl.tv/playlist.m3u8
+Movies!,Film Gratis,geo,us,Movies.us,,https://bozztv.com/dvrfl03/hdirect/hdirect-ovair1-movies!/index.m3u8
+Movies! KPVM-LD,Film Gratis,ok,us,Movies.us,,https://2-fss-2.streamhoster.com/pl_120/206858-4412962-1/playlist.m3u8
+MyTime Movie Network,Film Gratis,ok,us_samsung,MyTimeMovieNetworkEast.us,,https://mytimeuk-rakuten-samsung.amagi.tv/playlist.m3u8
+MyTime Movie Network,Film Gratis,ok,uk_samsung,MyTimeMovieNetwork.uk,,https://appletree-mytimeuk-samsung.amagi.tv/playlist.m3u8
+MyTime Movie Network,Film Gratis,ok,uk_rakuten,MyTimeMovieNetwork.uk,,https://appletree-mytimeuk-rakuten.amagi.tv/playlist.m3u8
+Nova Cinema,Film Gratis,ok,freetv,NovaCinema.cz,https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-cinema-cz.png,https://sktv.mxnticek.eu/new/stream.php?ch=NovaCinema
+OUTflix Movies,Film Gratis,ok,us_samsung,,,https://dg37ei3o66x3s.cloudfront.net/OutTV_US.m3u8
+Paramount Movie Channel,Film Gratis,ok,freetv,,https://i.imgur.com/CfqRav0.png,http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5cb0cae7a461406ffe3f5213/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=100&deviceId=5cb0cae7a461406ffe3f5213&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false
+Pluto TV Crime Movies,Film Gratis,ok,freetv,,https://i.imgur.com/PlAQrIb.png,http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f4d8594eb979c0007706de7/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=73&deviceId=5f4d8594eb979c0007706de7&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false
+Pluto TV Cult Films,Film Gratis,ok,freetv,,https://i.imgur.com/kD3SkoC.png,http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5c665db3e6c01b72c4977bc2/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=109&deviceId=5c665db3e6c01b72c4977bc2&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false
+Rai Movie,Film Gratis,geo,freetv,RaiMovie.it,https://i.imgur.com/RKpO8CE.png,https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=747002&output=7&forceUserAgent=rainet/4.0.5
+Rotana Cinema,Film Gratis,geo,freetv,RotanaCinema.eg,,https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8
+Rotana Cinema KSA,Film Gratis,geo,freetv,RotanaCinemaKSA.sa,https://i.imgur.com/pGgp38I.png,https://rotana.hibridcdn.net/rotananet/cinema_net-7Y83PP5adWixDF93/playlist.m3u8
+SBS World Movies,Film Gratis,geo,freetv,SBSWorldMovies.au,https://i.imgur.com/V6hhtCx.png,https://i.mjh.nz/.r/sbs-4syd.m3u8
+Sparkle Movies,Film Gratis,ok,uk_samsung,,,https://candlelightmedia-sparklemovies-1-gb.samsung.wurl.tv/playlist.m3u8
+TCM Cinema,Film Gratis,ok,fr,TCMCinema.fr,,http://edge02.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
+TF1 Series Films,Film Gratis,ok,fr,TF1SeriesFilms.fr,,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8
+TVS Classic Movies,Film Gratis,ok,us,TVSClassicMovies.us,,https://rpn.bozztv.com/gusa/gusa-tvsclassicmovies/index.m3u8
+TVS Drive In Movie,Film Gratis,ok,us,TVSDriveInMovie.us,,https://rpn.bozztv.com/gusa/gusa-tvsdriveinmovie/index.m3u8
+TVS Nostalgia Movies,Film Gratis,ok,us,TVSNostalgiaMovies.us,,https://rpn.bozztv.com/gusa/gusa-tvsNostalgiaMovies/index.m3u8
+TVS Western Movie,Film Gratis,ok,us,TVSWesternMovie.us,,https://rpn.bozztv.com/gusa/gusa-tvswesternmovies/index.m3u8
+The Movie Channel,Film Gratis,ok,us,TheMovieChannel.us,,http://edge02.cdn.omxx.net/live/en/us/unit/the_movie_channel/index.m3u8
+Toonami Aftermath Movies,Film Gratis,ok,us,,,http://api.toonamiaftermath.com:3000/movies/playlist.m3u8
+Universal Cinema,Film Gratis,ok,us,UniversalCinema.us,,http://45.167.1.138:8000/play/a06m
+Universal Cinema,Film Gratis,unknown,us,UniversalCinema.us,,http://168.196.127.137:6001/play/a09b/index.m3u8
+Whiplash Cinema,Film Gratis,ok,us,WhiplashCinema.us,,https://cdn.whiplash.cc/whiplash-cinema/index.m3u8
+beIN Movies 1 Premiere,Film Gratis,ok,qa,beINMovies1Premiere.qa,,http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8
+beIN Movies 2 Action,Film Gratis,ok,qa,beINMovies2Action.qa,,http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8
+beIN Movies 3 Drama,Film Gratis,ok,qa,beINMovies3Drama.qa,,http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8
+beIN Movies 4 Family,Film Gratis,ok,qa,beINMovies4Family.qa,,http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8
+wedotv Movies,Film Gratis,ok,uk_samsung,wedotvMovies.ch,,https://videosolu-w4freemovies-samsunguk-jpmp3.amagi.tv/playlist/videosolu-w4freemovies-samsunguk/playlist.m3u8
+FilmRise Classic TV,Serial TV Gratis,ok,us,FilmRiseClassicTV.us,,https://d2tv4k5moji5m7.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lu4pzh9l4b57p/master.m3u8
+Series K Edge,Serial TV Gratis,unknown,us_samsung,,,https://d3mznj2vub522l.cloudfront.net/playlist.m3u8
+Series K Heart,Serial TV Gratis,unknown,us_samsung,,,https://d28efmnqar6ea8.cloudfront.net/playlist.m3u8
+Series K Legacy,Serial TV Gratis,unknown,us_samsung,,,https://d2uvezlpjwbhrx.cloudfront.net/playlist.m3u8
+Star Trek: The Original Series – Pluto TV,Serial TV Gratis,ok,freetv,,https://i.imgur.com/VnUrFqB.png,https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6581a09edfed030008e12b39/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+beIN Series 1,Serial TV Gratis,ok,qa,beINSeries1.qa,,http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8
+beIN Series 2,Serial TV Gratis,ok,qa,beINSeries2.qa,,http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8
+ANIME x HIDIVE,Anime Jepang,ok,us_samsung,AnimexHIDIVE.us,,https://d3f088nnrrvkwf.cloudfront.net/v1/amc_anime_x_hidive_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+Anime – Pluto TV,Anime Jepang,ok,freetv,,https://i.imgur.com/rhVF0eC.png,https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/65b90daed77d450008a43345/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+FilmRise Anime,Anime Jepang,ok,us_samsung,FilmRiseAnime.us,,https://dvu7aia8rjlfm.cloudfront.net/master.m3u8
+Mr. Bean Anime,Anime Jepang,ok,uk_rakuten,MrBeanAnimated.uk,,https://amg00627-amg00627c28-rakuten-uk-3984.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanukcc-rakutenuk/playlist.m3u8
+RetroCrush,Anime Jepang,ok,us_samsung,RetroCrush.us,,https://d2nqmwm1ndpgi2.cloudfront.net/playlist.m3u8
+BabyFirst,Internasional - Kartun & Anak,ok,us,BabyFirst.us,,https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
+BabyFirst Spanish,Internasional - Kartun & Anak,ok,us,BabyFirst.us,,http://181.78.106.127:5000/play/a0sa/index.m3u8
+BabyFirst Spanish,Internasional - Kartun & Anak,ok,us,BabyFirst.us,,http://186.33.57.100:8000/play/a1i2/index.m3u8
+HappyKids,Internasional - Kartun & Anak,ok,us,HappyKids.us,,https://mumbai-edge.smartplaytv.in/HappyKids/index.m3u8
+HappyKids,Internasional - Kartun & Anak,ok,us_samsung,HappyKids.us,,https://dil9xdvretp0f.cloudfront.net/index.m3u8
+Kartoon Channel!,Internasional - Kartun & Anak,ok,us,KartoonChannel.us,,https://hlspackager.akamaized.net/live/DB/KARTOON_CHANNEL/HLS/KARTOON_CHANNEL.m3u8
+Kartoon Channel!,Internasional - Kartun & Anak,ok,us_samsung,KartoonChannel.us,,https://d2z0ysa6dgxhlc.cloudfront.net/kchan.m3u8
+Kidoodle.TV,Internasional - Kartun & Anak,unknown,us_samsung,KidoodleTV.ca,,https://amg07653-apmc-amg07653c9-samsung-us-8740.playouts.now.amagi.tv/playlist.m3u8
+Moonbug,Internasional - Kartun & Anak,ok,us_samsung,MoonbugKids.uk,,https://dq2a9ghraf7sw.cloudfront.net/Moonbug.m3u8
+Moonbug Kids,Internasional - Kartun & Anak,ok,uk,MoonbugKids.uk,,https://mumbai-edge.smartplaytv.in/Moonbug/index.m3u8
+Moonbug Kids,Internasional - Kartun & Anak,ok,uk,MoonbugKids.uk,,https://tvsen6.aynaott.com/MoonbugKids/index.m3u8
+Mr Bean Animated,Internasional - Kartun & Anak,ok,uk_samsung,MrBeanAnimated.uk,,https://amg00627-amg00627c23-samsung-gb-3927.playouts.now.amagi.tv/playlist.m3u8
+PBS Kids,Internasional - Kartun & Anak,ok,us,PBSKids.us,,https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
+PBS Kids Hawaii,Internasional - Kartun & Anak,ok,us,PBSKidsHawaii.us,,https://livestream.pbskids.org/out/v1/aa31792fee094b24b09045483f04d150/hast.m3u8
+Ryan and Friends,Internasional - Kartun & Anak,ok,us_samsung,RyanandFriends.us,,https://d3a0tomzw8z726.cloudfront.net/Ryan_and_Friends.m3u8
+Toon Goggles,Internasional - Kartun & Anak,ok,us,ToonGoggles.us,,https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=37
+Toon Goggles,Internasional - Kartun & Anak,ok,us_samsung,ToonGoggles.us,,https://d1eg24xrsfr6kv.cloudfront.net/tg/tg/tg.m3u8
+Toon Goggles,Internasional - Kartun & Anak,ok,us_xumo,ToonGoggles.us,,https://tg-tg-xumo.otteravision.com/tg/tg/tg.m3u8
+Toon Goggles Junior,Internasional - Kartun & Anak,ok,us_samsung,TGJunior.us,,https://d3i6upqaqzosi1.cloudfront.net/tg/jr_us/tg_jr_us.m3u8
+pocket.watch Game On,Internasional - Kartun & Anak,ok,us_samsung,pocketwatch.us,,https://dl74gpgmnb7i8.cloudfront.net/pocketwatch_GameOn.m3u8
+Autentic Travel,Internasional - Hiburan,ok,de,AutenticTravel.de,,https://cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticTravel/playlist.m3u8
+Autentic Travel,Internasional - Hiburan,ok,uk_samsung,AutenticTravel.de,,https://autentic-autentictravel-1-gb.samsung.wurl.tv/playlist.m3u8
+BBC Comedy,Internasional - Hiburan,ok,us_samsung,,,https://d1em2hga7sgumq.cloudfront.net/playlist.m3u8
+BBC Food,Internasional - Hiburan,ok,us_samsung,BBCFood.us,,https://d1e9r0b71zfwk7.cloudfront.net/playlist.m3u8
+BBC Food,Internasional - Hiburan,ok,freetv,BBCFood.us,https://i.imgur.com/N3xiz4m.png,https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5fb5844bf5514d0007945bda/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+BBC Top Gear,Internasional - Hiburan,ok,us_xumo,,,https://amg00793-amg00793c5-xumo-us-2664.playouts.now.amagi.tv/bbcstudios-bbctopgear8min-all/playlist.m3u8
+BET x Tyler Perry Comedy,Internasional - Hiburan,ok,us_samsung,,,https://d3vmpkkd3o2grv.cloudfront.net/playlist.m3u8
+Comedy Central,Internasional - Hiburan,ok,us,ComedyCentral.us,,http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8
+Comedy Central,Internasional - Hiburan,ok,us,ComedyCentral.us,,http://edge02.cdn.omxx.net/live/en/us/unit/comedy_central/index.m3u8
+Comedy Central,Internasional - Hiburan,ok,uk,ComedyCentral.uk,,http://85.237.89.70:9590/uk-s/Comedy-Central-HD/index.m3u8
+Comedy Central,Internasional - Hiburan,ok,de,ComedyCentral.de,,https://ma.anixa.tv/clips/stream/comedy_central/playlist.php
+Comedy Central,Internasional - Hiburan,ok,fr,ComedyCentral.fr,,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central/live.livx/playlist.m3u8
+Comedy Central HD,Internasional - Hiburan,ok,fr,ComedyCentral.fr,,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/playlist.m3u8
+Comedy Dynamics,Internasional - Hiburan,ok,us_samsung,ComedyDynamics.us,,https://d3a5mry3t5fzw9.cloudfront.net/playlist.m3u8
+Comedy Dynamics,Internasional - Hiburan,ok,us_xumo,ComedyDynamics.us,,https://linear-903.frequency.stream/dist/xumo/903/hls/master/playlist.m3u8
+Dry Bar Comedy,Internasional - Hiburan,ok,us_samsung,DryBarComedyPlus.us,,https://drybar-drybarcomedy-1-us.samsung.wurl.tv/playlist.m3u8
+Drybar Comedy,Internasional - Hiburan,ok,freetv,DryBarComedy.us,https://i.imgur.com/EldlmTp.png,https://drybar-drybarcomedy-1-us.samsung.wurl.tv/playlist.m3u8
+FILMBOX+ Comedy,Internasional - Hiburan,unknown,freetv,FILMBOXPlusComedy.pl,https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png,http://92.114.85.87:8008/play/a009/index.m3u8
+FZTV-3 Lifestyle Channel 生活频道,Internasional - Hiburan,ok,freetv,FZTV3.cn,https://i.imgur.com/jt7CWDT.png,http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
+FailArmy,Internasional - Hiburan,ok,us_samsung,FailArmy.us,,https://pb-w5ixcojas1swl.akamaized.net/playlist.m3u8
+FailArmy,Internasional - Hiburan,ok,uk_samsung,FailArmy.us,,https://failarmy-international-gb.samsung.wurl.tv/playlist.m3u8
+FailArmy,Internasional - Hiburan,ok,freetv,,https://i.imgur.com/WupT16d.jpg,https://failarmy-international-it.samsung.wurl.tv/playlist.m3u8
+FailArmy Poland,Internasional - Hiburan,ok,freetv,FailArmy.us,https://i.imgur.com/VIpQJxL.png,https://bd93cfed.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZhaWxBcm15X0hMUw/playlist.m3u8
+FashionTV Paris L'Original,Internasional - Hiburan,ok,fr,FashionTVParisLOriginal.fr,,https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
+FashionTV Secrets,Internasional - Hiburan,ok,fr,FashionTVSecrets.fr,,https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=67c0c39764ad6f7dab07aa0b&AV_APPNAME=[ADS.APP_NAME]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_CCPA=[ADS.US_PRIVACY]&AV_CLIENT_SECTION=ftv_secrets&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_CAT=IAB7&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_EPISODE=&AV_CONTENT_GENRE=fashion+and+lifestyle&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_KEYWORDS=&AV_CONTENT_LANGUAGE=en&AV_CONTENT_LENGTH=&AV_CONTENT_NETWORK=&AV_CONTENT_PROVIDER=FTV&AV_CONTENT_RATING=R&AV_CONTENT_SEASON=&AV_CONTENT_SERIES=&AV_CONTENT_TITLE=&AV_CONTENT_URL=&AV_DNT=[ADS.DNT]&AV_GDPR=[ADS.GDPR]&AV_HEIGHT=[ADS.H]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_OSVERS=[ADS.DEVICE_OSV]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_VAUTH=[ADS.VAUTH]&AV_WIDTH=[ADS.W]&Content_Id=[ADS.ADS_CONTENTID]&ads.vidaa_ads_param=1191723366&cb=[CACHEBUSTER]&content_channel_name=ftv+-fashiontv+Secrets&content_livestream=1
+Food Network,Internasional - Hiburan,ok,us,FoodNetwork.us,,http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
+Food Network,Internasional - Hiburan,ok,us,FoodNetwork.us,,http://212.5.144.156:8080/foodnetwork/index.m3u8
+Food Network,Internasional - Hiburan,ok,us,FoodNetwork.us,,http://edge02.cdn.omxx.net/live/en/us/unit/food_network/index.m3u8
+Food Network,Internasional - Hiburan,ok,freetv,Food.Network.it,https://i.imgur.com/i60OYr9.png,https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8
+Food Network EMEA,Internasional - Hiburan,ok,us,FoodNetworkEMEA.us,,http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8
+Guangxi Variety & Travel Channel,Internasional - Hiburan,unknown,cn,GuangxiVarietyTravelChannel.cn,,http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1
+Hunan Entertainment Channel,Internasional - Hiburan,ok,cn,HunanEntertainmentChannel.cn,,http://192.151.150.154/live/hnyl.m3u8
+Jilin Lifestyle Channel,Internasional - Hiburan,unknown,cn,JilinLifestyleChannel.cn,,https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/0a76740c72b74fabae611845aa21e06a/index.m3u8
+K Food by CJ ENM,Internasional - Hiburan,ok,us_samsung,,,https://dmxcualdgbo80.cloudfront.net/b2c874a8_68b3_49cb_9435_0264a4d32e4a/hls/playlist.m3u8
+Maxcine Comedy,Internasional - Hiburan,ok,us,MaxcineComedy.us,,https://183.giatvcdn.com/giatvplayout7/giatv-208730/playlist.m3u8
+México Travel TV,Internasional - Hiburan,ok,freetv,MexicoTravelTV.mx,https://graph.facebook.com/MexicoTravelChannelTV/picture?width=200&height=200,https://5ca9af4645e15.streamlock.net/mexicotravel/videomexicotravel/playlist.m3u8
+NBC Comedy Vault,Internasional - Hiburan,ok,us_xumo,NBCComedyVault.us,,https://xumo-xumoent-vc-105-z0vpm.fast.nbcuni.com/live/master.m3u8
+Nick/Comedy Central +1,Internasional - Hiburan,ok,de,NickComedyCentralPlus1.de,,http://90.183.52.46:4000/play/a046/index.m3u8
+PBS Food,Internasional - Hiburan,ok,us_samsung,,,https://d3w43rc3ob044a.cloudfront.net/PBS_Food.m3u8
+PBS Travel,Internasional - Hiburan,ok,us_samsung,PBSTravel.us,,https://d3hqevbyoxtkoi.cloudfront.net/PBS_Travel.m3u8
+People Are Awesome,Internasional - Hiburan,ok,us,PeopleAreAwesome.us,,https://mumbai-edge.smartplaytv.in/PeopleAreAwesome/index.m3u8
+People Are Awesome,Internasional - Hiburan,ok,freetv,,https://i.imgur.com/xwz9zKk.jpeg,https://jukin-peopleareawesome-2-it.samsung.wurl.tv/playlist.m3u8
+People Are Awesome Poland,Internasional - Hiburan,ok,freetv,PeopleAreAwesome.us,https://i.imgur.com/MsIx7Ax.png,https://3ab76e42.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1Blb3BsZUFyZUF3ZXNvbWVfSExT/playlist.m3u8
+People are awesome – Pluto TV,Internasional - Hiburan,ok,freetv,,https://i.imgur.com/jn0OeWv.png,https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608017cbe375e400070cc981/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+Pluto TV Comedy,Internasional - Hiburan,ok,freetv,,https://i.imgur.com/Pjs4lgs.png,http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5a4d3a00ad95e4718ae8d8db/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=57&deviceId=5a4d3a00ad95e4718ae8d8db&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false
+Red Bull TV,Internasional - Hiburan,ok,uk_samsung,RedBullTV.at,,https://d1hlbgn3fph0cz.cloudfront.net/playlist.m3u8
+Red Bull TV UK,Internasional - Hiburan,ok,uk_rakuten,RedBullTV.at,,https://e7c8f7d5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVi0xX0hMUw/playlist.m3u8
+Rotana Comedy,Internasional - Hiburan,geo,freetv,RotanaComedy.sa,https://i.imgur.com/IlT8U6S.png,https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/playlist.m3u8
+SBS Food,Internasional - Hiburan,geo,freetv,SBSFood.au,https://i.imgur.com/qN9p4h0.png,https://i.mjh.nz/.r/sbs-3syd.m3u8
+Starz Comedy,Internasional - Hiburan,ok,us,StarzComedy.us,,http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8
+Starz Comedy,Internasional - Hiburan,ok,us,StarzComedy.us,,http://edge02.cdn.omxx.net/live/en/us/unit/starz_comedy/index.m3u8
+TDM Entertainment,Internasional - Hiburan,unknown,freetv,TDMEntertainment.mo,,https://live3.tdm.com.mo/ch6/hd_ch6.live/playlist.m3u8
+TVS Comedy Network,Internasional - Hiburan,ok,us,TVSComedyNetwork.us,,https://rpn.bozztv.com/gusa/gusa-tvscomedy/index.m3u8
+TVS Travel Network,Internasional - Hiburan,ok,us,TVSTravelNetwork.us,,https://rpn.bozztv.com/gusa/gusa-tvstravel/index.m3u8
+Tastemade,Internasional - Hiburan,ok,us_samsung,Tastemade.us,,https://pb-rlo4if9lnjthw.akamaized.net/Tastemade.m3u8
+Tastemade,Internasional - Hiburan,ok,uk_rakuten,Tastemade.us,,https://rakutenaa-tm-intl-aus-rakuten-eu-n1gtg.amagi.tv/playlist/rakutenAA-tm-intl-aus-rakuten-eu/playlist.m3u8
+Tastemade,Internasional - Hiburan,ok,uk_rakuten,Tastemade.us,,https://tastemade-tdint-rakuten.amagi.tv/playlist.m3u8
+Tastemade Home,Internasional - Hiburan,ok,us_samsung,,,https://d3ca4qxsdzlrju.cloudfront.net/Tastemade_Home.m3u8
+Tastemade Travel,Internasional - Hiburan,ok,us_samsung,TastemadeTravel.us,,https://d6ef3usc6d9cl.cloudfront.net/Tastemade_Travel.m3u8
+Tastemade Travel,Internasional - Hiburan,ok,us_xumo,TastemadeTravel.us,,https://tm-tmtar-xumo.amagi.tv/playlist.m3u8
+Top Gear,Internasional - Hiburan,ok,us_samsung,TopGear.uk,,https://d1daq1khzqxpku.cloudfront.net/playlist.m3u8
+Top Gear – Pluto TV,Internasional - Hiburan,ok,freetv,,https://i.imgur.com/ZZo7DXQ.png,https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/64c109a4798def0008a6e03e/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+Travel & Food TV,Internasional - Hiburan,unknown,au,,,https://nrpus.bozztv.com/36bay2/gusa-moviemagictv/index.m3u8
+Travel Channel,Internasional - Hiburan,ok,us,TravelChannel.us,,http://edge02.cdn.omxx.net/live/en/us/unit/travel_channel/index.m3u8
+Travel Channel (Poland),Internasional - Hiburan,unknown,freetv,TravelChannel.pl,,http://92.114.85.87:8011/play/a00d/index.m3u8
+Travel Channel EMEA,Internasional - Hiburan,ok,uk,TravelChannelEMEA.uk,,http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
+Travel Escapes,Internasional - Hiburan,ok,us_stirr,,,https://videoelephantlimited-travelescapes-1-us.ohlscdn.wurl.tv/playlist.m3u8
+Travel TV,Internasional - Hiburan,ok,freetv,TravelTV.it,https://i.imgur.com/aXAUyLN.png,https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8
+Universal Comedy,Internasional - Hiburan,geo,us,UniversalComedy.us,,http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcomedy/playlist.m3u8
+Yichang Sanxia Travel & Life Channel,Internasional - Hiburan,ok,cn,YichangSanxiaTravelLifeChannel.cn,,https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
