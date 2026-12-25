@@ -1,193 +1,1147 @@
-name: Update playlist
+
+name: Update IPTV Playlist
+
 on:
   schedule:
     - cron: "17 */6 * * *"
   workflow_dispatch:
   push:
-    paths: [.github/workflows/update.yml]
+    paths:
+      - ".github/workflows/update.yml"
+
 permissions:
   contents: write
-concurrency: update-playlist
+
+concurrency:
+  group: update-iptv-playlist
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
+
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: |
+
+      - name: Generate playlist
+        shell: bash
+        run: |
           cat > generate.py <<'PY'
-          #!/usr/bin/env python3
-          """Bangun playlist.m3u hanya dari link yang lolos tes. Tanpa dependensi."""
-          import re, sys, urllib.request, urllib.error
-          from urllib.parse import urljoin
+          import re
+          import sys
+          import os
+          import csv
+          import time
+          import urllib.request
+          import urllib.error
+          from urllib.parse import urljoin, urlsplit
           from concurrent.futures import ThreadPoolExecutor
 
+          # =========================================================
+          # CONFIGURATION
+          # =========================================================
+
           BASE = "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/{}.m3u"
-          UA = "Mozilla/5.0"
           FREETV = "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"
-          MIN_CHANNELS = 30  # pengaman: hasil terlalu sedikit = jangan timpa playlist lama
 
-          LOCAL = {"id": "Indonesia", "my": "Malaysia", "sg": "Singapura", "th": "Thailand",
-                   "ph": "Filipina", "vn": "Vietnam", "bn": "Brunei", "kh": "Kamboja",
-                   "la": "Laos", "mm": "Myanmar", "tl": "Timor-Leste"}
-          INTL_FILES = ["us", "uk", "au", "qa", "de", "fr", "jp", "kr", "tr", "cn",
-                        # layanan gratis beriklan (FAST), mayoritas berbahasa Inggris
-                        "us_pluto", "us_samsung", "us_xumo", "us_plex", "us_stirr", "us_abcnews",
-                        "uk_samsung", "uk_pluto", "uk_rakuten"]
-          # Nama dicocokkan di AWAL nama channel.
-          INTL = {
-              "Internasional - Berita": ["Al Jazeera English", "DW English", "France 24 English",
-                  "Euronews English", "TRT World", "Bloomberg TV", "Bloomberg Originals", "ABC News",
-                  "BBC News", "CBS News", "NBC News NOW", "Sky News", "NHK World", "Arirang",
-                  "CGTN", "CNA"],
-              "Internasional - Pengetahuan": ["BBC Earth", "PBS Nature", "PBS America",
-                  "PBS Antiques Roadshow", "Love Nature", "Real Wild", "Wild Planet", "Wild Earth",
-                  "Earth Touch", "Evolution Earth", "NatureTime", "Adventure Earth", "Naturescape",
-                  "Brave Wilderness", "History Hit", "History Hunters", "True History", "Autentic",
-                  "Curiosity Now", "Pluto TV History", "Pluto TV Science", "Modern Marvels",
-                  "Docu Vision", "Documentary+", "Docurama", "The Explorers", "4K Travel",
-                  "INTRAVEL", "INWILD", "Travel Escapes", "CGTN Documentary", "Al Jazeera Documentary",
-                  "Al Jazeera Mubasher", "NASA", "TED"],
-              "Internasional - Hiburan": ["BBC Comedy", "BBC Food", "BBC Home", "BBC Top Gear",
-                  "Top Gear", "Tastemade", "Foodxp", "Travelxp", "FailArmy", "People are Awesome",
-                  "Red Bull TV", "FashionTV", "Challenge Accepted", "Antiques Roadshow"],
-              "Internasional - Kartun & Anak": ["PBS Kids", "Toon Goggles", "Kartoon Channel",
-                  "Pocket.watch", "BabyFirst", "Ryan and Friends", "Mr Bean Animated", "HappyKids",
-                  "Moonbug", "Kidoodle"],
+          UA = "Mozilla/5.0 (compatible; IPTVPlaylistBot/1.0)"
+
+          MIN_CHANNELS = 30
+          MIN_ID_CHANNELS = 10
+          ID_RETENTION_RATIO = 0.80
+
+          MAX_WORKERS = 30
+          MAX_BACKUPS = 2
+          REQUEST_TIMEOUT = 12
+          MAX_SOURCE_BYTES = 25_000_000
+
+          OUTPUT = "playlist.m3u"
+          REPORT = "playlist-report.md"
+          CSV_REPORT = "channel-status.csv"
+
+          # =========================================================
+          # SOURCE COUNTRIES
+          # =========================================================
+
+          COUNTRIES = {
+              "id": "Indonesia",
+              "my": "Malaysia",
+              "sg": "Singapura",
+              "th": "Thailand",
+              "ph": "Filipina",
+              "vn": "Vietnam",
+              "bn": "Brunei",
+              "kh": "Kamboja",
+              "la": "Laos",
+              "mm": "Myanmar",
+              "tl": "Timor-Leste"
           }
-          NASIONAL = re.compile(r"(TVRI|TVRI Nasional|TVRI World|RCTI|SCTV|Indosiar|ANTV|GTV|MNCTV|"
-              r"iNews|Trans ?TV|Trans ?7|tvOne|Metro ?TV|Kompas ?TV|RTV|Rajawali TV|NET|MDTV|Moji|"
-              r"Mentari TV|BTV|DAAI TV|Magna Channel|BeritaSatu|CNN Indonesia|CNBC Indonesia|"
-              r"CNA Indonesia|Indonesiana\.TV)( HD)?", re.I)
-          # Bahasa lain, serta sumber yang tidak resmi atau menampilkan "not available in region".
-          LAIN = re.compile(r"Arabic|Arabia|Espa|Latin|Latino|Brasil|Brazil|Deutsch|Fran[cç]ais|"
-                            r"T[uü]rk|Czech|Hungary|Romania|Polska|Italia|Explora|Animales|Motores", re.I)
-          URL_BURUK = ("7782e205e72f43aeb4a48ec97f66ebbe", "freem3u", "tangotv", "malingtv")
-          # Channel berbayar: dibuang walau ada di sumber (restream tanpa izin).
-          BLOCK = re.compile(r"\b(HBO|Cinemax|Disney|Cartoon Network|Nickelodeon|Nick Jr|"
-                             r"Discovery|Nat Geo|National Geographic|ESPN|beIN|Fox Sports|"
-                             r"Animax|AXN|Warner|Boomerang|Animal Planet)\b", re.I)
 
-          def fetch(url, headers, limit=200_000):
-              req = urllib.request.Request(url, headers=headers)
-              with urllib.request.urlopen(req, timeout=12) as r:
-                  return r.read(limit), r.geturl()
+          INTERNATIONAL_SOURCES = [
+              "us", "uk", "au", "qa", "de", "fr",
+              "jp", "kr", "tr", "cn",
+              "us_pluto", "us_samsung", "us_xumo",
+              "us_plex", "us_stirr", "us_abcnews",
+              "uk_samsung", "uk_pluto", "uk_rakuten"
+          ]
+
+          # =========================================================
+          # CHANNEL EXCLUSIONS
+          # =========================================================
+
+          BLOCK = re.compile(
+              r"\b("
+              r"HBO|Cinemax|Nickelodeon|Nick Jr|"
+              r"ESPN|beIN Sports|Fox Sports|"
+              r"Animax|AXN|"
+              r"Disney Channel|Disney Junior|"
+              r"Cartoon Network|Boomerang|"
+              r"Discovery Channel|National Geographic"
+              r")\b",
+              re.I
+          )
+
+          BAD_URL_PARTS = (
+              "7782e205e72f43aeb4a48ec97f66ebbe",
+              "freem3u",
+              "tangotv",
+              "malingtv"
+          )
+
+          # =========================================================
+          # INDONESIAN CHANNEL IDENTIFICATION
+          # =========================================================
+
+          INDONESIAN_NATIONAL = re.compile(
+              r"^(TVRI|TVRI Nasional|TVRI World|"
+              r"RCTI|SCTV|Indosiar|ANTV|GTV|MNCTV|"
+              r"iNews|Trans ?TV|Trans ?7|tvOne|"
+              r"Metro ?TV|Kompas ?TV|RTV|Rajawali TV|"
+              r"NET|MDTV|Moji|Mentari TV|BTV|"
+              r"DAAI TV|Magna Channel|BeritaSatu|"
+              r"CNN Indonesia|CNBC Indonesia|"
+              r"Indonesiana\.TV)( HD)?$",
+              re.I
+          )
+
+          # =========================================================
+          # CATEGORY RULES
+          # =========================================================
+
+          CATEGORY_RULES = [
+              (
+                  "Internasional - Berita",
+                  r"\b(BBC News|DW English|France 24|"
+                  r"Al Jazeera|Euronews|TRT World|"
+                  r"Bloomberg|ABC News|CBS News|"
+                  r"NBC News|Sky News|NHK World|"
+                  r"Arirang|CGTN|CNA|Reuters)\b"
+              ),
+              (
+                  "Internasional - Flora & Fauna",
+                  r"\b(Wildlife|Wild Earth|Wild Planet|"
+                  r"Real Wild|Nature|Animal|"
+                  r"Safari|Ocean|Underwater|"
+                  r"Earth Touch|Love Nature|"
+                  r"Brave Wilderness|PBS Nature|"
+                  r"Wildlife Documentary)\b"
+              ),
+              (
+                  "Internasional - Lingkungan",
+                  r"\b(Environment|Environmental|"
+                  r"Climate|Climate Change|"
+                  r"Conservation|Planet Earth|"
+                  r"Earth Day|Green Planet|"
+                  r"Sustainability|Eco|"
+                  r"Ocean Conservation)\b"
+              ),
+              (
+                  "Internasional - Sains & Teknologi",
+                  r"\b(Science|Technology|Tech|"
+                  r"NASA|Space|Engineering|"
+                  r"Physics|Discovery Science|"
+                  r"Curiosity|TED|"
+                  r"Future|Innovation)\b"
+              ),
+              (
+                  "Internasional - Sejarah",
+                  r"\b(History|Archaeology|"
+                  r"Ancient|Civilization|"
+                  r"Military History|"
+                  r"History Hit|"
+                  r"Antiques Roadshow)\b"
+              ),
+              (
+                  "Internasional - Edukasi & Dokumenter",
+                  r"\b(Documentary|Documentaries|"
+                  r"PBS America|Docurama|"
+                  r"Documentary\+|"
+                  r"Explorers|Education|"
+                  r"Knowledge|Learning|"
+                  r"Al Jazeera Documentary|"
+                  r"CGTN Documentary|"
+                  r"Modern Marvels)\b"
+              ),
+              (
+                  "Film Gratis",
+                  r"\b(Movies|Movie|Film|Films|"
+                  r"Cinema|Action Movies|"
+                  r"Classic Movies|"
+                  r"Thriller Movies|"
+                  r"Hollywood Movies|"
+                  r"Pluto TV Movies|"
+                  r"FilmRise Movies)\b"
+              ),
+              (
+                  "Serial TV Gratis",
+                  r"\b(TV Series|Series|Drama Series|"
+                  r"Classic TV|TV Shows|"
+                  r"Pluto TV Series|"
+                  r"FilmRise Series|"
+                  r"Drama Channel|"
+                  r"Crime Series)\b"
+              ),
+              (
+                  "Anime Jepang",
+                  r"\b(Anime|Japanese Anime|"
+                  r"Anime Channel|"
+                  r"Anime Classics|"
+                  r"RetroCrush)\b"
+              ),
+              (
+                  "Internasional - Kartun & Anak",
+                  r"\b(PBS Kids|Toon Goggles|"
+                  r"Kartoon Channel|Pocket\.watch|"
+                  r"BabyFirst|HappyKids|"
+                  r"Moonbug|Kidoodle|"
+                  r"Ryan and Friends|"
+                  r"Mr Bean Animated)\b"
+              ),
+              (
+                  "Internasional - Hiburan",
+                  r"\b(Comedy|Food|Travel|"
+                  r"Tastemade|Travelxp|"
+                  r"FailArmy|People are Awesome|"
+                  r"Red Bull TV|FashionTV|"
+                  r"Top Gear|Lifestyle|"
+                  r"Entertainment)\b"
+              )
+          ]
+
+          LANGUAGE_EXCLUSIONS = re.compile(
+              r"Arabic|Arabia|Espa|Latin|Latino|"
+              r"Brasil|Brazil|Deutsch|Fran[cç]ais|"
+              r"T[uü]rk|Czech|Hungary|Romania|"
+              r"Polska|Italia|Animales|Motores",
+              re.I
+          )
+
+          # =========================================================
+          # HTTP
+          # =========================================================
+
+          def fetch(url, headers=None, limit=200_000):
+              headers = headers or {}
+
+              request_headers = {
+                  "User-Agent": UA,
+                  **headers
+              }
+
+              req = urllib.request.Request(
+                  url,
+                  headers=request_headers
+              )
+
+              with urllib.request.urlopen(
+                  req,
+                  timeout=REQUEST_TIMEOUT
+              ) as response:
+
+                  body = response.read(limit)
+
+                  return {
+                      "body": body,
+                      "url": response.geturl(),
+                      "headers": response.headers,
+                      "status": response.status
+                  }
+
+          # =========================================================
+          # M3U PARSER
+          # =========================================================
+
+          ATTRIBUTE = re.compile(
+              r'([\w-]+)="([^"]*)"'
+          )
 
           def parse(text):
               item = None
-              for line in map(str.strip, text.splitlines()):
+
+              for raw in text.splitlines():
+                  line = raw.strip()
+
                   if line.startswith("#EXTINF"):
-                      tid = re.search(r'tvg-id="([^"]*)"', line)
-                      grp = re.search(r'group-title="([^"]*)"', line)
-                      item = {"grp": grp.group(1) if grp else "", "name": line.rsplit(",", 1)[-1].strip(),
-                              "id": tid.group(1).split("@")[0] if tid else "", "headers": {}}
-                  elif line.startswith("#EXTVLCOPT:http-") and item:
-                      key, _, val = line[len("#EXTVLCOPT:http-"):].partition("=")
-                      item["headers"]["Referer" if key == "referrer" else "User-Agent"] = val
+                      attrs = dict(ATTRIBUTE.findall(line))
+
+                      name = (
+                          line.rsplit(",", 1)[-1].strip()
+                      )
+
+                      item = {
+                          "id": attrs.get("tvg-id", "").split("@")[0],
+                          "logo": attrs.get("tvg-logo", ""),
+                          "country": attrs.get("tvg-country", ""),
+                          "language": attrs.get("tvg-language", ""),
+                          "group": attrs.get("group-title", ""),
+                          "name": name,
+                          "headers": {},
+                          "url": ""
+                      }
+
+                  elif line.startswith("#EXTVLCOPT:") and item:
+                      value = line.split(":", 1)[1]
+                      key, _, val = value.partition("=")
+
+                      key = key.lower()
+
+                      if key in ("http-referrer", "http-referer"):
+                          item["headers"]["Referer"] = val
+
+                      elif key == "http-user-agent":
+                          item["headers"]["User-Agent"] = val
+
                   elif line and not line.startswith("#") and item:
-                      item["url"] = line
-                      yield item
+                      url, sep, extra = line.partition("|")
+                      item["url"] = url.strip()
+
+                      if sep:
+                          for part in extra.split("&"):
+                              key, _, value = part.partition("=")
+
+                              if key.lower() in ("referer", "http-referrer"):
+                                  item["headers"]["Referer"] = value
+
+                              elif key.lower() in ("user-agent", "http-user-agent"):
+                                  item["headers"]["User-Agent"] = value
+
+                      if item["url"]:
+                          yield item
+
                       item = None
 
-          def check(ch):
-              first = probe(ch)
-              return probe(ch) if first == "mati" else first  # coba ulang sekali
-
-          def probe(ch):
-              """'ok', 'geo' (ditolak karena lokasi), atau 'mati'."""
-              h = {"User-Agent": UA, **ch["headers"]}
-              try:
-                  url = ch["url"]
-                  for _ in range(3):  # master -> variant -> segmen
-                      body, url = fetch(url, h)
-                      if not body.lstrip().startswith(b"#EXTM3U"):
-                          return "mati"
-                      text = body.decode("utf-8", "ignore")
-                      uris = [l.strip() for l in text.splitlines() if l.strip() and not l.startswith("#")]
-                      if not uris:
-                          return "mati"
-                      if "#EXT-X-STREAM-INF" in text:
-                          url = urljoin(url, uris[0])
-                          continue
-                      seg, _ = fetch(urljoin(url, uris[-1]), h, 4096)
-                      return "ok" if seg else "mati"
-                  return "mati"
-              except urllib.error.HTTPError as e:
-                  return "geo" if e.code in (403, 451) else "mati"
-              except Exception:
-                  return "mati"
+          # =========================================================
+          # CHANNEL NORMALIZATION
+          # =========================================================
 
           def clean(name):
-              return re.sub(r"\s*(\(\d+[pi]\)|\[.*?\]|[\u2460-\u24ff])", "", name).strip()
+              name = re.sub(
+                  r"\s*(\(\d+[pi]\)|\[.*?\]|[\u2460-\u24ff])",
+                  "",
+                  name
+              )
+
+              name = re.sub(
+                  r"\s+\(alt\)$",
+                  "",
+                  name,
+                  flags=re.I
+              )
+
+              return name.strip()
+
+          def channel_key(ch):
+              if ch.get("id"):
+                  return ch["id"].strip().lower()
+
+              return re.sub(
+                  r"[^a-z0-9]",
+                  "",
+                  clean(ch["name"]).lower()
+              )
+
+          def is_indonesia(ch, source):
+              if source == "id":
+                  return True
+
+              country = ch.get("country", "").lower()
+
+              if country in ("id", "indonesia"):
+                  return True
+
+              if ch.get("group", "").lower().startswith("indonesia"):
+                  return True
+
+              return False
+
+          # =========================================================
+          # CATEGORY CLASSIFIER
+          # =========================================================
+
+          def classify(ch, source):
+              name = clean(ch["name"])
+
+              if is_indonesia(ch, source):
+                  if INDONESIAN_NATIONAL.fullmatch(name):
+                      return "Indonesia - Nasional"
+
+                  return "Indonesia - Daerah & Lokal"
+
+              if source in COUNTRIES:
+                  return "ASEAN - " + COUNTRIES[source]
+
+              if LANGUAGE_EXCLUSIONS.search(name):
+                  return None
+
+              if "[Geo-blocked]" in name:
+                  return None
+
+              for group, pattern in CATEGORY_RULES:
+                  if re.search(pattern, name, re.I):
+                      return group
+
+              return None
+
+          # =========================================================
+          # STREAM VALIDATION
+          # =========================================================
+
+          def classify_http_error(code):
+              if code in (403, 451):
+                  return "geo"
+
+              if code in (408, 425, 429):
+                  return "unknown"
+
+              if 500 <= code <= 599:
+                  return "unknown"
+
+              return "dead"
+
+          def test_media(url, headers):
+              result = fetch(
+                  url,
+                  headers,
+                  limit=8192
+              )
+
+              body = result["body"]
+              content_type = result["headers"].get(
+                  "Content-Type", ""
+              ).lower()
+
+              if not body:
+                  return "dead"
+
+              # HLS playlist
+              if body.lstrip().startswith(b"#EXTM3U"):
+                  text = body.decode(
+                      "utf-8",
+                      "ignore"
+                  )
+
+                  lines = [
+                      x.strip()
+                      for x in text.splitlines()
+                      if x.strip()
+                  ]
+
+                  variants = []
+
+                  for i, line in enumerate(lines):
+                      if line.startswith("#EXT-X-STREAM-INF"):
+                          for next_line in lines[i + 1:]:
+                              if not next_line.startswith("#"):
+                                  variants.append(
+                                      urljoin(result["url"], next_line)
+                                  )
+                                  break
+
+                  if variants:
+                      states = []
+
+                      for variant in variants[:3]:
+                          states.append(
+                              test_media(variant, headers)
+                          )
+
+                      if "ok" in states:
+                          return "ok"
+
+                      if "geo" in states:
+                          return "geo"
+
+                      if "unknown" in states:
+                          return "unknown"
+
+                      return "dead"
+
+                  segments = [
+                      line for line in lines
+                      if not line.startswith("#")
+                  ]
+
+                  if not segments:
+                      return "dead"
+
+                  for segment in segments[:2]:
+                      try:
+                          seg = fetch(
+                              urljoin(result["url"], segment),
+                              headers,
+                              limit=4096
+                          )
+
+                          if seg["body"]:
+                              return "ok"
+
+                      except urllib.error.HTTPError as e:
+                          state = classify_http_error(e.code)
+
+                          if state in ("geo", "unknown"):
+                              return state
+
+                      except Exception:
+                          pass
+
+                  return "dead"
+
+              # Direct video/audio stream
+              if body.startswith(b"\x47"):
+                  return "ok"
+
+              if (
+                  b"ftyp" in body[:64]
+                  or b"moof" in body[:64]
+              ):
+                  return "ok"
+
+              if (
+                  content_type.startswith("video/")
+                  or content_type.startswith("audio/")
+              ):
+                  return "ok"
+
+              if (
+                  "mpegurl" in content_type
+                  or "x-mpegurl" in content_type
+              ):
+                  return "unknown"
+
+              if (
+                  "text/html" in content_type
+                  or "application/json" in content_type
+              ):
+                  return "dead"
+
+              # A successful binary response is retained as uncertain.
+              return "unknown"
+
+          def probe(ch):
+              headers = ch.get("headers", {})
+
+              try:
+                  return test_media(
+                      ch["url"],
+                      headers
+                  )
+
+              except urllib.error.HTTPError as e:
+                  return classify_http_error(e.code)
+
+              except (
+                  urllib.error.URLError,
+                  TimeoutError,
+                  OSError
+              ):
+                  return "unknown"
+
+              except Exception:
+                  return "unknown"
+
+          def check(ch):
+              state = probe(ch)
+
+              if state in ("dead", "unknown"):
+                  time.sleep(0.2)
+                  state = probe(ch)
+
+              return state
+
+          # =========================================================
+          # LOGO VALIDATION
+          # =========================================================
+
+          def valid_logo(url):
+              if not url.startswith(("http://", "https://")):
+                  return False
+
+              try:
+                  result = fetch(
+                      url,
+                      limit=2048
+                  )
+
+                  body = result["body"]
+
+                  if not body:
+                      return False
+
+                  content_type = result["headers"].get(
+                      "Content-Type", ""
+                  ).lower()
+
+                  if content_type.startswith("image/"):
+                      return True
+
+                  return body.startswith(
+                      (b"\x89PNG", b"\xff\xd8\xff", b"GIF8", b"RIFF")
+                  )
+
+              except Exception:
+                  return False
+
+          # =========================================================
+          # SOURCE COLLECTION
+          # =========================================================
 
           def collect():
-              cands = []  # (grup, kunci, item)
-              for code in list(LOCAL) + INTL_FILES + ["freetv"]:
+              candidates = []
+              downloaded = 0
+
+              sources = (
+                  list(COUNTRIES.keys())
+                  + INTERNATIONAL_SOURCES
+                  + ["freetv"]
+              )
+
+              for source in sources:
+                  url = (
+                      FREETV
+                      if source == "freetv"
+                      else BASE.format(source)
+                  )
+
                   try:
-                      text = fetch(FREETV if code == "freetv" else BASE.format(code), {"User-Agent": UA}, 20_000_000)[0].decode("utf-8", "ignore")
-                  except Exception as e:
-                      print(f"lewati {code}: {e}", file=sys.stderr)
-                      continue
-                  for ch in parse(text):
-                      name = clean(ch["name"])
-                      if BLOCK.search(name) or any(x in ch["url"] for x in URL_BURUK):
+                      response = fetch(
+                          url,
+                          limit=MAX_SOURCE_BYTES
+                      )
+
+                      text = response["body"].decode(
+                          "utf-8",
+                          "ignore"
+                      )
+
+                      if "#EXTM3U" not in text[:500]:
+                          print("Invalid source:", source)
                           continue
-                      local = LOCAL.get(code) or (ch.get("grp") if ch.get("grp") in LOCAL.values() else None)
-                      if local:
-                          group = f"ASEAN - {local}"
-                          if local == "Indonesia":
-                              group = "Indonesia - Nasional" if NASIONAL.fullmatch(name) else "Indonesia - Daerah & Lokal"
-                      else:
-                          if LAIN.search(name) or "[Geo-blocked]" in ch["name"]:
-                              continue
-                          hits = [(len(w), g) for g, words in INTL.items() for w in words
-                                  if re.match(re.escape(w) + r"\b", name, re.I)]
-                          if not hits:
-                              continue
-                          group = max(hits)[1]
-                      cands.append((group, re.sub(r"\W", "", name.lower()), ch))
-              return cands
+
+                      downloaded += 1
+
+                  except Exception as e:
+                      print("Source skipped:", source, str(e))
+                      continue
+
+                  for ch in parse(text):
+                      ch["name"] = clean(ch["name"])
+
+                      if not ch["name"] or not ch["url"]:
+                          continue
+
+                      if BLOCK.search(ch["name"]):
+                          continue
+
+                      if any(
+                          bad in ch["url"].lower()
+                          for bad in BAD_URL_PARTS
+                      ):
+                          continue
+
+                      if not ch["url"].startswith(
+                          ("http://", "https://")
+                      ):
+                          continue
+
+                      group = classify(ch, source)
+
+                      if not group:
+                          continue
+
+                      ch["source"] = source
+
+                      candidates.append({
+                          "group": group,
+                          "key": channel_key(ch),
+                          "channel": ch
+                      })
+
+              if downloaded == 0:
+                  sys.exit(
+                      "Tidak ada sumber playlist yang berhasil diunduh."
+                  )
+
+              return candidates
+
+          # =========================================================
+          # OLD PLAYLIST RECOVERY
+          # =========================================================
+
+          def load_old_indonesia():
+              old = []
+
+              if not os.path.exists(OUTPUT):
+                  return old
+
+              try:
+                  with open(
+                      OUTPUT,
+                      encoding="utf-8"
+                  ) as f:
+                      text = f.read()
+
+                  for ch in parse(text):
+                      group = ch.get("group", "")
+
+                      if not group.startswith("Indonesia"):
+                          continue
+
+                      ch["name"] = clean(ch["name"])
+                      ch["source"] = "previous-playlist"
+
+                      old.append({
+                          "group": group,
+                          "key": channel_key(ch),
+                          "channel": ch
+                      })
+
+              except Exception as e:
+                  print("Old playlist recovery failed:", e)
+
+              return old
+
+          # =========================================================
+          # VALIDATION AND DEDUPLICATION
+          # =========================================================
+
+          def validate(candidates):
+              results = []
+
+              with ThreadPoolExecutor(
+                  max_workers=MAX_WORKERS
+              ) as pool:
+
+                  statuses = list(
+                      pool.map(
+                          lambda x: check(x["channel"]),
+                          candidates
+                      )
+                  )
+
+              for item, status in zip(candidates, statuses):
+                  item["status"] = status
+                  results.append(item)
+
+              return results
+
+          def choose_channels(items):
+              grouped = {}
+
+              rank = {
+                  "ok": 0,
+                  "geo": 1,
+                  "unknown": 2,
+                  "dead": 3
+              }
+
+              for item in items:
+                  ch = item["channel"]
+                  status = item["status"]
+
+                  if status == "dead":
+                      continue
+
+                  key = item["key"]
+
+                  if not key:
+                      continue
+
+                  grouped.setdefault(key, [])
+
+                  grouped[key].append(item)
+
+              selected = []
+
+              for key, alternatives in grouped.items():
+                  alternatives.sort(
+                      key=lambda x: (
+                          rank[x["status"]],
+                          x["channel"]["name"]
+                      )
+                  )
+
+                  # One primary and a limited number of backups.
+                  selected.extend(
+                      alternatives[:MAX_BACKUPS + 1]
+                  )
+
+              return selected
+
+          # =========================================================
+          # INDONESIA PROTECTION
+          # =========================================================
+
+          def indonesia_count(items):
+              return len({
+                  item["key"]
+                  for item in items
+                  if item["group"].startswith("Indonesia")
+              })
+
+          # =========================================================
+          # PLAYLIST GENERATION
+          # =========================================================
+
+          GROUP_ORDER = [
+              "Indonesia - Nasional",
+              "Indonesia - Daerah & Lokal",
+              "ASEAN - Malaysia",
+              "ASEAN - Singapura",
+              "ASEAN - Thailand",
+              "ASEAN - Filipina",
+              "ASEAN - Vietnam",
+              "ASEAN - Brunei",
+              "ASEAN - Kamboja",
+              "ASEAN - Laos",
+              "ASEAN - Myanmar",
+              "ASEAN - Timor-Leste",
+              "Internasional - Berita",
+              "Internasional - Pengetahuan",
+              "Internasional - Sains & Teknologi",
+              "Internasional - Sejarah",
+              "Internasional - Edukasi & Dokumenter",
+              "Internasional - Flora & Fauna",
+              "Internasional - Lingkungan",
+              "Film Gratis",
+              "Serial TV Gratis",
+              "Anime Jepang",
+              "Internasional - Kartun & Anak",
+              "Internasional - Hiburan"
+          ]
+
+          def safe_attr(value):
+              return (
+                  str(value)
+                  .replace('"', "'")
+                  .replace("\n", " ")
+                  .replace("\r", " ")
+              )
+
+          def build_playlist(items):
+              output = ["#EXTM3U"]
+
+              items.sort(
+                  key=lambda x: (
+                      GROUP_ORDER.index(x["group"])
+                      if x["group"] in GROUP_ORDER
+                      else 999,
+                      x["group"],
+                      x["channel"]["name"],
+                      x["status"] != "ok"
+                  )
+              )
+
+              seen_names = {}
+
+              for item in items:
+                  ch = item["channel"]
+                  group = item["group"]
+                  status = item["status"]
+
+                  name = clean(ch["name"])
+                  key = item["key"]
+
+                  seen_names[key] = seen_names.get(key, 0) + 1
+
+                  is_backup = seen_names[key] > 1
+
+                  display_name = (
+                      name + " (Backup)"
+                      if is_backup
+                      else name
+                  )
+
+                  logo = ch.get("logo", "")
+
+                  attrs = [
+                      f'tvg-id="{safe_attr(ch.get("id", ""))}"'
+                  ]
+
+                  if logo:
+                      attrs.append(
+                          f'tvg-logo="{safe_attr(logo)}"'
+                      )
+
+                  attrs.append(
+                      f'group-title="{safe_attr(group)}"'
+                  )
+
+                  output.append(
+                      "#EXTINF:-1 "
+                      + " ".join(attrs)
+                      + ","
+                      + safe_attr(display_name)
+                  )
+
+                  for key_name, value in ch.get("headers", {}).items():
+                      if key_name == "Referer":
+                          output.append(
+                              "#EXTVLCOPT:http-referrer=" + value
+                          )
+
+                      elif key_name == "User-Agent":
+                          output.append(
+                              "#EXTVLCOPT:http-user-agent=" + value
+                          )
+
+                  output.append(ch["url"])
+
+              return "\n".join(output) + "\n"
+
+          # =========================================================
+          # REPORTING
+          # =========================================================
+
+          def make_report(items, candidates, old_count):
+              groups = {}
+              statuses = {
+                  "ok": 0,
+                  "geo": 0,
+                  "unknown": 0
+              }
+
+              logos = 0
+
+              for item in items:
+                  group = item["group"]
+                  groups[group] = groups.get(group, 0) + 1
+
+                  statuses[item["status"]] += 1
+
+                  if item["channel"].get("logo"):
+                      logos += 1
+
+              indonesia = indonesia_count(items)
+
+              lines = [
+                  "# IPTV Playlist Update Report",
+                  "",
+                  f"Total kandidat: {len(candidates)}",
+                  f"Total entri playlist: {len(items)}",
+                  f"Channel Indonesia unik: {indonesia}",
+                  f"Channel Indonesia sebelumnya: {old_count}",
+                  "",
+                  "## Status pemeriksaan",
+                  "",
+                  f"- OK: {statuses['ok']}",
+                  f"- Geo-blocked: {statuses['geo']}",
+                  f"- Belum terverifikasi: {statuses['unknown']}",
+                  "",
+                  "## Logo",
+                  "",
+                  f"- Memiliki metadata logo: {logos}",
+                  f"- Tanpa metadata logo: {len(items) - logos}",
+                  "",
+                  "## Distribusi kategori",
+                  ""
+              ]
+
+              for group, count in sorted(groups.items()):
+                  lines.append(f"- {group}: {count}")
+
+              lines += [
+                  "",
+                  "## Catatan",
+                  "",
+                  "- OK berarti pemeriksaan teknis berhasil, bukan jaminan uptime.",
+                  "- Geo-blocked berarti akses ditolak berdasarkan respons HTTP.",
+                  "- Unknown berarti stream belum dapat diverifikasi.",
+                  "- Logo hanya memakai metadata sumber yang tersedia.",
+                  "- Subtitle Indonesia tidak diklaim tanpa metadata subtitle yang valid.",
+                  "- Kategori film, serial, dan anime didasarkan pada nama channel.",
+                  "- Status gratis dan legalitas tetap perlu diverifikasi pada penyedia resmi.",
+                  ""
+              ]
+
+              with open(REPORT, "w", encoding="utf-8") as f:
+                  f.write("\n".join(lines))
+
+              with open(
+                  CSV_REPORT,
+                  "w",
+                  newline="",
+                  encoding="utf-8"
+              ) as f:
+
+                  writer = csv.writer(f)
+
+                  writer.writerow([
+                      "name",
+                      "group",
+                      "status",
+                      "source",
+                      "tvg_id",
+                      "logo",
+                      "url"
+                  ])
+
+                  for item in items:
+                      ch = item["channel"]
+
+                      writer.writerow([
+                          ch["name"],
+                          item["group"],
+                          item["status"],
+                          ch.get("source", ""),
+                          ch.get("id", ""),
+                          ch.get("logo", ""),
+                          ch["url"]
+                      ])
+
+          # =========================================================
+          # MAIN
+          # =========================================================
 
           def main():
-              cands = collect()
-              with ThreadPoolExecutor(40) as pool:
-                  results = list(pool.map(lambda c: check(c[2]), cands))
-              best = {}
-              for (group, key, ch), status in zip(cands, results):
-                  # Indonesia yang geo-block tetap disimpan: server GitHub ada di luar negeri.
-                  geo_id = group.startswith("Indonesia") and status == "geo"
-                  if status != "ok" and not geo_id:
+              print("Collecting source playlists...")
+
+              candidates = collect()
+
+              print("New candidates:", len(candidates))
+
+              # Recover old Indonesian entries if current sources
+              # temporarily stop listing them.
+              old_indonesia = load_old_indonesia()
+
+              known = {
+                  (
+                      item["key"],
+                      item["channel"]["url"]
+                  )
+                  for item in candidates
+              }
+
+              for item in old_indonesia:
+                  signature = (
+                      item["key"],
+                      item["channel"]["url"]
+                  )
+
+                  if signature not in known:
+                      candidates.append(item)
+                      known.add(signature)
+
+              print("Candidates including recovery:", len(candidates))
+
+              checked = validate(candidates)
+
+              selected = choose_channels(checked)
+
+              old_count = len({
+                  item["key"]
+                  for item in old_indonesia
+              })
+
+              new_count = indonesia_count(selected)
+
+              print("Old Indonesian channels:", old_count)
+              print("New Indonesian channels:", new_count)
+
+              if new_count < MIN_ID_CHANNELS:
+                  if old_count >= MIN_ID_CHANNELS:
+                      sys.exit(
+                          "UPDATE CANCELLED: Indonesian channel count "
+                          "below minimum. Existing playlist preserved."
+                      )
+
+              if old_count >= MIN_ID_CHANNELS:
+                  minimum = max(
+                      MIN_ID_CHANNELS,
+                      int(old_count * ID_RETENTION_RATIO)
+                  )
+
+                  if new_count < minimum:
+                      sys.exit(
+                          "UPDATE CANCELLED: Indonesian channel count "
+                          f"dropped from {old_count} to {new_count}. "
+                          f"Required minimum: {minimum}."
+                      )
+
+              if len(selected) < MIN_CHANNELS:
+                  sys.exit(
+                      f"Only {len(selected)} channels passed. "
+                      "Existing playlist preserved."
+                  )
+
+              # Validate logo URLs and remove broken logo metadata.
+              # The stream itself is not discarded if its logo fails.
+              logo_cache = {}
+
+              for item in selected:
+                  logo = item["channel"].get("logo", "")
+
+                  if not logo:
                       continue
-                  rank = 0 if status == "ok" else 1
-                  if key not in best or rank < best[key][0]:  # link cadangan pertama yang hidup
-                      best[key] = (rank, group, ch)
-              if len(best) < MIN_CHANNELS:
-                  sys.exit(f"Hanya {len(best)} channel lolos; playlist lama dipertahankan.")
-              order = (["Indonesia - Nasional", "Indonesia - Daerah & Lokal"]
-                       + [f"ASEAN - {n}" for n in list(LOCAL.values())[1:]] + list(INTL))
-              out = ["#EXTM3U"]
-              for _, group, ch in sorted(best.values(), key=lambda b: (order.index(b[1]), b[2]["name"])):
-                  out.append(f'#EXTINF:-1 tvg-id="{ch["id"]}" group-title="{group}",{clean(ch["name"])}')
-                  for k, v in ch["headers"].items():
-                      out.append(f"#EXTVLCOPT:http-{'referrer' if k == 'Referer' else 'user-agent'}={v}")
-                  out.append(ch["url"])
-                  if group == "Indonesia - Nasional" and ch["headers"]:  # cadangan utk TiviMate/OTT Navigator
-                      pipa = "&".join(f"{k}={v}" for k, v in ch["headers"].items())
-                      out.append(f'#EXTINF:-1 tvg-id="{ch["id"]}" group-title="{group}",{clean(ch["name"])} (alt)')
-                      out.append(f'{ch["url"]}|{pipa}')
-              with open("playlist.m3u", "w", encoding="utf-8") as f:
-                  f.write("\n".join(out) + "\n")
-              print(f"{len(best)} channel dari {len(cands)} kandidat")
+
+                  if logo not in logo_cache:
+                      logo_cache[logo] = valid_logo(logo)
+
+                  if not logo_cache[logo]:
+                      item["channel"]["logo"] = ""
+
+              playlist = build_playlist(selected)
+
+              temp = OUTPUT + ".tmp"
+
+              with open(temp, "w", encoding="utf-8") as f:
+                  f.write(playlist)
+
+              os.replace(temp, OUTPUT)
+
+              make_report(
+                  selected,
+                  candidates,
+                  old_count
+              )
+
+              print("Playlist generated:", len(selected))
+              print("Indonesian channels:", new_count)
+              print("Report generated.")
 
           if __name__ == "__main__":
               main()
           PY
+
           python generate.py
-      - run: |
+
+      - name: Commit playlist and reports
+        shell: bash
+        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add playlist.m3u
-          git diff --cached --quiet || (git commit -m "Update playlist" && git push)
+
+          git add playlist.m3u playlist-report.md channel-status.csv
+
+          if git diff --cached --quiet; then
+            echo "No playlist changes."
+          else
+            git commit -m "Update IPTV playlist and channel report"
+            git push
+          fi
