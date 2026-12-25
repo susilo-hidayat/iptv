@@ -1,54 +1,36 @@
 #EXTM3U
-#EXTINF:-1 group-title="Indonesia - Nasional",Efarina TV
-https://live.efarinatv.com/hls/bgtaufikganteng.m3u8
-#EXTINF:-1 group-title="Indonesia - Nasional",Jambi TV
-https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8
-#EXTINF:-1 group-title="Indonesia - Nasional",Jawa Pos TV
-http://122.248.43.242:1935/JAWAPOSTVJKT/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 group-title="Indonesia - Nasional",JTV
-http://122.248.43.242:1935/JTVMALANG/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 group-title="Indonesia - Nasional",Kilisuci TV
-https://5bf7b725107e5.streamlock.net/kstv/kstv/playlist.m3u8
-#EXTINF:-1 group-title="Indonesia - Nasional",Moji
-https://op-flashcon-digdayahd-1.dens.tv/h/h207/01.m3u8
-#EXTINF:-1 group-title="Indonesia - Nasional",RCTI
-https://rplus.inisemar.my.id/rcti.m3u8
-#EXTINF:-1 group-title="Indonesia - Nasional",TVRI
-https://ott-balancer.tvri.go.id/live/eds/Sulut/hls/Sulut.m3u8
-#EXTINF:-1 group-title="Indonesia - Berita",BTV
+#EXTINF:-1 group-title="Indonesia - National TV",BTV
 https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8
-#EXTINF:-1 group-title="Indonesia - Berita",Lingkar TV
-https://lingkartv.my.id/hls/lingkartv.m3u8
-#EXTINF:-1 group-title="Indonesia - Regional",Bandung TV
-http://202.150.153.254:65500/bandungtvWEBSITE.m3u8
-#EXTINF:-1 group-title="Indonesia - Pendidikan & Budaya",Ahsan TV
-https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8
-#EXTINF:-1 group-title="Indonesia - Pendidikan & Budaya",Al Wafa Tarim
-https://ammedia.siar.us/ammedia/live/playlist.m3u8
-#EXTINF:-1 group-title="Indonesia - Pendidikan & Budaya",Al-Bahjah TV
-http://202.150.161.117:8000/play/AlBahjahTV
-#EXTINF:-1 group-title="Indonesia - Pendidikan & Budaya",Al-Iman TV
-https://tv.aliman.id/aliman/live.m3u8
-#EXTINF:-1 group-title="Indonesia - Pendidikan & Budaya",DAAI TV
-https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
-#EXTINF:-1 group-title="Indonesia - Pendidikan & Budaya",DMI TV
-https://tvstreamcast.com/tawaftv.m3u8
-#EXTINF:-1 group-title="Indonesia - Pendidikan & Budaya",I Am Channel
-https://61146e7ab7a66.streamlock.net:8089/tes/1/chunklist.m3u8
-#EXTINF:-1 group-title="Indonesia - Pendidikan & Budaya",Madani TV
-https://stream.asianastream.com/madani/madanitv.smil/playlist.m3u8
-#EXTINF:-1 group-title="Indonesia - Pendidikan & Budaya",Nabawi TV
-http://202.150.161.117:8000/play/NabawiTV
-#EXTINF:-1 group-title="Indonesia - Pendidikan & Budaya",Salira TV
-https://live.salira.tv/p/3870/hybrid/play.m3u8
-#EXTINF:-1 group-title="Indonesia - Pendidikan & Budaya",The Indonesia Channel
-https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221.m3u8
-#EXTINF:-1 group-title="Indonesia - Hiburan & Musik",Indonesiana.TV
-https://tvstreamcast.com/indonesiana.m3u8
+#EXTINF:-1 group-title="Indonesia - National TV",Jawa Pos TV
+http://122.248.43.242:1935/JAWAPOSTVJKT/_definst_/myStream/playlist.m3u8
+#EXTINF:-1 group-title="Indonesia - National TV",MDTV
+#EXTVLCOPT:http-referrer=dens.tv/tv-local
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36
+https://op-flashcon-digdayahd-1.dens.tv/h/h223/index.m3u8
+#EXTINF:-1 group-title="Indonesia - National TV",Moji
+https://op-flashcon-digdayahd-1.dens.tv/h/h207/01.m3u8
+#EXTINF:-1 group-title="Indonesia - National TV",RCTI
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTVLCOPT:http-user-agent=android-R+
+https://rplus.inisemar.my.id/rcti.m3u8
+#EXTINF:-1 group-title="Indonesia - National TV",tvOne
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+https://op-group1-densxvisionhd-1.dens.tv/h/h40/01.m3u8
+#EXTINF:-1 group-title="Indonesia - National TV",TVRI
+https://ott-balancer.tvri.go.id/live/eds/Sulut/hls/Sulut.m3u8
+#EXTINF:-1 group-title="Indonesia - National TV",TVRI World
+https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8
 #EXTINF:-1 group-title="Malaysia",TV1
+#EXTVLCOPT:http-referrer=https://rtm-player.glueapi.io/
 https://d25tgymtnqzu8s.cloudfront.net/smil:tv1/playlist.m3u8?id=1
 #EXTINF:-1 group-title="Malaysia",TV2
+#EXTVLCOPT:http-referrer=https://rtm-player.glueapi.io/
 https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/playlist.m3u8?id=2
+#EXTINF:-1 group-title="Singapore",Channel 8
+https://cdn.qd.je/163189/ch8
+#EXTINF:-1 group-title="Singapore",Channel U
+https://cdn.qd.je/163189/chu
 #EXTINF:-1 group-title="Singapore",CNA International
 https://mumt05.tangotv.in/87NeALx2CNA/index.m3u8
 #EXTINF:-1 group-title="International - News",ABC News
@@ -61,8 +43,6 @@ https://d8975dc3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3
 https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
 #EXTINF:-1 group-title="International - News",CGTN Arabic
 https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
-#EXTINF:-1 group-title="International - News",CNA
-https://live1.mediadesk.al/cnatvlive.m3u8
 #EXTINF:-1 group-title="International - News",DW
 https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
 #EXTINF:-1 group-title="International - News",Euronews
@@ -93,7 +73,7 @@ https://kqeddt2.lls.pbs.org/kqeddt2-hls.m3u8
 https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8
 #EXTINF:-1 group-title="Science & Technology",Discovery Science
 http://edge02.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8
-#EXTINF:-1 group-title="Space & Astronomy",Space TV
+#EXTINF:-1 group-title="Science & Technology",Space TV
 https://operativmm.az/tvs/space/stream8/index.m3u8
 #EXTINF:-1 group-title="Nature, Wildlife & Environment",Animal Planet
 http://213.91.179.28:8000/play/a05r
@@ -102,6 +82,7 @@ https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg0079
 #EXTINF:-1 group-title="Nature, Wildlife & Environment",Love Nature
 https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
 #EXTINF:-1 group-title="Nature, Wildlife & Environment",National Geographic Wild
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a0cu
 #EXTINF:-1 group-title="Nature, Wildlife & Environment",PBS Nature
 https://d3mr43kyql7wgk.cloudfront.net/PBS_Nature.m3u8
@@ -109,10 +90,9 @@ https://d3mr43kyql7wgk.cloudfront.net/PBS_Nature.m3u8
 https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8
 #EXTINF:-1 group-title="Nature, Wildlife & Environment",WildEarth
 https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8
-#EXTINF:-1 group-title="History & Civilization",H2
-http://213.91.179.28:8000/play/a03r
 #EXTINF:-1 group-title="History & Civilization",History
-http://213.91.179.28:8000/play/a0c1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/history_hun/index.m3u8
 #EXTINF:-1 group-title="History & Civilization",History Hit
 https://lds-timeline-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="History & Civilization",VICE TV
