@@ -12,7 +12,7 @@ https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/ma
 https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8
 #EXTINF:-1 tvg-id="CNBCIndonesia.id" tvg-logo="https://i.imgur.com/bUfeG7Y.png" group-title="Indonesia - Nasional",CNBC Indonesia
 https://live.cnbcindonesia.com/livecnbc/smil:cnbctv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="CNBCIndonesia.id" group-title="Indonesia - Nasional",CNBC Indonesia (Backup)
+#EXTINF:-1 tvg-id="CNBCIndonesia.id" group-title="Indonesia - Nasional",CNBC Indonesia (Backup) (Backup)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8
 #EXTINF:-1 tvg-id="CNNIndonesia.id@SD" tvg-logo="https://i.imgur.com/l0JyOrm.png" group-title="Indonesia - Nasional",CNN Indonesia
@@ -27,7 +27,7 @@ https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 https://linier-gtv.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8
-#EXTINF:-1 tvg-id="GTV.id" group-title="Indonesia - Nasional",GTV HD (Backup) (Backup)
+#EXTINF:-1 tvg-id="GTV.id" group-title="Indonesia - Nasional",GTV HD (Backup) (Backup) (Backup)
 http://202.150.172.59/GTVHD/index.m3u8
 #EXTINF:-1 tvg-id="IndonesianaTV.id" group-title="Indonesia - Nasional",Indonesiana.TV
 #EXTVLCOPT:http-referrer=https://indonesiana.tv/
@@ -40,7 +40,7 @@ http://202.150.172.59/Indosiar/index.m3u8
 https://op-group1-swiftservehd-1.dens.tv/h/h234/index.m3u8
 #EXTINF:-1 tvg-id="MagnaChannel.id" group-title="Indonesia - Nasional",Magna Channel
 https://edge.medcom.id/live-edge/smil:magna.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="MagnaChannel.id" group-title="Indonesia - Nasional",Magna Channel (Backup) (Backup)
+#EXTINF:-1 tvg-id="MagnaChannel.id" group-title="Indonesia - Nasional",Magna Channel (Backup) (Backup) (Backup)
 http://202.150.172.59/MagnaChannel/index.m3u8
 #EXTINF:-1 tvg-id="MDTV.id" group-title="Indonesia - Nasional",MDTV
 #EXTVLCOPT:http-referrer=dens.tv/tv-local
@@ -61,7 +61,7 @@ http://202.150.172.59/RajawaliTV/index.m3u8
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=android-R+
 https://rplus.inisemar.my.id/rcti.m3u8
-#EXTINF:-1 tvg-id="RCTI.id" group-title="Indonesia - Nasional",RCTI HD (Backup) (Backup)
+#EXTINF:-1 tvg-id="RCTI.id" group-title="Indonesia - Nasional",RCTI HD (Backup) (Backup) (Backup)
 http://202.150.172.59/RCTIHD/index.m3u8
 #EXTINF:-1 tvg-id="SCTV.id@SD" tvg-logo="https://i.imgur.com/EMmOvnQ.png" group-title="Indonesia - Nasional",SCTV
 http://202.150.172.59/SCTV/tracks-v1a1/mono.m3u8
@@ -101,26 +101,18 @@ https://akativi.siar.us/live/akativi.m3u8
 https://ammedia.siar.us/ammedia/live/playlist.m3u8
 #EXTINF:-1 tvg-id="AlBahjahTV.id@SD" tvg-logo="https://i.imgur.com/52dlDZk.png" group-title="Indonesia - Regional",Al-Bahjah TV
 http://202.150.161.117:8000/play/AlBahjahTV
-#EXTINF:-1 tvg-id="AlImanTV.id@SD" tvg-logo="https://i.imgur.com/Qj1EFf1.png" group-title="Indonesia - Regional",Al-Iman TV (Indonesia)
-https://tv.aliman.id/aliman/live.m3u8
 #EXTINF:-1 tvg-id="AngelTV.in@Indonesia" tvg-logo="https://i.imgur.com/qKLEGU7.png" group-title="Indonesia - Regional",Angel TV Indonesia
 https://janya-digimix.akamaized.net/vglive-sk-234616/indonesia/ngrp:angelindonesia_all/playlist.m3u8
 #EXTINF:-1 tvg-id="AshiilTV.id@SD" tvg-logo="https://i.imgur.com/bTktkcr.png" group-title="Indonesia - Regional",Ashiil TV
 https://wahyu1ptv.pages.dev/AshiilTV-HD.m3u8
-#EXTINF:-1 tvg-id="AtambuaTV.id@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/72/Atambua_TV.png" group-title="Indonesia - Regional",Atambua TV
-http://122.248.43.242:1935/ATAMBUATV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="AXNAsia.sg@Indonesia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="Indonesia - Regional",AXN Asia Indonesia
 http://103.165.207.108:8000/play/a00n/index.m3u8
-#EXTINF:-1 tvg-id="BalikpapanTV.id@SD" tvg-logo="https://i.imgur.com/P3whqna.png" group-title="Indonesia - Regional",Balikpapan TV
-http://122.248.43.242:1935/BALIKPAPANTV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="BandungTV.id@SD" tvg-logo="https://i.postimg.cc/JzqSzcj9/200px-Logo-bdg-tv-2016.png" group-title="Indonesia - Regional",Bandung TV
 http://202.150.153.254:65500/bandungtvWEBSITE.m3u8
 #EXTINF:-1 tvg-id="BanjarTV.id@SD" tvg-logo="https://i.imgur.com/TA76a10.png" group-title="Indonesia - Regional",Banjar TV
 https://banjartv.siar.us/banjartv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="BantenTV.id@SD" tvg-logo="https://i.imgur.com/tbtF40p.png" group-title="Indonesia - Regional",Banten TV
 https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8
-#EXTINF:-1 tvg-id="BatamTV.id@SD" tvg-logo="https://i.imgur.com/lo7YXnW.png" group-title="Indonesia - Regional",Batam TV
-http://122.248.43.242:1935/BATAMTV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="BiznetAdventure.id@SD" tvg-logo="https://i.imgur.com/ZREy4zM.png" group-title="Indonesia - Regional",Biznet Adventure
 http://livestream.biznetvideo.net/biznet_adventure/smil:adventure.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="BiznetKids.id@SD" tvg-logo="https://i.imgur.com/J5QNqJ0.png" group-title="Indonesia - Regional",Biznet Kids
@@ -129,12 +121,13 @@ http://livestream.biznetvideo.net/biznet_kids/smil:kids.smil/index.m3u8
 http://livestream.biznetvideo.net/biznet_lifestyle/smil:lifestyle.smil/index.m3u8
 #EXTINF:-1 tvg-id="BMSTV.id@SD" tvg-logo="https://i.imgur.com/snMxng5.png" group-title="Indonesia - Regional",BMS TV
 https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8
+#EXTINF:-1 tvg-id="BNChannel.id@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/BN_Channel.png/960px-BN_Channel.png" group-title="Indonesia - Regional",BN Channel
+#EXTVLCOPT:http-referrer=https://youtv.live/
+https://flv.intechmedia.net/live/ch112.m3u8
 #EXTINF:-1 tvg-id="BRTV.id@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/id/1/1f/Logo_BRTV.png" group-title="Indonesia - Regional",BRTV (Indonesia)
 https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8
 #EXTINF:-1 tvg-id="BTV.id@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/BTV_%28Indonesia%29_logo_%282025%29.svg/960px-BTV_%28Indonesia%29_logo_%282025%29.svg.png" group-title="Indonesia - Regional",BTV (Indonesia)
 https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8
-#EXTINF:-1 tvg-id="BungoTV.id@SD" tvg-logo="https://i.imgur.com/OrCrtDA.png" group-title="Indonesia - Regional",Bungo TV
-https://5bf7b725107e5.streamlock.net/bungotv/bungotv/playlist.m3u8
 #EXTINF:-1 tvg-id="CarubanTV.id@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3a/CarubanTV%28Low-res%29.png" group-title="Indonesia - Regional",Caruban TV
 #EXTVLCOPT:http-referrer=https://stream.carubantv.id
 https://stream.carubantv.id/hls/0/stream.m3u8
@@ -175,8 +168,6 @@ https://dutatv.siar.us/dutatv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="EfarinaTV.id@SD" tvg-logo="https://i.imgur.com/iYTimXh.png" group-title="Indonesia - Regional",Efarina TV
 #EXTVLCOPT:http-referrer=https://live.efarinatv.net/
 https://live.efarinatv.com/hls/bgtaufikganteng.m3u8
-#EXTINF:-1 tvg-id="FajarTV.id@SD" tvg-logo="https://i.imgur.com/mkuXxRK.png" group-title="Indonesia - Regional",Fajar TV
-http://122.248.43.242:1935/FAJARTV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="FicomChannel.id@SD" tvg-logo="https://i.imgur.com/KMEf0Cc.png" group-title="Indonesia - Regional",Ficom Channel
 https://v3.siar.us/ficomchannel/live/playlist.m3u8
 #EXTINF:-1 tvg-id="FTV.tw@SD" tvg-logo="https://i.imgur.com/q8ahtbT.png" group-title="Indonesia - Regional",FTV (Taiwan)
@@ -208,20 +199,10 @@ http://122.248.43.242:1935/JAWAPOSTVJKT/_definst_/myStream/playlist.m3u8
 http://27.124.81.245:1935/jektv/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="JogjaIstimewaTV.id@SD" tvg-logo="https://i.imgur.com/VEqQfTu.png" group-title="Indonesia - Regional",Jogja Istimewa TV
 http://103.255.15.222:1935/tv/jitv_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="JogjaTV.id@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/40/Jogjatvnew.png" group-title="Indonesia - Regional",Jogja TV
-https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8
-#EXTINF:-1 tvg-id="JTV.id@SD" tvg-logo="https://i.imgur.com/mIDWIQk.png" group-title="Indonesia - Regional",JTV
-http://122.248.43.242:1935/JTVSURABAYA/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="JTV.id@Kediri" tvg-logo="https://i.imgur.com/mIDWIQk.png" group-title="Indonesia - Regional",JTV Kediri
 http://122.248.43.242:1935/JTVKEDIRI/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="JTV.id@Madiun" tvg-logo="https://i.imgur.com/mIDWIQk.png" group-title="Indonesia - Regional",JTV Madiun
-http://122.248.43.242:1935/JTVMADIUN/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="JTV.id@Madura" tvg-logo="https://i.imgur.com/mIDWIQk.png" group-title="Indonesia - Regional",JTV Madura
-http://122.248.43.242:1935/JTVMADURA/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="JTV.id@Malang" tvg-logo="https://i.imgur.com/mIDWIQk.png" group-title="Indonesia - Regional",JTV Malang
 http://122.248.43.242:1935/JTVMALANG/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="KawanuaTV.id@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5f/Logo_kawanua_tv.png" group-title="Indonesia - Regional",Kawanua TV
-http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="KidsTV.id@SD" tvg-logo="https://i.imgur.com/B5YiUIP.png" group-title="Indonesia - Regional",Kids TV
 http://origin5.mediacdn.ru/live/kidstv/index.m3u8
 #EXTINF:-1 tvg-id="KilisuciTV.id@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/id/e/e4/Kilisuci_TV_NEW_LOGO_2016.png" group-title="Indonesia - Regional",Kilisuci TV
@@ -241,6 +222,8 @@ http://202.150.172.59/MagnaChannel/index.m3u8
 #EXTINF:-1 tvg-id="MatrixTVYogyakarta.id@HD" tvg-logo="https://stream.matrixtv.id/logo" group-title="Indonesia - Regional",Matrix TV Yogyakarta
 #EXTVLCOPT:http-referrer=https://stream.matrixtv.id/
 https://stream.matrixtv.id/hls/0/stream.m3u8
+#EXTINF:-1 tvg-id="MetroGlobeNetwork.id" tvg-logo="https://i.imgur.com/aiiinzg.png" group-title="Indonesia - Regional",Metro Globe Network
+https://edge.medcom.id/live-edge/smil:mgnch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="MGITV.id@SD" tvg-logo="https://i.imgur.com/xrNtabe.png" group-title="Indonesia - Regional",MGI TV
 https://tv.rodja.live/tasik/ngrp:mgitv_all/playlist.m3u8
 #EXTINF:-1 tvg-id="MGSTV.id@SD" tvg-logo="https://i.imgur.com/MYU7dsZ.png" group-title="Indonesia - Regional",MGSTV
@@ -267,16 +250,11 @@ http://202.150.161.117:8000/play/NabawiTV
 http://103.165.207.108:8000/play/a00v/index.m3u8
 #EXTINF:-1 tvg-id="NusantaraTV.id@SD" tvg-logo="https://i.imgur.com/viun5hj.png" group-title="Indonesia - Regional",Nusantara TV
 https://nusantaratv.siar.us/nusantaratv/live/playlist.m3u8
-#EXTINF:-1 tvg-id="PadangTV.id@SD" tvg-logo="https://i.imgur.com/EL2BfxY.png" group-title="Indonesia - Regional",Padang TV
-http://122.248.43.242:1935/PADANGTV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="PKTV.id@SD" tvg-logo="https://i.imgur.com/mldv8Sf.png" group-title="Indonesia - Regional",PKTV
 #EXTVLCOPT:http-referrer=https://pktvkaltim.com/acara/live-content/?noamp=mobile
 https://streaming.id18.tunnel.my.id/hls/stream.m3u8
 #EXTINF:-1 tvg-id="PONTV.id@SD" tvg-logo="https://i.imgur.com/P5erWzm.png" group-title="Indonesia - Regional",PONTV
 http://122.248.43.242:1935/PONTV/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="PujaTVAceh.id@SD" tvg-logo="https://i.imgur.com/0TqABCL.png" group-title="Indonesia - Regional",Puja TV Aceh
-#EXTVLCOPT:http-referrer=https://www.pujatvaceh.com/
-https://pujatv.siar.us/live/pujatv.m3u8
 #EXTINF:-1 tvg-id="RadarLampungTV.id@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/id/4/42/Logo_RadarTV_Lampung.png" group-title="Indonesia - Regional",Radar Lampung TV
 #EXTVLCOPT:http-referrer=https://radartvnews.com/live-streaming/
 https://www.streaming.radartv.co.id/hls/test.m3u8
@@ -287,8 +265,6 @@ http://202.150.172.59/RCTIHD/index.m3u8
 #EXTINF:-1 tvg-id="RCTV.id@SD" tvg-logo="https://i.imgur.com/CyIlt0y.png" group-title="Indonesia - Regional",RCTV (Indonesia)
 #EXTVLCOPT:http-referrer=https://www.radarcirebon.tv/livestreaming/
 https://v10.siar.us/rctv/live/playlist.m3u8
-#EXTINF:-1 tvg-id="RiauTV.id@SD" tvg-logo="https://i.imgur.com/1g8FtJi.png" group-title="Indonesia - Regional",Riau TV
-http://122.248.43.242:1935/RIAUTV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="RinjaniTV.id@SD" tvg-logo="https://lombokindustries.com/assunnah/zone/img/rinjanitv.png" group-title="Indonesia - Regional",Rinjani TV
 https://rinjanitv.cloud/hls/tvkabel.m3u8
 #EXTINF:-1 tvg-id="RodjaTV.id@SD" tvg-logo="https://i.imgur.com/XwCeHlC.png" group-title="Indonesia - Regional",Rodja TV
@@ -303,14 +279,9 @@ https://live.salira.tv/p/3870/hybrid/play.m3u8
 https://cdn.adyadigitalteknologi.com:8090/vod/relay.m3u8
 #EXTINF:-1 tvg-id="SemarangTV.id@SD" tvg-logo="https://i.imgur.com/KFC2WSB.png" group-title="Indonesia - Regional",Semarang TV
 http://116.254.112.74/hls/cakralive.m3u8
-#EXTINF:-1 tvg-id="Simpang5TV.id@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/dc/Simpang5_TV.png" group-title="Indonesia - Regional",Simpang5 TV
-http://122.248.43.242:1935/SIMPANG5TV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="SMTV.id@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/id/6/6e/Logo_SMTV_Sumedang.png" group-title="Indonesia - Regional",SMTV
 #EXTVLCOPT:http-referrer=https://smtv.digital/
 https://e.siar.us/live/smtv.m3u8
-#EXTINF:-1 tvg-id="SriwijayaTV.id@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/id/7/75/SriwijayaTV_2014.png" group-title="Indonesia - Regional",Sriwijaya TV
-#EXTVLCOPT:http-referrer=sriwijayatv.tv
-https://sriwijayatv.siar.us/live/sriwijayatv.m3u8
 #EXTINF:-1 tvg-id="StaraTV.id@SumedangMajalengka" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/91/Stara_TV_Sumedang_fix.png" group-title="Indonesia - Regional",Stara TV
 #EXTVLCOPT:http-referrer=https://stream.staratv.id/
 https://stream.staratv.id/hls/0/stream.m3u8
@@ -332,13 +303,9 @@ https://malang.staratv.id/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="StaraTV.id@Parahyangan" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/91/Stara_TV_Sumedang_fix.png" group-title="Indonesia - Regional",Stara TV Parahyangan
 #EXTVLCOPT:http-referrer=https://parahyangan.staratv.id/
 https://parahyangan.staratv.id/hls/0/stream.m3u8
-#EXTINF:-1 tvg-id="STV.id@SD" tvg-logo="https://i.imgur.com/EIrXgT8.png" group-title="Indonesia - Regional",STV (Indonesia)
-http://122.248.43.242:1935/SAMARINDATV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="SuaraSurabayaVisualRadio.id@Surabaya" tvg-logo="https://upload.wikimedia.org/wikipedia/id/f/f8/Suara_Surabaya.svg" group-title="Indonesia - Regional",Suara Surabaya Visual Radio
 #EXTVLCOPT:http-referrer=https://www.suarasurabaya.net/
 https://ssfm.siar.us/ssfm/live/playlist.m3u8
-#EXTINF:-1 tvg-id="SultraTV.id@SD" tvg-logo="https://i.imgur.com/cmpbNJz.png" group-title="Indonesia - Regional",Sultra TV
-http://122.248.43.242:1935/SULTRATV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="SurauTV.id@SD" tvg-logo="https://i.imgur.com/CKoxcWL.png" group-title="Indonesia - Regional",Surau TV
 https://wahyu1ptv.pages.dev/SurauTV-HD.m3u8
 #EXTINF:-1 tvg-id="TATV.id@SD" tvg-logo="https://i.imgur.com/1f0EC7t.png" group-title="Indonesia - Regional",TATV
@@ -451,7 +418,7 @@ https://d25tgymtnqzu8s.cloudfront.net/smil:okey/playlist.m3u8?id=3
 #EXTINF:-1 tvg-id="TV1.my" group-title="ASEAN - Malaysia",TV1
 #EXTVLCOPT:http-referrer=https://rtm-player.glueapi.io/
 https://d25tgymtnqzu8s.cloudfront.net/smil:tv1/playlist.m3u8?id=1
-#EXTINF:-1 tvg-id="TV1.my" group-title="ASEAN - Malaysia",TV1 (Backup) (Backup)
+#EXTINF:-1 tvg-id="TV1.my" group-title="ASEAN - Malaysia",TV1 (Backup) (Backup) (Backup)
 https://d25tgymtnqzu8s.cloudfront.net/smil:tv1/manifest.mpd
 #EXTINF:-1 tvg-id="TV2.my" group-title="ASEAN - Malaysia",TV2
 #EXTVLCOPT:http-referrer=https://rtm-player.glueapi.io/
@@ -464,11 +431,11 @@ https://live.x2.co.th/live/13livetv-th.m3u8
 https://live-us1.thaimomo.com/live-as/ch3hd-3/playlist.m3u8
 #EXTINF:-1 tvg-id="ALTV.th" group-title="ASEAN - Thailand",ALTV
 https://thaipbs-ujxrch.cdn.byteark.com/live/playlist_1080p/index.m3u8
-#EXTINF:-1 tvg-id="ALTV.th" group-title="ASEAN - Thailand",ALTV 4 (Backup) (Backup)
+#EXTINF:-1 tvg-id="ALTV.th" group-title="ASEAN - Thailand",ALTV 4 (Backup) (Backup) (Backup)
 https://thaipbs-ujxrch.cdn.byteark.com/live/playlist.m3u8
 #EXTINF:-1 tvg-id="AmarinTV.th" group-title="ASEAN - Thailand",Amarin TV
 https://live-us1.thaimomo.com/live-as/chamarin-3/playlist.m3u8
-#EXTINF:-1 tvg-id="AmarinTV.th" group-title="ASEAN - Thailand",Amarin TV (Backup) (Backup)
+#EXTINF:-1 tvg-id="AmarinTV.th" group-title="ASEAN - Thailand",Amarin TV (Backup) (Backup) (Backup)
 https://lb1-live-mv.v2h-cdn.com/hls/ffad/vibomi/vibomi.m3u8
 #EXTINF:-1 tvg-id="News1.th" group-title="ASEAN - Thailand",ASTV News 1
 http://news1.live14.com/stream/news1.m3u8
@@ -480,21 +447,21 @@ https://live-us1.thaimomo.com/live-as/chboomerang-2/chunklist_w135479847.m3u8
 https://live.x2.co.th/live/bntv.m3u8
 #EXTINF:-1 tvg-id="Channel5.th" group-title="ASEAN - Thailand",Channel 5
 https://nodelive.thaitv5hd.com/hls/tv5hdlive-for-thaitv5hdcom/master.m3u8
-#EXTINF:-1 tvg-id="Channel5.th" group-title="ASEAN - Thailand",Channel 5 (Backup) (Backup)
+#EXTINF:-1 tvg-id="Channel5.th" group-title="ASEAN - Thailand",Channel 5 (Backup) (Backup) (Backup)
 https://live-us1.thaimomo.com/live-as/ch5hd-2/playlist.m3u8
-#EXTINF:-1 tvg-id="Channel5.th" group-title="ASEAN - Thailand",Channel 5 (Backup) (Backup)
+#EXTINF:-1 tvg-id="Channel5.th" group-title="ASEAN - Thailand",Channel 5 (Backup) (Backup) (Backup)
 https://639bc5877c5fe.streamlock.net/tv5hdlive/tv5hdlive/playlist.m3u8
 #EXTINF:-1 tvg-id="Channel7.th" group-title="ASEAN - Thailand",Channel 7
 https://live-us1.thaimomo.com/live-as/ch7hd-3/playlist.m3u8
-#EXTINF:-1 tvg-id="Channel7.th" group-title="ASEAN - Thailand",Channel 7 (Backup) (Backup)
+#EXTINF:-1 tvg-id="Channel7.th" group-title="ASEAN - Thailand",Channel 7 (Backup) (Backup) (Backup)
 https://lb1-live-mv.v2h-cdn.com/hls/ffac/gohg/gohg.m3u8
-#EXTINF:-1 tvg-id="Channel7.th" group-title="ASEAN - Thailand",Channel 7 (Backup) (Backup)
+#EXTINF:-1 tvg-id="Channel7.th" group-title="ASEAN - Thailand",Channel 7 (Backup) (Backup) (Backup)
 https://live-cdn.ch7.com/out/v1/eafeb02c55b64a15b278b1e66c7fc776/playlist_10.m3u8
 #EXTINF:-1 tvg-id="Channel8.th" group-title="ASEAN - Thailand",Channel 8
 https://live-us1.thaimomo.com/live-as/cheight-3/playlist.m3u8
-#EXTINF:-1 tvg-id="Channel8.th" group-title="ASEAN - Thailand",Channel 8 (Backup) (Backup)
+#EXTINF:-1 tvg-id="Channel8.th" group-title="ASEAN - Thailand",Channel 8 (Backup) (Backup) (Backup)
 http://usa.login.in.th:1935/ch8/ch8/playlist.m3u8
-#EXTINF:-1 tvg-id="Channel8.th" group-title="ASEAN - Thailand",Channel 8 (Backup) (Backup)
+#EXTINF:-1 tvg-id="Channel8.th" group-title="ASEAN - Thailand",Channel 8 (Backup) (Backup) (Backup)
 https://lb1-live-mv.v2h-cdn.com/hls/ffbe/jvcxf/jvcxf.m3u8
 #EXTINF:-1 tvg-id="CharoenCable37TV.th" group-title="ASEAN - Thailand",Charoen Cable 37 TV
 http://www5.cabletv.co.th/StreamToCTV/cablechannel/playlist.m3u8
@@ -548,19 +515,19 @@ http://49.0.87.24:1936/HDDragon/Dragon/playlist.m3u8
 http://146.88.62.69:1935/Transcoder/มายาHD.stream_576p/playlist.m3u8
 #EXTINF:-1 tvg-id="MCOTHD.th" group-title="ASEAN - Thailand",MCOT HD
 https://live-us1.thaimomo.com/live-as/chmcothd-3/playlist.m3u8
-#EXTINF:-1 tvg-id="MCOTHD.th" group-title="ASEAN - Thailand",MCOT HD (Backup) (Backup)
+#EXTINF:-1 tvg-id="MCOTHD.th" group-title="ASEAN - Thailand",MCOT HD (Backup) (Backup) (Backup)
 https://mcothd-streaming-edge-cdn.mcot.net/tencentmcot/smil:tencentmcot.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="MCOTHD.th" group-title="ASEAN - Thailand",MCOT HD (Backup) (Backup)
+#EXTINF:-1 tvg-id="MCOTHD.th" group-title="ASEAN - Thailand",MCOT HD (Backup) (Backup) (Backup)
 https://lb1-live-mv.v2h-cdn.com/hls/ffbb/gdhk/gdhk.m3u8
 #EXTINF:-1 tvg-id="MONO29.th" group-title="ASEAN - Thailand",MONO 29
 https://live-us1.thaimomo.com/live-as/chmono29-2/playlist.m3u8
-#EXTINF:-1 tvg-id="MONO29.th" group-title="ASEAN - Thailand",MONO 29 (Backup) (Backup)
+#EXTINF:-1 tvg-id="MONO29.th" group-title="ASEAN - Thailand",MONO 29 (Backup) (Backup) (Backup)
 https://lb1-live-mv.v2h-cdn.com/hls/ffbc/ffolvgdhk/ffolvgdhk.m3u8
-#EXTINF:-1 tvg-id="MONO29.th" group-title="ASEAN - Thailand",MONO 29 (Backup) (Backup)
+#EXTINF:-1 tvg-id="MONO29.th" group-title="ASEAN - Thailand",MONO 29 (Backup) (Backup) (Backup)
 https://udn-streamer1.cdn.3bbtv.com:8443/3bb/live/29/29.mpd
 #EXTINF:-1 tvg-id="NationTV.th" group-title="ASEAN - Thailand",Nation TV
 https://live-us1.thaimomo.com/live-as/chNation-3/playlist.m3u8
-#EXTINF:-1 tvg-id="NationTV.th" group-title="ASEAN - Thailand",Nation TV (Backup) (Backup)
+#EXTINF:-1 tvg-id="NationTV.th" group-title="ASEAN - Thailand",Nation TV (Backup) (Backup) (Backup)
 https://nationtv-1jdcjo.cdn.byteark.com/fleetstream/nationtvlive/index.m3u8
 #EXTINF:-1 tvg-id="NBT2HD.th" group-title="ASEAN - Thailand",NBT 2 HD
 https://cdn-edge.iiptvcdn.com/live_event/smil:f180-054a-38d7-ce66-f7cf.smil/playlist.m3u8
@@ -570,7 +537,7 @@ https://cdn-edge.iiptvcdn.com/live_event/smil:4f6e-aa34-2034-5492-c82d.smil/play
 https://cdn-edge.iiptvcdn.com/live_event/smil:d36f-93c1-9c58-fdcc-427f.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="NewTM.th" group-title="ASEAN - Thailand",New TM
 https://vdo.plathong.net/flash7253/flash7253/playlist.m3u8
-#EXTINF:-1 tvg-id="News1.th" group-title="ASEAN - Thailand",News1 (Backup) (Backup)
+#EXTINF:-1 tvg-id="News1.th" group-title="ASEAN - Thailand",News1 (Backup) (Backup) (Backup)
 https://live-us1.thaimomo.com/live-as/chnews1-2/playlist.m3u8
 #EXTINF:-1 tvg-id="One31.th" group-title="ASEAN - Thailand",One 31
 https://live-us1.thaimomo.com/live-as/chone-3/playlist.m3u8
@@ -594,11 +561,11 @@ https://live.thaichaiyo.tv/tcy/live-transmux.m3u8
 https://tv-live.tpchannel.org/live/tv.m3u8
 #EXTINF:-1 tvg-id="ThaiPBS.th" group-title="ASEAN - Thailand",Thai PBS
 https://live-us1.thaimomo.com/live-as/chThaipbshd-2/playlist.m3u8
-#EXTINF:-1 tvg-id="ThaiPBS.th" group-title="ASEAN - Thailand",Thai PBS (Backup) (Backup)
+#EXTINF:-1 tvg-id="ThaiPBS.th" group-title="ASEAN - Thailand",Thai PBS (Backup) (Backup) (Backup)
 https://thaipbs-live.cdn.byteark.com/live/playlist.m3u8
 #EXTINF:-1 tvg-id="ThairathTV.th" group-title="ASEAN - Thailand",Thairath TV
 https://live-us1.thaimomo.com/live-as/chthairathhd-3/playlist.m3u8
-#EXTINF:-1 tvg-id="ThairathTV.th" group-title="ASEAN - Thailand",Thairath TV (Backup) (Backup)
+#EXTINF:-1 tvg-id="ThairathTV.th" group-title="ASEAN - Thailand",Thairath TV (Backup) (Backup) (Backup)
 https://lb1-live-mv.v2h-cdn.com/hls/ffaf/thairath/thairath.m3u8
 #EXTINF:-1 tvg-id="TNN16.th" group-title="ASEAN - Thailand",TNN16
 https://live-us1.thaimomo.com/live-as/chtnn24-2/playlist.m3u8
@@ -616,7 +583,7 @@ https://fastly.live.brightcove.com/1846248737588002042/ap-southeast-1/6075037809
 http://symc-cdn.violin.co.th:1935/tndedge/whitechannel/chunklist.m3u8
 #EXTINF:-1 tvg-id="WorkpointTV.th" group-title="ASEAN - Thailand",Workpoint TV
 https://live-us1.thaimomo.com/live-as/chworkpointt-3/playlist.m3u8
-#EXTINF:-1 tvg-id="WorkpointTV.th" group-title="ASEAN - Thailand",Workpoint TV (Backup) (Backup)
+#EXTINF:-1 tvg-id="WorkpointTV.th" group-title="ASEAN - Thailand",Workpoint TV (Backup) (Backup) (Backup)
 https://lb1-live-mv.v2h-cdn.com/hls/ffcb/gbinrvp/gbinrvp.m3u8
 #EXTINF:-1 tvg-id="WorldEntertainmentTV42.th" group-title="ASEAN - Thailand",World Entertainment TV 42
 http://3bb.engatetv.com:25461/hstn/line/147
@@ -634,21 +601,21 @@ http://antm.dynu.net:14285/rtp/232.84.1.10:8034
 https://tldigital-lemonplay01-mrvibes-tl2848277.duckdns.org:8443/abr/ct1/v0/playlist.m3u8
 #EXTINF:-1 tvg-id="CanThoTV2.vn" group-title="ASEAN - Vietnam",Can Tho TV 2
 https://live.canthotv.vn/cs2/live.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="CanThoTV2.vn" group-title="ASEAN - Vietnam",Can Tho TV 2 (Backup) (Backup)
+#EXTINF:-1 tvg-id="CanThoTV2.vn" group-title="ASEAN - Vietnam",Can Tho TV 2 (Backup) (Backup) (Backup)
 https://tldigital-lemonplay01-mrvibes-tl2848277.duckdns.org:8443/abr/ct2/v0/playlist.m3u8
 #EXTINF:-1 tvg-id="CanThoTV3.vn" group-title="ASEAN - Vietnam",Can Tho TV 3
 https://tldigital-lemonplay01-mrvibes-tl2848277.duckdns.org:8443/abr/ct3/v0/playlist.m3u8
 #EXTINF:-1 tvg-id="CaMauTV.vn" group-title="ASEAN - Vietnam",Cà Mau TV
 https://tv.ctvcamau.vn/live/tv/tv.m3u8
-#EXTINF:-1 tvg-id="CanThoTV.vn" group-title="ASEAN - Vietnam",Cần Thơ TV1 (Backup) (Backup)
+#EXTINF:-1 tvg-id="CanThoTV.vn" group-title="ASEAN - Vietnam",Cần Thơ TV1 (Backup) (Backup) (Backup)
 https://live.canthotv.vn/live/tv/chunklist.m3u8
-#EXTINF:-1 tvg-id="CanThoTV3.vn" group-title="ASEAN - Vietnam",Cần Thơ TV3 (Backup) (Backup)
+#EXTINF:-1 tvg-id="CanThoTV3.vn" group-title="ASEAN - Vietnam",Cần Thơ TV3 (Backup) (Backup) (Backup)
 https://live.canthotv.vn/cs3/tv/chunklist.m3u8
 #EXTINF:-1 tvg-id="DienBienTV.vn" group-title="ASEAN - Vietnam",Dien Bien TV
 https://stream.langsontv.vn/live/2855dfeccb7f49a41a2b0441b3bfeda413c/playlist.m3u8
 #EXTINF:-1 tvg-id="DongNaiTV1.vn" group-title="ASEAN - Vietnam",Dong Nai TV 1
 https://vtvgolive-ott3.vtvdigital.vn/live/dongnai1tv/chunklist_2.m3u8
-#EXTINF:-1 tvg-id="DongNaiTV1.vn" group-title="ASEAN - Vietnam",Dong Nai TV 1 (Backup) (Backup)
+#EXTINF:-1 tvg-id="DongNaiTV1.vn" group-title="ASEAN - Vietnam",Dong Nai TV 1 (Backup) (Backup) (Backup)
 https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/dongnai1tv/playlist.m3u8
 #EXTINF:-1 tvg-id="DongNaiTV2.vn" group-title="ASEAN - Vietnam",Dong Nai TV 2
 https://vtvgolive-ott3.vtvdigital.vn/live/dongnai2tv/chunklist_2.m3u8
@@ -674,7 +641,7 @@ https://dethich.pw/htv3/index.m3u8
 https://dethich.pw/htv4/index.m3u8
 #EXTINF:-1 tvg-id="HTV7.vn" group-title="ASEAN - Vietnam",HTV7
 https://dethich.pw/htv7/index.m3u8
-#EXTINF:-1 tvg-id="HTV7.vn" group-title="ASEAN - Vietnam",HTV7 (Backup) (Backup)
+#EXTINF:-1 tvg-id="HTV7.vn" group-title="ASEAN - Vietnam",HTV7 (Backup) (Backup) (Backup)
 https://1011154949.vnns.net/CDN-FPT02/HTV7-HD-1080p/playlist.m3u8
 #EXTINF:-1 tvg-id="HTV9.vn" group-title="ASEAN - Vietnam",HTV9
 https://dethich.pw/htv9/index.m3u8
@@ -694,7 +661,7 @@ https://live.baolaocai.vn/channel2/stream.m3u8
 http://antm.dynu.net:14285/rtp/232.84.3.144:9588
 #EXTINF:-1 tvg-id="NgheAnTV.vn" group-title="ASEAN - Vietnam",Nghe An TV
 https://67tz1gnwrvxic.cmccdn.net/hls/NGHEANTV/03.m3u8
-#EXTINF:-1 tvg-id="NgheAnTV.vn" group-title="ASEAN - Vietnam",Nghệ An TV (Backup) (Backup)
+#EXTINF:-1 tvg-id="NgheAnTV.vn" group-title="ASEAN - Vietnam",Nghệ An TV (Backup) (Backup) (Backup)
 https://live.mediatech.vn/live/2859591eef2e92249b682db021f4247c364/chunklist.m3u8
 #EXTINF:-1 tvg-id="ONBiBi.vn" group-title="ASEAN - Vietnam",ON BiBi
 http://tldigital-vtvcab-tl4941320.duckdns.org:18080/263.m3u8?AdaptiveType=HLS
@@ -714,7 +681,7 @@ https://tv.vietanhtv.top/vieon/vieon.php?id=vie-dramas-hd
 https://tv.vietanhtv.top/vieon/vieon.php?id=vie-giai-tri-hd
 #EXTINF:-1 tvg-id="QPVN.vn" group-title="ASEAN - Vietnam",QPVN HD
 https://qpvn.vn/live/qpvn/master.m3u8
-#EXTINF:-1 tvg-id="QPVN.vn" group-title="ASEAN - Vietnam",QPVN HD (Backup) (Backup)
+#EXTINF:-1 tvg-id="QPVN.vn" group-title="ASEAN - Vietnam",QPVN HD (Backup) (Backup) (Backup)
 https://liveh12.vtvprime.vn/hls/QPTV/index.m3u8
 #EXTINF:-1 tvg-id="QuangNgaiTV.vn" group-title="ASEAN - Vietnam",Quảng Ngãi TV1
 https://live.mediatech.vn/live/285aaa79b4b265a457d81bb72bc32e2c114/chunklist.m3u8
@@ -754,60 +721,26 @@ https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist/a
 https://live-hq.evgcdn.net/live/2851dc2c9af68834814a89e61db0faee561/chunklist.m3u8
 #EXTINF:-1 tvg-id="VietnamToday.vn" group-title="ASEAN - Vietnam",Vietnam Today
 https://amagi-live.ondemandkorea.com/amgplt0456.m3u8
-#EXTINF:-1 tvg-id="VietnamToday.vn" group-title="ASEAN - Vietnam",Vietnam Today (Backup) (Backup)
+#EXTINF:-1 tvg-id="VietnamToday.vn" group-title="ASEAN - Vietnam",Vietnam Today (Backup) (Backup) (Backup)
 https://live.tvon.vn/s8/hls/vntoday/index.m3u8
-#EXTINF:-1 tvg-id="VinhLongTV1.vn" group-title="ASEAN - Vietnam",Vinh Long TV 1
-https://dethich.pw/thvl1/index.m3u8
 #EXTINF:-1 tvg-id="VinhLongTV1.vn" group-title="ASEAN - Vietnam",Vinh Long TV 1 (Backup) (Backup)
 http://125hvt.ddns.net:21585/thvl1/playlist.m3u8
-#EXTINF:-1 tvg-id="VinhLongTV2.vn" group-title="ASEAN - Vietnam",Vinh Long TV 2
-https://dethich.pw/thvl2/index.m3u8
 #EXTINF:-1 tvg-id="VinhLongTV2.vn" group-title="ASEAN - Vietnam",Vinh Long TV 2 (Backup) (Backup)
 https://1011154949.vnns.net/CDN-FPT02/THVL2-HD-1080p/playlist.m3u8
-#EXTINF:-1 tvg-id="VinhLongTV3.vn" group-title="ASEAN - Vietnam",Vinh Long TV 3
-https://dethich.pw/thvl3/index.m3u8
-#EXTINF:-1 tvg-id="VinhLongTV4.vn" group-title="ASEAN - Vietnam",Vinh Long TV 4
-https://dethich.pw/thvl4/index.m3u8
-#EXTINF:-1 tvg-id="VinhLongTV5.vn" group-title="ASEAN - Vietnam",Vinh Long TV 5
-https://dethich.pw/thvl5/index.m3u8
-#EXTINF:-1 tvg-id="VTV1.vn" group-title="ASEAN - Vietnam",VTV1 HD
-https://dethich.pw/vtv1/index.m3u8
 #EXTINF:-1 tvg-id="VTV1.vn" group-title="ASEAN - Vietnam",VTV1 HD (Backup) (Backup)
 https://luuchieu.truyenhinhso.vn/media/live/C90B082632CD4A75F4B3EDB3/index.m3u8
-#EXTINF:-1 tvg-id="VTV1.vn" group-title="ASEAN - Vietnam",VTV1 HD (Backup) (Backup)
+#EXTINF:-1 tvg-id="VTV1.vn" group-title="ASEAN - Vietnam",VTV1 HD (Backup) (Backup) (Backup)
 https://livesct.vtvprime.vn/Live_DASHDRM1/VTV1_HD/manifest.mpd
-#EXTINF:-1 tvg-id="VTV10.vn" group-title="ASEAN - Vietnam",VTV10
-https://dethich.pw/vtv10/index.m3u8
-#EXTINF:-1 tvg-id="VTV2.vn" group-title="ASEAN - Vietnam",VTV2 HD
-https://dethich.pw/vtv2/index.m3u8
 #EXTINF:-1 tvg-id="VTV2.vn" group-title="ASEAN - Vietnam",VTV2 HD (Backup) (Backup)
 http://125hvt.ddns.net:21585/vtv2/playlist.m3u8
 #EXTINF:-1 tvg-id="VTV3.vn" group-title="ASEAN - Vietnam",VTV3
 http://125hvt.ddns.net:21585/vtv3/playlist.m3u8
-#EXTINF:-1 tvg-id="VTV3.vn" group-title="ASEAN - Vietnam",VTV3 HD (Backup) (Backup)
-https://dethich.pw/vtv3/index.m3u8
-#EXTINF:-1 tvg-id="VTV4.vn" group-title="ASEAN - Vietnam",VTV4 HD
-https://dethich.pw/vtv4/index.m3u8
 #EXTINF:-1 tvg-id="VTV4.vn" group-title="ASEAN - Vietnam",VTV4 HD (Backup) (Backup)
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv4/master.m3u8
-#EXTINF:-1 tvg-id="VTV5.vn" group-title="ASEAN - Vietnam",VTV5 HD
-https://dethich.pw/vtv5/index.m3u8
-#EXTINF:-1 tvg-id="VTV5TayNamBo.vn" group-title="ASEAN - Vietnam",VTV5 Tay Nam Bo HD
-https://dethich.pw/vtv5tnb/index.m3u8
-#EXTINF:-1 tvg-id="VTV5TayNguyen.vn" group-title="ASEAN - Vietnam",VTV5 Tay Nguyen HD
-http://dethich.pw/vtv5tn/index.m3u8
-#EXTINF:-1 tvg-id="VTV6.vn" group-title="ASEAN - Vietnam",VTV6
-https://dethich.pw/vtv6/index.m3u8
-#EXTINF:-1 tvg-id="VTV7.vn" group-title="ASEAN - Vietnam",VTV7 HD
-https://dethich.pw/vtv7/index.m3u8
 #EXTINF:-1 tvg-id="VTV7.vn" group-title="ASEAN - Vietnam",VTV7 HD (Backup) (Backup)
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv7/master.m3u8
-#EXTINF:-1 tvg-id="VTV8.vn" group-title="ASEAN - Vietnam",VTV8 HD
-https://dethich.pw/vtv8/index.m3u8
 #EXTINF:-1 tvg-id="VTV8.vn" group-title="ASEAN - Vietnam",VTV8 HD (Backup) (Backup)
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv8/master.m3u8
-#EXTINF:-1 tvg-id="VTV9.vn" group-title="ASEAN - Vietnam",VTV9 HD
-https://dethich.pw/vtv9/index.m3u8
 #EXTINF:-1 tvg-id="VTV9.vn" group-title="ASEAN - Vietnam",VTV9 HD (Backup) (Backup)
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv9/master.m3u8
 #EXTINF:-1 tvg-id="DaNangTV1.vn" group-title="ASEAN - Vietnam",Đà Nẵng TV1
@@ -816,7 +749,7 @@ https://live.mediatech.vn/live/285b59a111d76974225a8e3004bfc31a509/chunklist.m3u
 https://live.mediatech.vn/live/2859145290d0d7947ef88b6240123b62474/chunklist.m3u8
 #EXTINF:-1 tvg-id="DakLakTV.vn" group-title="ASEAN - Vietnam",Đắk Lắk TV
 https://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/chunklist.m3u8
-#EXTINF:-1 tvg-id="DongThapTV.vn" group-title="ASEAN - Vietnam",Đồng Tháp TV1 (Backup) (Backup)
+#EXTINF:-1 tvg-id="DongThapTV.vn" group-title="ASEAN - Vietnam",Đồng Tháp TV1 (Backup) (Backup) (Backup)
 https://liveh34.vtvprime.vn/hls/DONGTHAPTV/index.m3u8
 #EXTINF:-1 tvg-id="TienGiangTV.vn" group-title="ASEAN - Vietnam",Đồng Tháp TV2
 https://618b88f69e53b.streamlock.net/THDT2/thdttv2/chunklist.m3u8
@@ -826,8 +759,6 @@ https://d1211whpimeups.cloudfront.net/smil:rtbgo/playlist.m3u8
 https://d1211whpimeups.cloudfront.net/smil:rtb1/playlist.m3u8
 #EXTINF:-1 tvg-id="BrianTV.la" group-title="ASEAN - Laos",Brian TV
 https://livefta.malimarcdn.com/ftaedge00/briantv.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="HmongStarTV.us" group-title="ASEAN - Laos",Hmong Star TV
-https://livefta.malimarcdn.com/ftaedge00/hmongstartv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="ISTV.la" group-title="ASEAN - Laos",ISTV
 https://livefta.malimarcdn.com/ftaedge00/ichannel.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="LookThoongTV.la" group-title="ASEAN - Laos",Look Thoong TV
@@ -842,15 +773,13 @@ https://livefta.malimarcdn.com/ftaedge00/ohmuanglao.stream/playlist.m3u8
 https://livefta.malimarcdn.com/ftaedge00/vatilaotv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="DVBTV.mm" group-title="ASEAN - Myanmar",DVB TV
 https://live-stream.dvb.no/hls/stream_src/index.m3u8
-#EXTINF:-1 tvg-id="FortuneTV.mm" group-title="ASEAN - Myanmar",FORTUNE TV
-http://103.215.194.93:8282/hls/fortunetv/vmix.m3u8
 #EXTINF:-1 tvg-id="HluttawSD.mm" group-title="ASEAN - Myanmar",Hluttaw S & D
 https://mrtvott.com/cache/MRTV-HLUTTAW/master.m3u8
 #EXTINF:-1 group-title="ASEAN - Myanmar",MCS
 https://l1-xl1.myanmarnet.com/relay2/mcs/ch1/stream.m3u8
 #EXTINF:-1 tvg-id="MRTV.mm" group-title="ASEAN - Myanmar",MRTV
 https://mrtvott.com/cache/MRTV-HD/master.m3u8
-#EXTINF:-1 tvg-id="MRTV.mm" group-title="ASEAN - Myanmar",MRTV (Backup) (Backup)
+#EXTINF:-1 tvg-id="MRTV.mm" group-title="ASEAN - Myanmar",MRTV (Backup) (Backup) (Backup)
 https://asia.sipradius.net/cache/SEAGames4/master.m3u8
 #EXTINF:-1 tvg-id="MRTVEntertainment.mm" group-title="ASEAN - Myanmar",MRTV Entertainment
 https://mrtvott.com/cache/MRTV-Ent-HD/master.m3u8
@@ -882,6 +811,8 @@ http://streamvideol1.luxnet.ua/news24/smil:news24.stream.smil/playlist.m3u8
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="A2CNN.al" tvg-logo="https://i.imgur.com/TgO3Lzi.png" group-title="International - News",A2 CNN Albania
 https://tv.a2news.com/live/smil:a2cnnweb.stream.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AajTak.in" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/28/Aaj_tak_logo.png" group-title="International - News",Aaj Tak Ⓨ
+https://www.youtube.com/watch?v=Nq2wYlWFucg
 #EXTINF:-1 tvg-id="ABCNews.au" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/df/ABC_News_Channel.svg/500px-ABC_News_Channel.svg.png" group-title="International - News",ABC News
 https://c.mjh.nz/abc-news.m3u8
 #EXTINF:-1 tvg-id="ADNNoticias.mx" tvg-logo="https://pbs.twimg.com/profile_images/1968512728059850752/KUWD445m_200x200.jpg" group-title="International - News",ADN Noticias
@@ -948,6 +879,10 @@ http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt-abr/playlist.m3u8
 https://live1.mediadesk.al/cnatvlive.m3u8
 #EXTINF:-1 tvg-id="CNNPortugal.pt" tvg-logo="https://i.imgur.com/NYH39xs.png" group-title="International - News",CNN Portugal
 https://github.com/LITUATUI/M3UPT/raw/main/M3U/CNN_Portugal.m3u8
+#EXTINF:-1 tvg-id="CNNPrimaNews.cz" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/cnn-prima-news-cz.png" group-title="International - News",CNN Prima News
+https://sktv.mxnticek.eu/new/stream.php?ch=PrimaNews
+#EXTINF:-1 tvg-id="CTVNewsChannel.tw" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/6/67/CTV_News_logo.png" group-title="International - News",CTV News Channel (中視新聞台) Ⓨ
+https://www.youtube.com/watch?v=TCnaIE_SAtM
 #EXTINF:-1 tvg-id="DiTV.se" tvg-logo="https://i.imgur.com/zApTDWn.png" group-title="International - News",Di TV
 https://cdn0-03837-liveedge0.dna.ip-only.net/03837-liveedge0/smil:03837-tx4/playlist.m3u8
 #EXTINF:-1 tvg-id="DijlahTV.iq" tvg-logo="https://i.imgur.com/FJEeYiz.png" group-title="International - News",Dijlah TV
@@ -980,16 +915,24 @@ https://ffs3.gulfsat.com/Falestinona-TV/index.fmp4.m3u8
 https://c4635.cdn.xsg.ge/c4635/TVFormula/index.m3u8
 #EXTINF:-1 tvg-id="FREEDOM.ua" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/FreeDOMUAlogo.svg/500px-FreeDOMUAlogo.svg.png" group-title="International - News",FREEДOM
 http://95.67.106.242/mobile-app/main/freedom/master.m3u8
+#EXTINF:-1 tvg-id="FTVNews.tw" tvg-logo="https://i.imgur.com/j9Gebr5.png" group-title="International - News",FTV News (民視新聞台) Ⓨ
+https://www.youtube.com/watch?v=ylYJSBUgaMA
 #EXTINF:-1 tvg-id="FTVTaiwan.tw" tvg-logo="https://i.imgur.com/p108I5g.png" group-title="International - News",FTV Taiwan (民視台灣台)
 http://seb.sason.top/ptv/ftv.php?id=tw
 #EXTINF:-1 tvg-id="GBNews.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/35/GB_News_Logo.svg/500px-GB_News_Logo.svg.png" group-title="International - News",GB News
 https://live-gbnews.simplestreamcdn.com/live5/gbnews/bitrate1.isml/manifest.m3u8
 #EXTINF:-1 tvg-id="GlobalNews.ca" tvg-logo="https://i.imgur.com/xk1QOhW.png" group-title="International - News",Global News
 https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/.m3u8
+#EXTINF:-1 tvg-id="HirTV.hu" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Hirtvujlogo05.jpg/250px-Hirtvujlogo05.jpg" group-title="International - News",Hír TV
+https://video11.videa.hu/static/live/8.3754346.2530409.1.0.1.1/index.m3u8
 #EXTINF:-1 tvg-id="IciRDI.ca" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/ICI_RDI_logo.svg/500px-ICI_RDI_logo.svg.png" group-title="International - News",ICI RDI
 https://rcavlive.akamaized.net/hls/live/704025/xcanrdi/master.m3u8
 #EXTINF:-1 tvg-id="IndiaToday.in" tvg-logo="https://i.imgur.com/koFYddE.png" group-title="International - News",India Today
 https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8
+#EXTINF:-1 tvg-id="IndiaToday.in" tvg-logo="https://i.imgur.com/C7KK3Fd.png" group-title="International - News",India Today Ⓨ (Backup)
+https://www.youtube.com/watch?v=sYZtOFzM78M
+#EXTINF:-1 tvg-id="IndiaTV.in" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/6/60/India_tv_logo-en.png/500px-India_tv_logo-en.png" group-title="International - News",India TV Ⓨ
+https://www.youtube.com/watch?v=e1FIApIafWE
 #EXTINF:-1 tvg-id="INews.iq" tvg-logo="https://i.imgur.com/PeuBkaH.png" group-title="International - News",iNEWS
 https://live.i-news.tv/hls/stream.m3u8
 #EXTINF:-1 tvg-id="IranPress.ir" tvg-logo="https://i.imgur.com/Qrubr3v.png" group-title="International - News",IranPress Ⓢ
@@ -1100,6 +1043,8 @@ https://tv-trtworld.medya.trt.com.tr/master.m3u8
 https://tvjadran.stream.agatin.hr:3412/live/tvjadranlive.m3u8
 #EXTINF:-1 tvg-id="TV5MondeInfo.fr" tvg-logo="https://i.imgur.com/NcysrWH.png" group-title="International - News",TV5 Monde Info
 https://ott.tv5monde.com/Content/HLS/Live/channel(info)/index.m3u8
+#EXTINF:-1 tvg-id="TV9Bharatvarsh.in" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/a/a6/TV9_Bharatvarsh.svg/500px-TV9_Bharatvarsh.svg.png" group-title="International - News",TV9 Bharatvarsh Ⓨ
+https://www.youtube.com/watch?v=nSpwwcHVp80
 #EXTINF:-1 tvg-id="TV9Kannada.in" tvg-logo="https://i.imgur.com/9rBgkxG.png" group-title="International - News",TV9 Kannada
 https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9kanmo6oiq/liveabr/playlist.m3u8
 #EXTINF:-1 tvg-id="TV9Marathi.in" tvg-logo="https://i.imgur.com/k7urrIv.jpeg" group-title="International - News",TV9 Marathi
@@ -1514,8 +1459,6 @@ http://92.114.85.87:8002/play/a00b/index.m3u8
 https://sktv.mxnticek.eu/new/stream.php?ch=CT_D
 #EXTINF:-1 tvg-id="PlusPlus.ua" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/PLUSPLUSUA.svg/500px-PLUSPLUSUA.svg.png" group-title="Animation & Kids",ПлюсПлюс Ⓢ
 http://stream.mcquack.net/339/index.m3u8
-#EXTINF:-1 tvg-id="PixelTV.ua" tvg-logo="https://i.imgur.com/ECro8Ah.png" group-title="Animation & Kids",Піксель TV
-https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="13Realities.cl" tvg-logo="https://i.imgur.com/p1Qpljw.png" group-title="Entertainment",13 Realities
 https://origin.dpsgo.com/ssai/event/g7_JOM0ORki9SR5RKHe-Kw/master.m3u8
 #EXTINF:-1 tvg-id="20.it" tvg-logo="https://i.imgur.com/It13jwX.png" group-title="Entertainment",20 Mediaset Ⓖ
@@ -1748,6 +1691,8 @@ https://svs.itworkscdn.net/smc4sportslive/smc4.smil/playlist.m3u8
 http://141.94.193.53:80/Sport_1_HD/index.m3u8
 #EXTINF:-1 tvg-id="Sport2.hu" tvg-logo="https://www.tvmustra.hu/logok/csatikon/sport2.gif" group-title="Sports",Sport2 Ⓖ
 http://141.94.193.53:80/Sport_2_HD/index.m3u8
+#EXTINF:-1 tvg-id="Sportitalia24.it" tvg-logo="https://i.imgur.com/hu56Ya5.png" group-title="Sports",Sportitalia LIVE24
+https://di-g7ij0rwh.vo.lswcdn.net/sportitalia/silive24.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Sportitalia.it" tvg-logo="https://i.imgur.com/hu56Ya5.png" group-title="Sports",Sportitalia Plus
 https://sportsitalia-samsungitaly.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="SportitaliaSolocalcio.it" tvg-logo="https://i.imgur.com/hu56Ya5.png" group-title="Sports",Sportitalia SOLOCALCIO Ⓖ
@@ -1806,19 +1751,19 @@ https://live.ams.com.kh/app/stream/playlist.m3u8
 https://ardbtv.ardb.com.kh:8443/tv-live/tv-online.m3u8
 #EXTINF:-1 tvg-id="BayonTV.kh" group-title="ASEAN - Kamboja",Bayon TV
 https://live-evg2.tv360.metfone.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="BayonTV.kh" group-title="ASEAN - Kamboja",Bayon TV (Backup) (Backup)
+#EXTINF:-1 tvg-id="BayonTV.kh" group-title="ASEAN - Kamboja",Bayon TV (Backup) (Backup) (Backup)
 https://live.krongkhmernews.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="BTVNews.kh" group-title="ASEAN - Kamboja",BTV News
 https://server.dtvhd.com/memfs/cf0911cf-4ccc-47b1-8996-e5d705442b89.m3u8
-#EXTINF:-1 tvg-id="BTVNews.kh" group-title="ASEAN - Kamboja",BTV News (Backup) (Backup)
+#EXTINF:-1 tvg-id="BTVNews.kh" group-title="ASEAN - Kamboja",BTV News (Backup) (Backup) (Backup)
 https://live.krongkhmernews.com.kh/livebayontv/btvhd.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="CTN.kh" group-title="ASEAN - Kamboja",CTN
 https://ip.pdtvhd.com/Khmer/streams/CTNHD.m3u8
-#EXTINF:-1 tvg-id="CTN.kh" group-title="ASEAN - Kamboja",CTN (Backup) (Backup)
+#EXTINF:-1 tvg-id="CTN.kh" group-title="ASEAN - Kamboja",CTN (Backup) (Backup) (Backup)
 https://live.happywatch99.com/ctnhdtv/c83cc584a878608f6b36a9717bd7a8ab.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="CTV9.kh" group-title="ASEAN - Kamboja",CTV 9
 https://stream.pdtvhd.com/live/streams/ctv9_hd_playlist.m3u8
-#EXTINF:-1 tvg-id="CTV9.kh" group-title="ASEAN - Kamboja",CTV 9 (Backup) (Backup)
+#EXTINF:-1 tvg-id="CTV9.kh" group-title="ASEAN - Kamboja",CTV 9 (Backup) (Backup) (Backup)
 http://43.252.18.195:5080/live/streams/ctv9_hd_playlist.m3u8
 #EXTINF:-1 tvg-id="CTV8HD.kh" group-title="ASEAN - Kamboja",CTV8 HD
 https://server.dtvhd.com/memfs/92d5968d-1b58-486d-a1ba-7b5a3f21c16c.m3u8
@@ -1834,22 +1779,22 @@ https://iptv.ebc.edu.kh/iptv/channel/2.m3u8
 http://streaming-android.freshnewsasia.tv:1935/live/ngrp:myStream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="iTVHD.kh" group-title="ASEAN - Kamboja",iTV HD
 https://ip.pdtvhd.com/Khmer/streams/ITVHD.m3u8
-#EXTINF:-1 tvg-id="iTVHD.kh" group-title="ASEAN - Kamboja",iTV HD (Backup) (Backup)
+#EXTINF:-1 tvg-id="iTVHD.kh" group-title="ASEAN - Kamboja",iTV HD (Backup) (Backup) (Backup)
 https://live.eac-news.com/Khmer/streams/ITVHD.m3u8
 #EXTINF:-1 tvg-id="KomsanTV.kh" group-title="ASEAN - Kamboja",Komsan TV
 http://tv.cootel.com.kh:8077/streams/d/Komsan/playlist.m3u8
 #EXTINF:-1 tvg-id="MSJTV.kh" group-title="ASEAN - Kamboja",MSJ TV
 https://live.msjtv.com/live/streams/playlist.m3u8
-#EXTINF:-1 tvg-id="MSJTV.kh" group-title="ASEAN - Kamboja",MSJ TV (Backup) (Backup)
+#EXTINF:-1 tvg-id="MSJTV.kh" group-title="ASEAN - Kamboja",MSJ TV (Backup) (Backup) (Backup)
 http://124.248.165.18:1935/live/myStream.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="MSJTV.kh" group-title="ASEAN - Kamboja",MSJ TV (Backup) (Backup)
+#EXTINF:-1 tvg-id="MSJTV.kh" group-title="ASEAN - Kamboja",MSJ TV (Backup) (Backup) (Backup)
 #EXTVLCOPT:http-referrer=https://www.iptvservice.site/
 https://live-ali7.tv360.metfone.com.kh/live/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="MyTV.kh" group-title="ASEAN - Kamboja",My TV
 https://live.happywatch99.com/mytvhdtv/c83cc584a878608f6b36a9717bd7a8ab.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="NTV.kh" group-title="ASEAN - Kamboja",NTV
 https://stream.pdtvhd.com/LiveApp/streams/ntvhd.m3u8
-#EXTINF:-1 tvg-id="NTV.kh" group-title="ASEAN - Kamboja",NTV (Backup) (Backup)
+#EXTINF:-1 tvg-id="NTV.kh" group-title="ASEAN - Kamboja",NTV (Backup) (Backup) (Backup)
 http://43.252.18.195:5080/LiveApp/streams/ntvhd.m3u8
 #EXTINF:-1 tvg-id="OneTVESchoolCambodia.kh" group-title="ASEAN - Kamboja",One TV E-School Cambodia
 http://49.156.33.114:5080/live/streams/elearning.playlist.m3u8
@@ -1876,13 +1821,13 @@ https://cdn.qd.je/163189/ch8
 https://cdn.qd.je/163189/chu
 #EXTINF:-1 tvg-id="CNAOriginals.sg" group-title="ASEAN - Singapura",CNA Originals
 https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="CNAOriginals.sg" group-title="ASEAN - Singapura",CNA Originals (Backup) (Backup)
+#EXTINF:-1 tvg-id="CNAOriginals.sg" group-title="ASEAN - Singapura",CNA Originals (Backup) (Backup) (Backup)
 https://amg01082-cna-amg01082c1-vidaa-gb-7580.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CrimePlusInvestigationAsia.sg" group-title="ASEAN - Singapura",Crime + Investigation Asia HD
 https://cdn09jtedge.indihometv.com/joss/133/crimeinvestigation/index.m3u8
 #EXTINF:-1 tvg-id="KCM.sg" group-title="ASEAN - Singapura",KCM
 https://amg02159-amg02159c7-samsung-in-4001.playouts.now.amagi.tv/playlist/amg02159-kcglobal-kcm-samsungin/playlist.m3u8
-#EXTINF:-1 tvg-id="KCM.sg" group-title="ASEAN - Singapura",KCM (Backup) (Backup)
+#EXTINF:-1 tvg-id="KCM.sg" group-title="ASEAN - Singapura",KCM (Backup) (Backup) (Backup)
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8
 #EXTINF:-1 tvg-id="meWATCHLIVE1.sg" group-title="ASEAN - Singapura",meWATCH LIVE 1
 https://tglmp04.akamaized.net/out/v1/898b1cbac7c747e3b1f3deb460e9b67e/manifest.mpd
@@ -1890,7 +1835,7 @@ https://tglmp04.akamaized.net/out/v1/898b1cbac7c747e3b1f3deb460e9b67e/manifest.m
 https://d11h6a6nhl9kj9.cloudfront.net/hls/clr4ctv_suria/master.m3u8
 #EXTINF:-1 tvg-id="ZooMoo.sg" group-title="ASEAN - Singapura",ZooMoo
 https://streaming.onnethn.com/ZooMoo/index.m3u8
-#EXTINF:-1 tvg-id="ZooMoo.sg" group-title="ASEAN - Singapura",ZooMoo (Backup) (Backup)
+#EXTINF:-1 tvg-id="ZooMoo.sg" group-title="ASEAN - Singapura",ZooMoo (Backup) (Backup) (Backup)
 http://168.196.127.137:6001/play/a03k/index.m3u8
 #EXTINF:-1 tvg-id="AnimexHIDIVE.us" group-title="Anime Jepang",ANIME x HIDIVE
 https://d3f088nnrrvkwf.cloudfront.net/v1/amc_anime_x_hidive_1/samsungheadend_us/latest/main/hls/playlist.m3u8
@@ -1914,8 +1859,6 @@ http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8
 #EXTINF:-1 tvg-id="ClassicCinema.us" group-title="Film Gratis",Classic Cinema
 https://rpn.bozztv.com/gusa/gusa-classiccinema/index.m3u8
-#EXTINF:-1 tvg-id="CNDFilmMiddleSchoolChannel.cn" group-title="Film Gratis",CND Film Middle School Channel
-http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8
 #EXTINF:-1 tvg-id="CNDFilmMiddleSchoolChannel.cn" group-title="Film Gratis",CND Film Middle School Channel (Backup) (Backup)
 http://live2.rxip.sc96655.com/live/zxs_4000.m3u8?A=&E=&K=&P=&S=&U=
 #EXTINF:-1 tvg-id="CTBPerthMoviesChannel.au" group-title="Film Gratis",CTB Perth Movies
@@ -1926,13 +1869,13 @@ http://45.186.254.75:8000/play/a07j/index.m3u8
 https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=US200001137&channel_id=newid_350&tp=samsung_tvplus
 #EXTINF:-1 tvg-id="GravitasMovies.us" group-title="Film Gratis",Gravitas Movies
 https://d6dg3ebeih71x.cloudfront.net/Gravitas_Movies.m3u8
-#EXTINF:-1 tvg-id="GREATmovies.uk" group-title="Film Gratis",Great! Movies (Backup) (Backup)
+#EXTINF:-1 tvg-id="GREATmovies.uk" group-title="Film Gratis",Great! Movies (Backup) (Backup) (Backup)
 https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/playlist/amg01753-narrativeentert-greatmovies-samsunguk/playlist.m3u8
 #EXTINF:-1 tvg-id="GrjngoWesternMovies.de" group-title="Film Gratis",Grjngo Western Movies
 https://amogonetworx-grjngo-3-gb.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="HallmarkMoviesMore.us" group-title="Film Gratis",Hallmark Movies & More
 https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709
-#EXTINF:-1 tvg-id="HallmarkMoviesMore.us" group-title="Film Gratis",Hallmark Movies & More (Backup) (Backup)
+#EXTINF:-1 tvg-id="HallmarkMoviesMore.us" group-title="Film Gratis",Hallmark Movies & More (Backup) (Backup) (Backup)
 https://pb-clwlfvkqpn19r.akamaized.net/Hallmark_Movies_&_More.m3u8
 #EXTINF:-1 tvg-id="HarbinMovieChannel.cn" group-title="Film Gratis",Harbin Movie Channel
 http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8
@@ -1954,13 +1897,13 @@ https://d1s7megtamek6r.cloudfront.net/Lifetime_Love_and_Drama.m3u8
 https://maverick-maverick-black-cinema-1-us.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Movies.us" group-title="Film Gratis",Movies!
 https://bozztv.com/dvrfl03/hdirect/hdirect-ovair1-movies!/index.m3u8
-#EXTINF:-1 tvg-id="Movies.us" group-title="Film Gratis",Movies! KPVM-LD (Backup) (Backup)
+#EXTINF:-1 tvg-id="Movies.us" group-title="Film Gratis",Movies! KPVM-LD (Backup) (Backup) (Backup)
 https://2-fss-2.streamhoster.com/pl_120/206858-4412962-1/playlist.m3u8
 #EXTINF:-1 tvg-id="MyTimeMovieNetworkEast.us" group-title="Film Gratis",MyTime Movie Network
 https://mytimeuk-rakuten-samsung.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="MyTimeMovieNetwork.uk" group-title="Film Gratis",MyTime Movie Network
 https://appletree-mytimeuk-samsung.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="MyTimeMovieNetwork.uk" group-title="Film Gratis",MyTime Movie Network (Backup) (Backup)
+#EXTINF:-1 tvg-id="MyTimeMovieNetwork.uk" group-title="Film Gratis",MyTime Movie Network (Backup) (Backup) (Backup)
 https://appletree-mytimeuk-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Film Gratis",OUTflix Movies
 https://dg37ei3o66x3s.cloudfront.net/OutTV_US.m3u8
@@ -1984,7 +1927,7 @@ https://rpn.bozztv.com/gusa/gusa-tvsNostalgiaMovies/index.m3u8
 https://rpn.bozztv.com/gusa/gusa-tvswesternmovies/index.m3u8
 #EXTINF:-1 tvg-id="UniversalCinema.us" group-title="Film Gratis",Universal Cinema
 http://45.167.1.138:8000/play/a06m
-#EXTINF:-1 tvg-id="UniversalCinema.us" group-title="Film Gratis",Universal Cinema (Backup) (Backup)
+#EXTINF:-1 tvg-id="UniversalCinema.us" group-title="Film Gratis",Universal Cinema (Backup) (Backup) (Backup)
 http://168.196.127.137:6001/play/a09b/index.m3u8
 #EXTINF:-1 tvg-id="wedotvMovies.ch" group-title="Film Gratis",wedotv Movies
 https://videosolu-w4freemovies-samsunguk-jpmp3.amagi.tv/playlist/videosolu-w4freemovies-samsunguk/playlist.m3u8
@@ -2000,19 +1943,13 @@ https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8
 https://akativi.siar.us/live/akativi.m3u8
 #EXTINF:-1 tvg-id="AlBahjahTV.id" group-title="Indonesia - Daerah & Lokal",Al-Bahjah TV
 http://202.150.161.117:8000/play/AlBahjahTV
-#EXTINF:-1 tvg-id="AlImanTV.id" group-title="Indonesia - Daerah & Lokal",Al-Iman TV
-https://tv.aliman.id/aliman/live.m3u8
 #EXTINF:-1 tvg-id="AlWafaTarim.id" group-title="Indonesia - Daerah & Lokal",Alwafa Tarim TV (Am Media)
 https://ammedia.siar.us/ammedia/live/playlist.m3u8
 #EXTINF:-1 tvg-id="AshiilTV.id" group-title="Indonesia - Daerah & Lokal",Ashiil TV
 #EXTVLCOPT:http-referrer=https://ashiil.tv/
 https://5bf7b725107e5.streamlock.net/ashiiltv/ashiiltv/playlist.m3u8
-#EXTINF:-1 tvg-id="AshiilTV.id" group-title="Indonesia - Daerah & Lokal",Ashiil TV (Backup) (Backup)
+#EXTINF:-1 tvg-id="AshiilTV.id" group-title="Indonesia - Daerah & Lokal",Ashiil TV (Backup) (Backup) (Backup)
 https://wahyu1ptv.pages.dev/AshiilTV-HD.m3u8
-#EXTINF:-1 tvg-id="AtambuaTV.id" group-title="Indonesia - Daerah & Lokal",Atambua TV
-http://122.248.43.242:1935/ATAMBUATV/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="BalikpapanTV.id" group-title="Indonesia - Daerah & Lokal",Balikpapan TV
-http://122.248.43.242:1935/BALIKPAPANTV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="BandungTV.id" group-title="Indonesia - Daerah & Lokal",Bandung TV
 http://202.150.153.254:65500/bandungtvWEBSITE.m3u8
 #EXTINF:-1 tvg-id="BanjarTV.id" group-title="Indonesia - Daerah & Lokal",Banjar TV
@@ -2021,8 +1958,6 @@ https://banjartv.siar.us/banjartv/live/playlist.m3u8
 https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8
 #EXTINF:-1 tvg-id="BMSTV.id" group-title="Indonesia - Daerah & Lokal",Banyumas TV
 https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8
-#EXTINF:-1 tvg-id="BatamTV.id" group-title="Indonesia - Daerah & Lokal",Batam TV
-http://122.248.43.242:1935/BATAMTV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="BiznetAdventure.id" group-title="Indonesia - Daerah & Lokal",Biznet Adventure
 http://livestream.biznetvideo.net/biznet_adventure/smil:adventure.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="BiznetKids.id" group-title="Indonesia - Daerah & Lokal",Biznet Kids
@@ -2032,7 +1967,7 @@ http://livestream.biznetvideo.net/biznet_lifestyle/smil:lifestyle.smil/index.m3u
 #EXTINF:-1 tvg-id="BNChannel.id" group-title="Indonesia - Daerah & Lokal",BN Channel
 #EXTVLCOPT:http-referrer=https://youtv.live/
 https://flv.intechmedia.net/live/ch112.m3u8
-#EXTINF:-1 tvg-id="BNChannel.id" group-title="Indonesia - Daerah & Lokal",BN Channel (Backup) (Backup)
+#EXTINF:-1 tvg-id="BNChannel.id" group-title="Indonesia - Daerah & Lokal",BN Channel (Backup) (Backup) (Backup)
 http://175.158.57.130:8888/stream/channelid/1402218159
 #EXTINF:-1 tvg-id="BRTV.id" group-title="Indonesia - Daerah & Lokal",BRTV
 https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8
@@ -2052,8 +1987,6 @@ https://tvstreamcast.com/tawaftv.m3u8
 #EXTINF:-1 tvg-id="EfarinaTV.id" group-title="Indonesia - Daerah & Lokal",Efarina TV
 #EXTVLCOPT:http-referrer=https://live.efarinatv.net/
 https://live.efarinatv.com/hls/bgtaufikganteng.m3u8
-#EXTINF:-1 tvg-id="FajarTV.id" group-title="Indonesia - Daerah & Lokal",Fajar TV
-http://122.248.43.242:1935/FAJARTV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="GalaxyPremium.id" group-title="Indonesia - Daerah & Lokal",Galaxy Premium
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -2072,16 +2005,8 @@ http://122.248.43.242:1935/JAWAPOSTVJKT/_definst_/myStream/playlist.m3u8
 http://27.124.81.245:1935/jektv/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="JogjaIstimewaTV.id" group-title="Indonesia - Daerah & Lokal",Jogja Istimewa TV
 http://103.255.15.222:1935/tv/jitv_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="JogjaTV.id" group-title="Indonesia - Daerah & Lokal",Jogja TV
-https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8
-#EXTINF:-1 tvg-id="JTV.id" group-title="Indonesia - Daerah & Lokal",JTV
-http://122.248.43.242:1935/JTVSURABAYA/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="JTV.id" group-title="Indonesia - Daerah & Lokal",JTV Kediri (Backup) (Backup)
 http://122.248.43.242:1935/JTVKEDIRI/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="JTV.id" group-title="Indonesia - Daerah & Lokal",JTV Madiun (Backup) (Backup)
-http://122.248.43.242:1935/JTVMADIUN/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="KawanuaTV.id" group-title="Indonesia - Daerah & Lokal",Kawanua TV
-http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="KidsTV.id" group-title="Indonesia - Daerah & Lokal",Kids TV
 http://origin5.mediacdn.ru/live/kidstv/index.m3u8
 #EXTINF:-1 tvg-id="KilisuciTV.id" group-title="Indonesia - Daerah & Lokal",Kilisuci TV
@@ -2107,70 +2032,52 @@ https://mic.siar.us/mic/live/mic.m3u8
 https://cdn10jtedge.indihometv.com/atm/DASH/mykids/manifest.mpd
 #EXTINF:-1 tvg-id="NabawiTV.id" group-title="Indonesia - Daerah & Lokal",Nabawi TV
 http://202.150.161.117:8000/play/NabawiTV
-#EXTINF:-1 tvg-id="PadangTV.id" group-title="Indonesia - Daerah & Lokal",Padang TV
-http://122.248.43.242:1935/PADANGTV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="PKTV.id" group-title="Indonesia - Daerah & Lokal",PKTV
 #EXTVLCOPT:http-referrer=https://pktvkaltim.com/acara/live-content/?noamp=mobile
 https://streaming.id18.tunnel.my.id/hls/stream.m3u8
 #EXTINF:-1 tvg-id="PONTV.id" group-title="Indonesia - Daerah & Lokal",PONTV
 http://122.248.43.242:1935/PONTV/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="PujaTVAceh.id" group-title="Indonesia - Daerah & Lokal",Puja TV Aceh
-#EXTVLCOPT:http-referrer=https://www.pujatvaceh.com/
-https://pujatv.siar.us/live/pujatv.m3u8
 #EXTINF:-1 tvg-id="RadarLampungTV.id" group-title="Indonesia - Daerah & Lokal",Radar Lampung TV
 #EXTVLCOPT:http-referrer=https://radartvnews.com/live-streaming/
 https://www.streaming.radartv.co.id/hls/test.m3u8
 #EXTINF:-1 tvg-id="RCTV.id" group-title="Indonesia - Daerah & Lokal",RCTV
 #EXTVLCOPT:http-referrer=https://www.radarcirebon.tv/livestreaming/
 https://v10.siar.us/rctv/live/playlist.m3u8
-#EXTINF:-1 tvg-id="RiauTV.id" group-title="Indonesia - Daerah & Lokal",Riau TV
-http://122.248.43.242:1935/RIAUTV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="RinjaniTV.id" group-title="Indonesia - Daerah & Lokal",Rinjani TV
 https://rinjanitv.cloud/hls/tvkabel.m3u8
-#EXTINF:-1 tvg-id="RodjaTV.id" group-title="Indonesia - Daerah & Lokal",Rodja TV
-https://rodjatv.com/rodjatv/live.m3u8
 #EXTINF:-1 tvg-id="SalamTV.id" group-title="Indonesia - Daerah & Lokal",Salam TV
 #EXTVLCOPT:http-referrer=salamtelevisi.com
 https://live.salamtelevisi.com/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="SaliraTV.id" group-title="Indonesia - Daerah & Lokal",Salira TV
 https://live.salira.tv/p/3870/hybrid/play.m3u8
-#EXTINF:-1 tvg-id="SaliraTV.id" group-title="Indonesia - Daerah & Lokal",Salira TV (Backup) (Backup)
+#EXTINF:-1 tvg-id="SaliraTV.id" group-title="Indonesia - Daerah & Lokal",Salira TV (Backup) (Backup) (Backup)
 https://live.salira.tv:3870/stream/play.m3u8
 #EXTINF:-1 tvg-id="SangajiTV.id" group-title="Indonesia - Daerah & Lokal",Sangaji TV
 #EXTVLCOPT:http-referrer=https://sangajitv.co.id/
 https://cdn.adyadigitalteknologi.com:8090/vod/relay.m3u8
 #EXTINF:-1 tvg-id="SemarangTV.id" group-title="Indonesia - Daerah & Lokal",Semarang TV
 http://116.254.112.74/hls/cakralive.m3u8
-#EXTINF:-1 tvg-id="Simpang5TV.id" group-title="Indonesia - Daerah & Lokal",Simpang5 TV
-http://122.248.43.242:1935/SIMPANG5TV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="SMTV.id" group-title="Indonesia - Daerah & Lokal",SMTV
 #EXTVLCOPT:http-referrer=https://smtv.digital/
 https://e.siar.us/live/smtv.m3u8
-#EXTINF:-1 tvg-id="SMTV.id" group-title="Indonesia - Daerah & Lokal",SMTV (Backup) (Backup)
+#EXTINF:-1 tvg-id="SMTV.id" group-title="Indonesia - Daerah & Lokal",SMTV (Backup) (Backup) (Backup)
 http://122.248.43.242:1935/SMTV/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="SriwijayaTV.id" group-title="Indonesia - Daerah & Lokal",Sriwijaya TV
-#EXTVLCOPT:http-referrer=sriwijayatv.tv
-https://sriwijayatv.siar.us/live/sriwijayatv.m3u8
 #EXTINF:-1 tvg-id="StaraTV.id" group-title="Indonesia - Daerah & Lokal",Stara TV
 #EXTVLCOPT:http-referrer=https://stream.staratv.id/
 https://stream.staratv.id/hls/0/stream.m3u8
-#EXTINF:-1 tvg-id="StaraTV.id" group-title="Indonesia - Daerah & Lokal",Stara TV Bandung (Backup) (Backup)
+#EXTINF:-1 tvg-id="StaraTV.id" group-title="Indonesia - Daerah & Lokal",Stara TV Bandung (Backup) (Backup) (Backup)
 #EXTVLCOPT:http-referrer=https://bandung.staratv.id/
 https://bandung.staratv.id/hls/0/stream.m3u8
-#EXTINF:-1 tvg-id="StaraTV.id" group-title="Indonesia - Daerah & Lokal",Stara TV Bojonegoro (Backup) (Backup)
+#EXTINF:-1 tvg-id="StaraTV.id" group-title="Indonesia - Daerah & Lokal",Stara TV Bojonegoro (Backup) (Backup) (Backup)
 #EXTVLCOPT:http-referrer=https://bojonegoro.staratv.id/
 https://bojonegoro.staratv.id/hls/stream.m3u8
-#EXTINF:-1 tvg-id="STV.id" group-title="Indonesia - Daerah & Lokal",STV
-http://122.248.43.242:1935/SAMARINDATV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="SuaraSurabayaVisualRadio.id" group-title="Indonesia - Daerah & Lokal",Suara Surabaya Visual Radio
 #EXTVLCOPT:http-referrer=https://www.suarasurabaya.net/
 https://ssfm.siar.us/ssfm/live/playlist.m3u8
-#EXTINF:-1 tvg-id="SultraTV.id" group-title="Indonesia - Daerah & Lokal",Sultra TV
-http://122.248.43.242:1935/SULTRATV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="SurauTV.id" group-title="Indonesia - Daerah & Lokal",Surau TV
 #EXTVLCOPT:http-referrer=https://surau.tv/
 https://surau-tv-rtmp-surautv.ltjafv.easypanel.host/hls/surautv.m3u8
-#EXTINF:-1 tvg-id="SurauTV.id" group-title="Indonesia - Daerah & Lokal",Surau TV (Backup) (Backup)
+#EXTINF:-1 tvg-id="SurauTV.id" group-title="Indonesia - Daerah & Lokal",Surau TV (Backup) (Backup) (Backup)
 https://wahyu1ptv.pages.dev/SurauTV-HD.m3u8
 #EXTINF:-1 tvg-id="TheIndonesiaChannel.id" group-title="Indonesia - Daerah & Lokal",The Indonesia Channel
 https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221.m3u8
@@ -2182,11 +2089,11 @@ https://5bf7b725107e5.streamlock.net/tvtabalong/tvtabalong/playlist.m3u8
 https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8
 #EXTINF:-1 tvg-id="TVRParlemen.id" group-title="Indonesia - Daerah & Lokal",TVR Parlemen
 http://103.18.181.69:1935/golive/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="TVRParlemen.id" group-title="Indonesia - Daerah & Lokal",TVR Parlemen (Backup) (Backup)
+#EXTINF:-1 tvg-id="TVRParlemen.id" group-title="Indonesia - Daerah & Lokal",TVR Parlemen (Backup) (Backup) (Backup)
 https://ssv1.dpr.go.id/golive/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="TVRI.id" group-title="Indonesia - Daerah & Lokal",TVRI Aceh (Backup) (Backup)
+#EXTINF:-1 tvg-id="TVRI.id" group-title="Indonesia - Daerah & Lokal",TVRI Aceh (Backup) (Backup) (Backup)
 https://ott-balancer.tvri.go.id/live/eds/Aceh/hls/Aceh.m3u8
-#EXTINF:-1 tvg-id="TVRI.id" group-title="Indonesia - Daerah & Lokal",TVRI Bali (Backup) (Backup)
+#EXTINF:-1 tvg-id="TVRI.id" group-title="Indonesia - Daerah & Lokal",TVRI Bali (Backup) (Backup) (Backup)
 https://ott-balancer.tvri.go.id/live/eds/Bali/hls/Bali.m3u8
 #EXTINF:-1 tvg-id="TVRISport.id" group-title="Indonesia - Daerah & Lokal",TVRI Sport
 http://202.150.172.59/TVRISport/index.m3u8
@@ -2201,9 +2108,9 @@ https://play.fsa-stream.my.id/hls/siaran.m3u8
 #EXTINF:-1 tvg-id="VTV.id" group-title="Indonesia - Daerah & Lokal",VTV
 #EXTVLCOPT:http-referrer=https://youtv.live/
 https://flv.intechmedia.net/live/ch107.m3u8
-#EXTINF:-1 tvg-id="VTV.id" group-title="Indonesia - Daerah & Lokal",VTV HD (Backup) (Backup)
+#EXTINF:-1 tvg-id="VTV.id" group-title="Indonesia - Daerah & Lokal",VTV HD (Backup) (Backup) (Backup)
 http://202.150.172.59/VTVHD/index.m3u8
-#EXTINF:-1 tvg-id="ABCNews.au" group-title="Internasional - Berita",ABC News (Backup)
+#EXTINF:-1 tvg-id="ABCNews.au" group-title="Internasional - Berita",ABC News (Backup) (Backup)
 https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
 #EXTINF:-1 tvg-id="ABCNewsLive.us" group-title="Internasional - Berita",ABC News Live
 https://pb-0n3n2ej0w8pl9.akamaized.net/ABCNewsLive_Disney.m3u8
@@ -2229,131 +2136,131 @@ https://abcnews-livestreams.akamaized.net/out/v1/b95119c72ad7477ca49c4d9dfd1271d
 https://abcnews-livestreams.akamaized.net/out/v1/4122fc2fd19e4064861b3c6a096286fb/abcn-live-09-cmaf-manifest/abcn-live-09-index.m3u8
 #EXTINF:-1 tvg-id="AlJazeera.qa" group-title="Internasional - Berita",Al Jazeera
 https://live-hls-apps-aja-fa.getaj.net/AJA/01.m3u8
-#EXTINF:-1 tvg-id="AlJazeera.qa" group-title="Internasional - Berita",Al Jazeera (Backup) (Backup)
+#EXTINF:-1 tvg-id="AlJazeera.qa" group-title="Internasional - Berita",Al Jazeera (Backup) (Backup) (Backup)
 https://live-hls-apps-aja-fa.getaj.net/AJA/index.m3u8
-#EXTINF:-1 tvg-id="AlJazeera.qa" group-title="Internasional - Berita",Al Jazeera (Backup) (Backup)
+#EXTINF:-1 tvg-id="AlJazeera.qa" group-title="Internasional - Berita",Al Jazeera (Backup) (Backup) (Backup)
 https://live-hls-apps-aja-v3-fa.getaj.net/AJA/index.m3u8
 #EXTINF:-1 tvg-id="AlJazeera2.qa" group-title="Internasional - Berita",Al Jazeera 2
 https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8
-#EXTINF:-1 tvg-id="AlJazeeraDocumentary.qa" group-title="Internasional - Berita",Al Jazeera Documentary (Backup)
-https://live-hls-apps-ajd-fa.getaj.net/AJD/index.m3u8
 #EXTINF:-1 tvg-id="AlJazeeraDocumentary.qa" group-title="Internasional - Berita",Al Jazeera Documentary (Backup) (Backup)
+https://live-hls-apps-ajd-fa.getaj.net/AJD/index.m3u8
+#EXTINF:-1 tvg-id="AlJazeeraDocumentary.qa" group-title="Internasional - Berita",Al Jazeera Documentary (Backup) (Backup) (Backup)
 https://live-hls-apps-ajd-v3-fa.getaj.net/AJD/index.m3u8
-#EXTINF:-1 tvg-id="AlJazeeraMubasher.qa" group-title="Internasional - Berita",Al Jazeera Mubasher (Backup)
-https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8
 #EXTINF:-1 tvg-id="AlJazeeraMubasher.qa" group-title="Internasional - Berita",Al Jazeera Mubasher (Backup) (Backup)
+https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8
+#EXTINF:-1 tvg-id="AlJazeeraMubasher.qa" group-title="Internasional - Berita",Al Jazeera Mubasher (Backup) (Backup) (Backup)
 https://live-hls-apps-ajm-v3-fa.getaj.net/AJM/index.m3u8
 #EXTINF:-1 tvg-id="AlJazeeraMubasher24.qa" group-title="Internasional - Berita",Al Jazeera Mubasher 24
 https://live-hls-apps-ajm24-fa.getaj.net/AJM24/index.m3u8
-#EXTINF:-1 tvg-id="AlJazeeraMubasher24.qa" group-title="Internasional - Berita",Al Jazeera Mubasher 24 (Backup) (Backup)
+#EXTINF:-1 tvg-id="AlJazeeraMubasher24.qa" group-title="Internasional - Berita",Al Jazeera Mubasher 24 (Backup) (Backup) (Backup)
 https://live-hls-web-ajm24-fa.getaj.net/AJM24/index.m3u8
-#EXTINF:-1 tvg-id="AlJazeeraMubasher24.qa" group-title="Internasional - Berita",Al Jazeera Mubasher 24 (Backup) (Backup)
+#EXTINF:-1 tvg-id="AlJazeeraMubasher24.qa" group-title="Internasional - Berita",Al Jazeera Mubasher 24 (Backup) (Backup) (Backup)
 https://live-hls-web-ajm24-fa.thehlive.com/AJM24/index.m3u8
 #EXTINF:-1 tvg-id="AlJazeeraMubasherBroadcast2.qa" group-title="Internasional - Berita",Al Jazeera Mubasher Broadcast 2
 https://live-hls-apps-ajm2-fa.getaj.net/AJM2/index.m3u8
-#EXTINF:-1 tvg-id="AlJazeeraMubasherBroadcast2.qa" group-title="Internasional - Berita",Al Jazeera Mubasher Broadcast 2 (Backup) (Backup)
+#EXTINF:-1 tvg-id="AlJazeeraMubasherBroadcast2.qa" group-title="Internasional - Berita",Al Jazeera Mubasher Broadcast 2 (Backup) (Backup) (Backup)
 https://live-hls-web-ajm2-fa.getaj.net/AJM2/index.m3u8
-#EXTINF:-1 tvg-id="AlJazeeraMubasherBroadcast2.qa" group-title="Internasional - Berita",Al Jazeera Mubasher Broadcast 2 (Backup) (Backup)
+#EXTINF:-1 tvg-id="AlJazeeraMubasherBroadcast2.qa" group-title="Internasional - Berita",Al Jazeera Mubasher Broadcast 2 (Backup) (Backup) (Backup)
 https://live-hls-web-ajm2-fa.thehlive.com/AJM2/index.m3u8
 #EXTINF:-1 tvg-id="ArirangRadio.kr" group-title="Internasional - Berita",Arirang Radio
 http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ArirangRadio.kr" group-title="Internasional - Berita",Arirang Radio (Backup) (Backup)
+#EXTINF:-1 tvg-id="ArirangRadio.kr" group-title="Internasional - Berita",Arirang Radio (Backup) (Backup) (Backup)
 http://amdlive-ch02.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ArirangRadio.kr" group-title="Internasional - Berita",Arirang Radio (Backup) (Backup)
+#EXTINF:-1 tvg-id="ArirangRadio.kr" group-title="Internasional - Berita",Arirang Radio (Backup) (Backup) (Backup)
 http://amdlive-ch03.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ArirangTV.kr" group-title="Internasional - Berita",Arirang TV Korea (Backup) (Backup)
+#EXTINF:-1 tvg-id="ArirangTV.kr" group-title="Internasional - Berita",Arirang TV Korea (Backup) (Backup) (Backup)
 https://amdlive-ch04-ctnd-com.akamaized.net/arirang_4ch/smil:arirang_4ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ArirangTV.kr" group-title="Internasional - Berita",Arirang TV UN (Backup) (Backup)
+#EXTINF:-1 tvg-id="ArirangTV.kr" group-title="Internasional - Berita",Arirang TV UN (Backup) (Backup) (Backup)
 https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="BBCNews.uk" group-title="Internasional - Berita",BBC News (Backup)
+#EXTINF:-1 tvg-id="BBCNews.uk" group-title="Internasional - Berita",BBC News (Backup) (Backup)
 https://pb-iiczlgfysam0q.akamaized.net/v1/amcnetworks_bbcnews_1/samsungheadend_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-id="BBCNews.uk" group-title="Internasional - Berita",BBC News South Asia (Backup) (Backup)
+#EXTINF:-1 tvg-id="BBCNews.uk" group-title="Internasional - Berita",BBC News South Asia (Backup) (Backup) (Backup)
 https://mumbai-edge.smartplaytv.in/BBCNews/index.m3u8
 #EXTINF:-1 tvg-id="BloombergHT.tr" group-title="Internasional - Berita",Bloomberg HT
 https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8
 #EXTINF:-1 tvg-id="BloombergOriginals.us" group-title="Internasional - Berita",Bloomberg Originals
 https://86fdc85a.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfQmxvb21iZXJnT3JpZ2luYWxzX0hMUw/playlist.m3u8
-#EXTINF:-1 tvg-id="BloombergOriginals.us" group-title="Internasional - Berita",Bloomberg Originals (Backup) (Backup)
+#EXTINF:-1 tvg-id="BloombergOriginals.us" group-title="Internasional - Berita",Bloomberg Originals (Backup) (Backup) (Backup)
 https://bloomberg.com/media-manifest/streams/qt.m3u8
-#EXTINF:-1 tvg-id="BloombergOriginals.us" group-title="Internasional - Berita",Bloomberg Originals (Backup) (Backup)
+#EXTINF:-1 tvg-id="BloombergOriginals.us" group-title="Internasional - Berita",Bloomberg Originals (Backup) (Backup) (Backup)
 https://dai.google.com/linear/hls/event/jKwfd4apQcuxQtyRI9Q6-Q/master.m3u8
-#EXTINF:-1 tvg-id="BloombergTV.us" group-title="Internasional - Berita",Bloomberg TV (Backup)
-http://23.237.104.106:8080/USA_BLOOMBERG/index.m3u8
 #EXTINF:-1 tvg-id="BloombergTV.us" group-title="Internasional - Berita",Bloomberg TV (Backup) (Backup)
+http://23.237.104.106:8080/USA_BLOOMBERG/index.m3u8
+#EXTINF:-1 tvg-id="BloombergTV.us" group-title="Internasional - Berita",Bloomberg TV (Backup) (Backup) (Backup)
 https://mumbai-edge.smartplaytv.in/Bloomberg/index.m3u8
 #EXTINF:-1 tvg-id="CBSNewsLosAngeles.us" group-title="Internasional - Berita",CBS News Los Angeles
 https://dai.google.com/linear/hls/pa/event/K_2aA7OVRTacJJli1oSi8w/stream/42e4ec14-fe53-469b-bc85-677ed0b245f4:ATL/variant/344ab3b460bc514714f94805d600b130/bandwidth/2121247.m3u8
 #EXTINF:-1 tvg-id="CGTN.cn" group-title="Internasional - Berita",CGTN
 https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
-#EXTINF:-1 tvg-id="CGTN.cn" group-title="Internasional - Berita",CGTN (Backup) (Backup)
+#EXTINF:-1 tvg-id="CGTN.cn" group-title="Internasional - Berita",CGTN (Backup) (Backup) (Backup)
 https://0472.org/hls/cgtn.m3u8
-#EXTINF:-1 tvg-id="CGTN.cn" group-title="Internasional - Berita",CGTN (Backup) (Backup)
+#EXTINF:-1 tvg-id="CGTN.cn" group-title="Internasional - Berita",CGTN (Backup) (Backup) (Backup)
 https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8
-#EXTINF:-1 tvg-id="CGTNDocumentary.cn" group-title="Internasional - Berita",CGTN Documentary (Backup)
-https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
 #EXTINF:-1 tvg-id="CGTNDocumentary.cn" group-title="Internasional - Berita",CGTN Documentary (Backup) (Backup)
+https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
+#EXTINF:-1 tvg-id="CGTNDocumentary.cn" group-title="Internasional - Berita",CGTN Documentary (Backup) (Backup) (Backup)
 https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8
-#EXTINF:-1 tvg-id="CGTNSpanish.cn" group-title="Internasional - Berita",CGTN Spanish (Backup)
-http://45.186.106.147:8880/play/a06f/index.m3u8
 #EXTINF:-1 tvg-id="CGTNSpanish.cn" group-title="Internasional - Berita",CGTN Spanish (Backup) (Backup)
+http://45.186.106.147:8880/play/a06f/index.m3u8
+#EXTINF:-1 tvg-id="CGTNSpanish.cn" group-title="Internasional - Berita",CGTN Spanish (Backup) (Backup) (Backup)
 http://45.165.82.19/test/index.m3u8
 #EXTINF:-1 tvg-id="DW.de" group-title="Internasional - Berita",DW English
 https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8
-#EXTINF:-1 tvg-id="DW.de" group-title="Internasional - Berita",DW English (Backup) (Backup)
+#EXTINF:-1 tvg-id="DW.de" group-title="Internasional - Berita",DW English (Backup) (Backup) (Backup)
 http://170.83.16.50/DW/index.m3u8
-#EXTINF:-1 tvg-id="DW.de" group-title="Internasional - Berita",DW English (Backup) (Backup)
+#EXTINF:-1 tvg-id="DW.de" group-title="Internasional - Berita",DW English (Backup) (Backup) (Backup)
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
 #EXTINF:-1 tvg-id="EuronewsEnglish.fr" group-title="Internasional - Berita",Euronews English
 https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8
 #EXTINF:-1 tvg-id="EuronewsFrench.fr" group-title="Internasional - Berita",Euronews French
 https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlzX0hMUw/playlist.m3u8
-#EXTINF:-1 tvg-id="EuronewsFrench.fr" group-title="Internasional - Berita",Euronews French (Backup) (Backup)
+#EXTINF:-1 tvg-id="EuronewsFrench.fr" group-title="Internasional - Berita",Euronews French (Backup) (Backup) (Backup)
 https://cdn-euronews.akamaized.net/live/eds/euronews-fr/25026/index.m3u8
 #EXTINF:-1 tvg-id="EuronewsGerman.fr" group-title="Internasional - Berita",Euronews German
 https://575b7833.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0RldXRzY2hfSExT/playlist.m3u8
-#EXTINF:-1 tvg-id="EuronewsGerman.fr" group-title="Internasional - Berita",Euronews German (Backup) (Backup)
+#EXTINF:-1 tvg-id="EuronewsGerman.fr" group-title="Internasional - Berita",Euronews German (Backup) (Backup) (Backup)
 https://cdn-euronews.akamaized.net/live/eds/euronews-de/25027/index.m3u8
 #EXTINF:-1 tvg-id="EuronewsGreek.fr" group-title="Internasional - Berita",Euronews Greek
 https://cdn-euronews.akamaized.net/live/eds/euronews-el/25068/index.m3u8
-#EXTINF:-1 tvg-id="EuronewsHungarian.fr" group-title="Internasional - Berita",Euronews Hungarian (Backup) (Backup)
+#EXTINF:-1 tvg-id="EuronewsHungarian.fr" group-title="Internasional - Berita",Euronews Hungarian (Backup) (Backup) (Backup)
 https://budapest-cache-1.antik.sk/live/test_euronews_hu_1200_atk/playlist.m3u8
 #EXTINF:-1 tvg-id="EuronewsPortuguese.fr" group-title="Internasional - Berita",Euronews Portuguese
 https://6e52fb8b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c1BvcnR1Z3Vlc19ITFM/playlist.m3u8
-#EXTINF:-1 tvg-id="EuronewsPortuguese.fr" group-title="Internasional - Berita",Euronews Portuguese (Backup) (Backup)
+#EXTINF:-1 tvg-id="EuronewsPortuguese.fr" group-title="Internasional - Berita",Euronews Portuguese (Backup) (Backup) (Backup)
 https://cdn-euronews.akamaized.net/live/eds/euronews-pt/25040/index.m3u8
 #EXTINF:-1 tvg-id="EuronewsRussian.fr" group-title="Internasional - Berita",Euronews Russian
 https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8
-#EXTINF:-1 tvg-id="EuronewsRussian.fr" group-title="Internasional - Berita",Euronews Russian (Backup) (Backup)
+#EXTINF:-1 tvg-id="EuronewsRussian.fr" group-title="Internasional - Berita",Euronews Russian (Backup) (Backup) (Backup)
 http://tmptv.sunduk.tv/CH31/index.m3u8
 #EXTINF:-1 tvg-id="EuronewsSpanish.fr" group-title="Internasional - Berita",Euronews Spanish
 https://iptv.bitred.cl/euronews/index.m3u8
-#EXTINF:-1 tvg-id="EuronewsSpanish.fr" group-title="Internasional - Berita",Euronews Spanish (Backup) (Backup)
+#EXTINF:-1 tvg-id="EuronewsSpanish.fr" group-title="Internasional - Berita",Euronews Spanish (Backup) (Backup) (Backup)
 https://69c8e7fb.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/WGlhb21pLWV1X0V1cm9uZXdzU3BhbmlzaF9ITFM/playlist.m3u8
-#EXTINF:-1 tvg-id="EuronewsSpanish.fr" group-title="Internasional - Berita",Euronews Spanish (Backup) (Backup)
+#EXTINF:-1 tvg-id="EuronewsSpanish.fr" group-title="Internasional - Berita",Euronews Spanish (Backup) (Backup) (Backup)
 https://cdn-euronews.akamaized.net/live/eds/euronews-es/25053/index.m3u8
 #EXTINF:-1 tvg-id="France24.fr" group-title="Internasional - Berita",France 24 English
 https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8
-#EXTINF:-1 tvg-id="France24.fr" group-title="Internasional - Berita",France 24 English (Backup) (Backup)
+#EXTINF:-1 tvg-id="France24.fr" group-title="Internasional - Berita",France 24 English (Backup) (Backup) (Backup)
 http://170.83.16.50/FRANCE_24/index.m3u8
-#EXTINF:-1 tvg-id="France24.fr" group-title="Internasional - Berita",France 24 English (Backup) (Backup)
+#EXTINF:-1 tvg-id="France24.fr" group-title="Internasional - Berita",France 24 English (Backup) (Backup) (Backup)
 https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8
-#EXTINF:-1 tvg-id="NBCNewsNOW.us" group-title="Internasional - Berita",NBC News NOW (Backup) (Backup)
+#EXTINF:-1 tvg-id="NBCNewsNOW.us" group-title="Internasional - Berita",NBC News NOW (Backup) (Backup) (Backup)
 https://livehub-voidnet.onrender.com/cluster/streamcore/us/NBC_REDIS.m3u8
 #EXTINF:-1 tvg-id="NHKWorldPremium.jp" group-title="Internasional - Berita",NHK World Premium
 https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
-#EXTINF:-1 tvg-id="NHKWorldJapan.jp" group-title="Internasional - Berita",NHK World-Japan (Backup) (Backup)
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp" group-title="Internasional - Berita",NHK World-Japan (Backup) (Backup) (Backup)
 https://cdn.pishow.tv/ott/live/455/master.m3u8
-#EXTINF:-1 tvg-id="NHKWorldJapan.jp" group-title="Internasional - Berita",NHK World-Japan (Backup) (Backup)
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp" group-title="Internasional - Berita",NHK World-Japan (Backup) (Backup) (Backup)
 https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
-#EXTINF:-1 tvg-id="ReutersTV.us" group-title="Internasional - Berita",Reuters Now (Backup) (Backup)
+#EXTINF:-1 tvg-id="ReutersTV.us" group-title="Internasional - Berita",Reuters Now (Backup) (Backup) (Backup)
 https://amg00453-reuters-amg00453c1-xumo-us-2073.playouts.now.amagi.tv/reuters-reuters-hls/playlist.m3u8
-#EXTINF:-1 tvg-id="ReutersTV.us" group-title="Internasional - Berita",Reuters TV (Backup) (Backup)
+#EXTINF:-1 tvg-id="ReutersTV.us" group-title="Internasional - Berita",Reuters TV (Backup) (Backup) (Backup)
 https://amg00453-reuters-amg00453c1-samsung-gb-2113.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-samsunggb/playlist.m3u8
-#EXTINF:-1 tvg-id="TRTWorld.tr" group-title="Internasional - Berita",TRT World (Backup) (Backup)
+#EXTINF:-1 tvg-id="TRTWorld.tr" group-title="Internasional - Berita",TRT World (Backup) (Backup) (Backup)
 https://cdn.pishow.tv/ott/live/266/master.m3u8
 #EXTINF:-1 tvg-id="DocumentaryPlus.us" group-title="Internasional - Edukasi & Dokumenter",Documentary+
 https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="DocumentaryPlus.us" group-title="Internasional - Edukasi & Dokumenter",Documentary+ (Backup) (Backup)
+#EXTINF:-1 tvg-id="DocumentaryPlus.us" group-title="Internasional - Edukasi & Dokumenter",Documentary+ (Backup) (Backup) (Backup)
 https://d1kx9y4yhe8h6h.cloudfront.net/playlist.m3u8
 #EXTINF:-1 group-title="Internasional - Edukasi & Dokumenter",Modern Marvels
 https://e5fd8762.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9Nb2Rlcm5NYXJ2ZWxzX0hMUw/playlist.m3u8
@@ -2379,17 +2286,17 @@ https://d95zc3i1pxhs7.cloudfront.net/playlist.m3u8
 https://amg01823-earthtouch-amg01823c1-samsung-gb-862.playouts.now.amagi.tv/playlist/amg01823-earthtouch-earthtouch-samsunggb/playlist.m3u8
 #EXTINF:-1 tvg-id="LoveNature.ca" group-title="Internasional - Flora & Fauna",Love Nature
 https://amg01515-amg01515c26-xumo-us-4765.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="LoveNature.ca" group-title="Internasional - Flora & Fauna",Love Nature 4K (Backup) (Backup)
+#EXTINF:-1 tvg-id="LoveNature.ca" group-title="Internasional - Flora & Fauna",Love Nature 4K (Backup) (Backup) (Backup)
 https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
 #EXTINF:-1 group-title="Internasional - Flora & Fauna",Ocean Vibes
 https://pb-vt93jy06rfty1.akamaized.net/SONOS45.m3u8
 #EXTINF:-1 tvg-id="PBSNature.us" group-title="Internasional - Flora & Fauna",PBS Nature
 https://d3mr43kyql7wgk.cloudfront.net/PBS_Nature.m3u8
-#EXTINF:-1 tvg-id="PBSNature.us" group-title="Internasional - Flora & Fauna",PBS Nature (Backup) (Backup)
+#EXTINF:-1 tvg-id="PBSNature.us" group-title="Internasional - Flora & Fauna",PBS Nature (Backup) (Backup) (Backup)
 https://amg01597-wnetnewyorkpubl-pbsnature-xumo-8xorq.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="RealWild.uk" group-title="Internasional - Flora & Fauna",Real Wild
 https://lds-realwild-samsunguk.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="RealWild.uk" group-title="Internasional - Flora & Fauna",Real Wild (Backup) (Backup)
+#EXTINF:-1 tvg-id="RealWild.uk" group-title="Internasional - Flora & Fauna",Real Wild (Backup) (Backup) (Backup)
 https://lds-realwild-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Internasional - Flora & Fauna",Wild Nature
 https://dhiy0zcig7ty1.cloudfront.net/scheduler/scheduleMaster/491.m3u8
@@ -2397,11 +2304,11 @@ https://dhiy0zcig7ty1.cloudfront.net/scheduler/scheduleMaster/491.m3u8
 https://d1h8whhtg5u7om.cloudfront.net/WildPlanet_GB.m3u8
 #EXTINF:-1 tvg-id="AutenticTravel.de" group-title="Internasional - Hiburan",Autentic Travel
 https://cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticTravel/playlist.m3u8
-#EXTINF:-1 tvg-id="AutenticTravel.de" group-title="Internasional - Hiburan",Autentic Travel (Backup) (Backup)
+#EXTINF:-1 tvg-id="AutenticTravel.de" group-title="Internasional - Hiburan",Autentic Travel (Backup) (Backup) (Backup)
 https://autentic-autentictravel-1-gb.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="Internasional - Hiburan",BBC Comedy
 https://d1em2hga7sgumq.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-id="BBCFood.us" group-title="Internasional - Hiburan",BBC Food (Backup)
+#EXTINF:-1 tvg-id="BBCFood.us" group-title="Internasional - Hiburan",BBC Food (Backup) (Backup)
 https://d1e9r0b71zfwk7.cloudfront.net/playlist.m3u8
 #EXTINF:-1 group-title="Internasional - Hiburan",BBC Top Gear
 https://amg00793-amg00793c5-xumo-us-2664.playouts.now.amagi.tv/bbcstudios-bbctopgear8min-all/playlist.m3u8
@@ -2415,19 +2322,19 @@ http://85.237.89.70:9590/uk-s/Comedy-Central-HD/index.m3u8
 https://ma.anixa.tv/clips/stream/comedy_central/playlist.php
 #EXTINF:-1 tvg-id="ComedyCentral.fr" group-title="Internasional - Hiburan",Comedy Central
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="ComedyCentral.us" group-title="Internasional - Hiburan",Comedy Central (Backup) (Backup)
+#EXTINF:-1 tvg-id="ComedyCentral.us" group-title="Internasional - Hiburan",Comedy Central (Backup) (Backup) (Backup)
 http://edge02.cdn.omxx.net/live/en/us/unit/comedy_central/index.m3u8
-#EXTINF:-1 tvg-id="ComedyCentral.fr" group-title="Internasional - Hiburan",Comedy Central HD (Backup) (Backup)
+#EXTINF:-1 tvg-id="ComedyCentral.fr" group-title="Internasional - Hiburan",Comedy Central HD (Backup) (Backup) (Backup)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="ComedyDynamics.us" group-title="Internasional - Hiburan",Comedy Dynamics
 https://d3a5mry3t5fzw9.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-id="ComedyDynamics.us" group-title="Internasional - Hiburan",Comedy Dynamics (Backup) (Backup)
+#EXTINF:-1 tvg-id="ComedyDynamics.us" group-title="Internasional - Hiburan",Comedy Dynamics (Backup) (Backup) (Backup)
 https://linear-903.frequency.stream/dist/xumo/903/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="DryBarComedyPlus.us" group-title="Internasional - Hiburan",Dry Bar Comedy
 https://drybar-drybarcomedy-1-us.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="FailArmy.us" group-title="Internasional - Hiburan",FailArmy (Backup)
-https://pb-w5ixcojas1swl.akamaized.net/playlist.m3u8
 #EXTINF:-1 tvg-id="FailArmy.us" group-title="Internasional - Hiburan",FailArmy (Backup) (Backup)
+https://pb-w5ixcojas1swl.akamaized.net/playlist.m3u8
+#EXTINF:-1 tvg-id="FailArmy.us" group-title="Internasional - Hiburan",FailArmy (Backup) (Backup) (Backup)
 https://failarmy-international-gb.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="FashionTVParisLOriginal.fr" group-title="Internasional - Hiburan",FashionTV Paris L'Original
 https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
@@ -2435,10 +2342,10 @@ https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HL
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=67c0c39764ad6f7dab07aa0b&AV_APPNAME=[ADS.APP_NAME]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_CCPA=[ADS.US_PRIVACY]&AV_CLIENT_SECTION=ftv_secrets&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_CAT=IAB7&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_EPISODE=&AV_CONTENT_GENRE=fashion+and+lifestyle&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_KEYWORDS=&AV_CONTENT_LANGUAGE=en&AV_CONTENT_LENGTH=&AV_CONTENT_NETWORK=&AV_CONTENT_PROVIDER=FTV&AV_CONTENT_RATING=R&AV_CONTENT_SEASON=&AV_CONTENT_SERIES=&AV_CONTENT_TITLE=&AV_CONTENT_URL=&AV_DNT=[ADS.DNT]&AV_GDPR=[ADS.GDPR]&AV_HEIGHT=[ADS.H]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_OSVERS=[ADS.DEVICE_OSV]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_VAUTH=[ADS.VAUTH]&AV_WIDTH=[ADS.W]&Content_Id=[ADS.ADS_CONTENTID]&ads.vidaa_ads_param=1191723366&cb=[CACHEBUSTER]&content_channel_name=ftv+-fashiontv+Secrets&content_livestream=1
 #EXTINF:-1 tvg-id="FoodNetwork.us" group-title="Internasional - Hiburan",Food Network
 http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
-#EXTINF:-1 tvg-id="FoodNetwork.us" group-title="Internasional - Hiburan",Food Network (Backup) (Backup)
-http://212.5.144.156:8080/foodnetwork/index.m3u8
-#EXTINF:-1 tvg-id="FoodNetwork.us" group-title="Internasional - Hiburan",Food Network (Backup) (Backup)
+#EXTINF:-1 tvg-id="FoodNetwork.us" group-title="Internasional - Hiburan",Food Network (Backup) (Backup) (Backup)
 http://edge02.cdn.omxx.net/live/en/us/unit/food_network/index.m3u8
+#EXTINF:-1 tvg-id="FoodNetwork.us" group-title="Internasional - Hiburan",Food Network (Backup) (Backup) (Backup)
+http://212.5.144.156:8080/foodnetwork/index.m3u8
 #EXTINF:-1 tvg-id="FoodNetworkEMEA.us" group-title="Internasional - Hiburan",Food Network EMEA
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8
 #EXTINF:-1 tvg-id="GuangxiVarietyTravelChannel.cn" group-title="Internasional - Hiburan",Guangxi Variety & Travel Channel
@@ -2459,27 +2366,27 @@ http://90.183.52.46:4000/play/a046/index.m3u8
 https://d3w43rc3ob044a.cloudfront.net/PBS_Food.m3u8
 #EXTINF:-1 tvg-id="PBSTravel.us" group-title="Internasional - Hiburan",PBS Travel
 https://d3hqevbyoxtkoi.cloudfront.net/PBS_Travel.m3u8
-#EXTINF:-1 tvg-id="PeopleAreAwesome.us" group-title="Internasional - Hiburan",People Are Awesome (Backup)
+#EXTINF:-1 tvg-id="PeopleAreAwesome.us" group-title="Internasional - Hiburan",People Are Awesome (Backup) (Backup)
 https://mumbai-edge.smartplaytv.in/PeopleAreAwesome/index.m3u8
 #EXTINF:-1 tvg-id="RedBullTV.at" group-title="Internasional - Hiburan",Red Bull TV
 https://d1hlbgn3fph0cz.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-id="RedBullTV.at" group-title="Internasional - Hiburan",Red Bull TV UK (Backup) (Backup)
+#EXTINF:-1 tvg-id="RedBullTV.at" group-title="Internasional - Hiburan",Red Bull TV UK (Backup) (Backup) (Backup)
 https://e7c8f7d5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVi0xX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="StarzComedy.us" group-title="Internasional - Hiburan",Starz Comedy
 http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8
-#EXTINF:-1 tvg-id="StarzComedy.us" group-title="Internasional - Hiburan",Starz Comedy (Backup) (Backup)
+#EXTINF:-1 tvg-id="StarzComedy.us" group-title="Internasional - Hiburan",Starz Comedy (Backup) (Backup) (Backup)
 http://edge02.cdn.omxx.net/live/en/us/unit/starz_comedy/index.m3u8
 #EXTINF:-1 tvg-id="Tastemade.us" group-title="Internasional - Hiburan",Tastemade
 https://pb-rlo4if9lnjthw.akamaized.net/Tastemade.m3u8
-#EXTINF:-1 tvg-id="Tastemade.us" group-title="Internasional - Hiburan",Tastemade (Backup) (Backup)
+#EXTINF:-1 tvg-id="Tastemade.us" group-title="Internasional - Hiburan",Tastemade (Backup) (Backup) (Backup)
 https://rakutenaa-tm-intl-aus-rakuten-eu-n1gtg.amagi.tv/playlist/rakutenAA-tm-intl-aus-rakuten-eu/playlist.m3u8
-#EXTINF:-1 tvg-id="Tastemade.us" group-title="Internasional - Hiburan",Tastemade (Backup) (Backup)
+#EXTINF:-1 tvg-id="Tastemade.us" group-title="Internasional - Hiburan",Tastemade (Backup) (Backup) (Backup)
 https://tastemade-tdint-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Internasional - Hiburan",Tastemade Home
 https://d3ca4qxsdzlrju.cloudfront.net/Tastemade_Home.m3u8
 #EXTINF:-1 tvg-id="TastemadeTravel.us" group-title="Internasional - Hiburan",Tastemade Travel
 https://d6ef3usc6d9cl.cloudfront.net/Tastemade_Travel.m3u8
-#EXTINF:-1 tvg-id="TastemadeTravel.us" group-title="Internasional - Hiburan",Tastemade Travel (Backup) (Backup)
+#EXTINF:-1 tvg-id="TastemadeTravel.us" group-title="Internasional - Hiburan",Tastemade Travel (Backup) (Backup) (Backup)
 https://tm-tmtar-xumo.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TopGear.uk" group-title="Internasional - Hiburan",Top Gear
 https://d1daq1khzqxpku.cloudfront.net/playlist.m3u8
@@ -2502,27 +2409,27 @@ http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcomedy/playlist.m3u8
 https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
 #EXTINF:-1 tvg-id="BabyFirst.us" group-title="Internasional - Kartun & Anak",BabyFirst
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
-#EXTINF:-1 tvg-id="BabyFirst.us" group-title="Internasional - Kartun & Anak",BabyFirst Spanish (Backup) (Backup)
+#EXTINF:-1 tvg-id="BabyFirst.us" group-title="Internasional - Kartun & Anak",BabyFirst Spanish (Backup) (Backup) (Backup)
 http://181.78.106.127:5000/play/a0sa/index.m3u8
-#EXTINF:-1 tvg-id="BabyFirst.us" group-title="Internasional - Kartun & Anak",BabyFirst Spanish (Backup) (Backup)
+#EXTINF:-1 tvg-id="BabyFirst.us" group-title="Internasional - Kartun & Anak",BabyFirst Spanish (Backup) (Backup) (Backup)
 http://186.33.57.100:8000/play/a1i2/index.m3u8
 #EXTINF:-1 tvg-id="HappyKids.us" group-title="Internasional - Kartun & Anak",HappyKids
 https://mumbai-edge.smartplaytv.in/HappyKids/index.m3u8
-#EXTINF:-1 tvg-id="HappyKids.us" group-title="Internasional - Kartun & Anak",HappyKids (Backup) (Backup)
+#EXTINF:-1 tvg-id="HappyKids.us" group-title="Internasional - Kartun & Anak",HappyKids (Backup) (Backup) (Backup)
 https://dil9xdvretp0f.cloudfront.net/index.m3u8
 #EXTINF:-1 tvg-id="KartoonChannel.us" group-title="Internasional - Kartun & Anak",Kartoon Channel!
 https://hlspackager.akamaized.net/live/DB/KARTOON_CHANNEL/HLS/KARTOON_CHANNEL.m3u8
-#EXTINF:-1 tvg-id="KartoonChannel.us" group-title="Internasional - Kartun & Anak",Kartoon Channel! (Backup) (Backup)
+#EXTINF:-1 tvg-id="KartoonChannel.us" group-title="Internasional - Kartun & Anak",Kartoon Channel! (Backup) (Backup) (Backup)
 https://d2z0ysa6dgxhlc.cloudfront.net/kchan.m3u8
 #EXTINF:-1 tvg-id="KidoodleTV.ca" group-title="Internasional - Kartun & Anak",Kidoodle.TV
 https://amg07653-apmc-amg07653c9-samsung-us-8740.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="MoonbugKids.uk" group-title="Internasional - Kartun & Anak",Moonbug
 https://dq2a9ghraf7sw.cloudfront.net/Moonbug.m3u8
-#EXTINF:-1 tvg-id="MoonbugKids.uk" group-title="Internasional - Kartun & Anak",Moonbug Kids (Backup) (Backup)
+#EXTINF:-1 tvg-id="MoonbugKids.uk" group-title="Internasional - Kartun & Anak",Moonbug Kids (Backup) (Backup) (Backup)
 https://mumbai-edge.smartplaytv.in/Moonbug/index.m3u8
-#EXTINF:-1 tvg-id="MoonbugKids.uk" group-title="Internasional - Kartun & Anak",Moonbug Kids (Backup) (Backup)
+#EXTINF:-1 tvg-id="MoonbugKids.uk" group-title="Internasional - Kartun & Anak",Moonbug Kids (Backup) (Backup) (Backup)
 https://tvsen6.aynaott.com/MoonbugKids/index.m3u8
-#EXTINF:-1 tvg-id="MrBeanAnimated.uk" group-title="Internasional - Kartun & Anak",Mr Bean Animated (Backup) (Backup)
+#EXTINF:-1 tvg-id="MrBeanAnimated.uk" group-title="Internasional - Kartun & Anak",Mr Bean Animated (Backup) (Backup) (Backup)
 https://amg00627-amg00627c23-samsung-gb-3927.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="PBSKids.us" group-title="Internasional - Kartun & Anak",PBS Kids
 https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
@@ -2534,9 +2441,9 @@ https://dl74gpgmnb7i8.cloudfront.net/pocketwatch_GameOn.m3u8
 https://d3a0tomzw8z726.cloudfront.net/Ryan_and_Friends.m3u8
 #EXTINF:-1 tvg-id="ToonGoggles.us" group-title="Internasional - Kartun & Anak",Toon Goggles
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=37
-#EXTINF:-1 tvg-id="ToonGoggles.us" group-title="Internasional - Kartun & Anak",Toon Goggles (Backup) (Backup)
+#EXTINF:-1 tvg-id="ToonGoggles.us" group-title="Internasional - Kartun & Anak",Toon Goggles (Backup) (Backup) (Backup)
 https://d1eg24xrsfr6kv.cloudfront.net/tg/tg/tg.m3u8
-#EXTINF:-1 tvg-id="ToonGoggles.us" group-title="Internasional - Kartun & Anak",Toon Goggles (Backup) (Backup)
+#EXTINF:-1 tvg-id="ToonGoggles.us" group-title="Internasional - Kartun & Anak",Toon Goggles (Backup) (Backup) (Backup)
 https://tg-tg-xumo.otteravision.com/tg/tg/tg.m3u8
 #EXTINF:-1 tvg-id="TGJunior.us" group-title="Internasional - Kartun & Anak",Toon Goggles Junior
 https://d3i6upqaqzosi1.cloudfront.net/tg/jr_us/tg_jr_us.m3u8
@@ -2544,11 +2451,11 @@ https://d3i6upqaqzosi1.cloudfront.net/tg/jr_us/tg_jr_us.m3u8
 https://d2bvy2sb4c0dbv.cloudfront.net/CuriosityEspanol.m3u8
 #EXTINF:-1 tvg-id="CuriosityNOW.de" group-title="Internasional - Sains & Teknologi",Curiosity Now (Backup)
 https://amg00170-amg00170c4-samsung-gb-4232.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="CuriosityNOW.de" group-title="Internasional - Sains & Teknologi",Curiosity NOW EN (Backup)
+#EXTINF:-1 tvg-id="CuriosityNOW.de" group-title="Internasional - Sains & Teknologi",Curiosity NOW EN (Backup) (Backup)
 https://eafbca58.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/U2VsZWN0VFZfQ3VyaW9zaXR5Tk9XVVNfSExT/playlist.m3u8
 #EXTINF:-1 tvg-id="DiscoveryScience.us" group-title="Internasional - Sains & Teknologi",Discovery Science
 http://23.237.104.106:8080/USA_SCIENCE/index.m3u8
-#EXTINF:-1 tvg-id="DiscoveryScience.us" group-title="Internasional - Sains & Teknologi",Discovery Science (Backup) (Backup)
+#EXTINF:-1 tvg-id="DiscoveryScience.us" group-title="Internasional - Sains & Teknologi",Discovery Science (Backup) (Backup) (Backup)
 http://edge02.cdn.omxx.net/live/en/us/unit/science/index.m3u8
 #EXTINF:-1 tvg-id="GenesisScienceNetwork.us" group-title="Internasional - Sains & Teknologi",Genesis Science Network
 https://2-fss-1.streamhoster.com/pl_122/amlst:206018-2645902/playlist.m3u8
@@ -2560,7 +2467,7 @@ https://amg00163-shoutfactory-mst3k-xumo-r2pwd.amagi.tv/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="SpaceLivepoweredbysen.uk" group-title="Internasional - Sains & Teknologi",Space Live
 https://d111bsx9oooqoh.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-id="SpaceLivepoweredbysen.uk" group-title="Internasional - Sains & Teknologi",Space Live powered by sen (Backup) (Backup)
+#EXTINF:-1 tvg-id="SpaceLivepoweredbysen.uk" group-title="Internasional - Sains & Teknologi",Space Live powered by sen (Backup) (Backup) (Backup)
 https://linear-1224.frequency.stream/dist/lg-uk/1224/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="TED.us" group-title="Internasional - Sains & Teknologi",TED
 https://d1b16tvvxk3tnu.cloudfront.net/TED.m3u8
@@ -2574,25 +2481,25 @@ https://pb-pp8kvdgef1gx5.akamaized.net/v1/ae_networks_ancientaliens_1/samsunghea
 https://amg00953-pbsusa-antiroadshow-xumo-x6ud5.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="AntiquesRoadshowUK.us" group-title="Internasional - Sejarah",Antiques Roadshow UK
 https://dbbg0ax8bgo7d.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-id="AntiquesRoadshowUK.us" group-title="Internasional - Sejarah",Antiques Roadshow UK (Backup) (Backup)
+#EXTINF:-1 tvg-id="AntiquesRoadshowUK.us" group-title="Internasional - Sejarah",Antiques Roadshow UK (Backup) (Backup) (Backup)
 https://bbc-antiquesroadshowuk-1-us.xumo.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="AutenticHistory.de" group-title="Internasional - Sejarah",Autentic History
 https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/playlist.m3u8
-#EXTINF:-1 tvg-id="AutenticHistory.de" group-title="Internasional - Sejarah",Autentic History (Backup) (Backup)
+#EXTINF:-1 tvg-id="AutenticHistory.de" group-title="Internasional - Sejarah",Autentic History (Backup) (Backup) (Backup)
 https://autentic-autentichistory-1-gb.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="History.us" group-title="Internasional - Sejarah",History
 http://212.5.144.156:8080/history/index.m3u8
 #EXTINF:-1 group-title="Internasional - Sejarah",History & Warfare Now
 https://d1nzda2a2b3swt.cloudfront.net/History_Warfare_Now.m3u8
-#EXTINF:-1 tvg-id="History.us" group-title="Internasional - Sejarah",History (Backup) (Backup)
+#EXTINF:-1 tvg-id="History.us" group-title="Internasional - Sejarah",History (Backup) (Backup) (Backup)
 http://edge02.cdn.omxx.net/live/en/us/unit/history/index.m3u8
 #EXTINF:-1 group-title="Internasional - Sejarah",History 365
 https://pb-162j8hrspp1iq.akamaized.net/History_365.m3u8
 #EXTINF:-1 tvg-id="HistoryHit.uk" group-title="Internasional - Sejarah",History Hit
 https://lds-timeline-plex.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="HistoryHit.uk" group-title="Internasional - Sejarah",History Hit (Backup) (Backup)
+#EXTINF:-1 tvg-id="HistoryHit.uk" group-title="Internasional - Sejarah",History Hit (Backup) (Backup) (Backup)
 https://lds-timeline-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="HistoryHit.uk" group-title="Internasional - Sejarah",History Hit (Backup) (Backup)
+#EXTINF:-1 tvg-id="HistoryHit.uk" group-title="Internasional - Sejarah",History Hit (Backup) (Backup) (Backup)
 https://timeline-samsung-uk.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Internasional - Sejarah",History Hunters
 https://amg00841-amg00841c9-samsung-gb-3032.playouts.now.amagi.tv/playlist/amg00841-aeemeafast-historyhunterssamsung-samsunggb/playlist.m3u8
@@ -2604,7 +2511,7 @@ https://amg00841-amg00841c7-rakuten-uk-2820.playouts.now.amagi.tv/playlist/amg00
 https://frndly.keralive.workers.dev/v1/master/840a24ccd7c75076211d060179b3ad0c64fdc6ca/militaryhistory_live_nr/ab44a8245afe413db1169317ee5cda08/index.m3u8?type=ae2
 #EXTINF:-1 group-title="Internasional - Sejarah",Modern Marvels Presented by History
 https://pb-m89wlp8flmjzf.akamaized.net/v1/aenetworks_modernmarvels_1/samsungheadend_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-id="PBSAntiquesRoadshow.us" group-title="Internasional - Sejarah",PBS Antiques Roadshow (Backup) (Backup)
+#EXTINF:-1 tvg-id="PBSAntiquesRoadshow.us" group-title="Internasional - Sejarah",PBS Antiques Roadshow (Backup) (Backup) (Backup)
 https://pb-ft51qiiwihqtb.akamaized.net/PBS_Antiques_Roadshow.m3u8
 #EXTINF:-1 group-title="Internasional - Sejarah",True History Channel
 https://linear-188.frequency.stream/dist/xumo/188/hls/master/playlist.m3u8
@@ -2930,8 +2837,6 @@ https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608aa7d83
 https://minerva-cinemasegreto-1-it.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9RVriNK.jpeg" group-title="Other - Free TV",Cittaceleste Tv
 https://sportitaliaamd.akamaized.net/live/Cittaceleste/hls/A990687F506536598442FC5CD12C97CB78873FBA/index.m3u8
-#EXTINF:-1 tvg-id="City.bg" tvg-logo="https://i.imgur.com/BjRTbrU.png" group-title="Other - Free TV",City TV Ⓢ
-https://tv.city.bg/play/tshls/citytv/index.m3u8
 #EXTINF:-1 tvg-logo="https://citytv.hu/wp-content/uploads/2023/12/cropped-citytv.png" group-title="Other - Free TV",CityTV (Belváros Lipótváros)
 https://citytv.hu/playlist.m3u8
 #EXTINF:-1 tvg-id="CJBTV.kr" tvg-logo="https://i.imgur.com/MvxdZhX.png" group-title="Other - Free TV",CJB TV
@@ -3058,6 +2963,8 @@ http://141.94.193.53:80/Eurosport_1_HD/index.m3u8
 https://hls.iptvservice.eu/hls/ewtn-hd.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/IONkdyk.png" group-title="Other - Free TV",Ex on the beach – Pluto TV
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/60940ebad67fd900072382db/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-id="Exitosa.pe" tvg-logo="https://i.pinimg.com/280x280_RS/11/85/b6/1185b667fe3f80d7072359d7ce7ce52d.jpg" group-title="Other - Free TV",Exitosa (ex-Karibeña)
+http://190.93.224.42/EXITOSA/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KCBurST.png" group-title="Other - Free TV",Extra Tv
 https://rst2.saiuzwebnetwork.it:8081/extratvlive/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/SqRDd2U.png" group-title="Other - Free TV",Fail army – Pluto TV
@@ -3206,6 +3113,8 @@ https://live02-seg.msf.cdn.mediaset.net/live/ch-i1/i1-clr.isml/index.m3u8
 https://59d7d6f47d7fc.streamlock.net/italia2/italia2/playlist.m3u8
 #EXTINF:-1 tvg-id="Italia.2.it" tvg-logo="https://i.imgur.com/nq48sjO.png" group-title="Other - Free TV",Italia 2 Ⓖ
 https://live02-seg.msf.cdn.mediaset.net/live/ch-i2/i2-clr.isml/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/YBXkY4w.png" group-title="Other - Free TV",Italia 7
+https://5f11919dca3bd.streamlock.net/italia7/italia7/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/HIlmQEy.png" group-title="Other - Free TV",Jersey Shore – Pluto TV
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/63eb5767da71180008ace8fc/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-id="JIBSTV.kr" tvg-logo="https://i.imgur.com/RVWpBoz.png" group-title="Other - Free TV",JIBS TV
@@ -3236,6 +3145,8 @@ http://stream.mcquack.net/48/index.m3u8
 http://211.220.195.200:1935/live/mp4:KnnTV.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="KossuthRadio.hu" tvg-logo="https://upload.wikimedia.org/wikipedia/hu/6/69/Mr1.png?utm_source=hu.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Other - Free TV",Kossuth Rádió
 https://budapest-cache-1.antik.sk/live/kossuth_radio/index.m3u8
+#EXTINF:-1 tvg-id="Kriti1Tv.gr" tvg-logo="https://i.imgur.com/C1ucQeC.png" group-title="Other - Free TV",Kriti 1
+https://livetv.streams.ovh:8081/kriti/index.m3u8
 #EXTINF:-1 tvg-id="KTCADT5.us" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/be/Twin_Cities_Public_Television_logo_%28PBS%29.png" group-title="Other - Free TV",KTCA-DT5
 https://api.new.livestream.com/accounts/12638076/events/8488790/live.m3u8
 #EXTINF:-1 tvg-id="KVFSjonvarp.fo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Kringvarp_F%C3%B8roya_2018.svg/500px-Kringvarp_F%C3%B8roya_2018.svg.png" group-title="Other - Free TV",KVF Sjónvarp
@@ -3322,8 +3233,6 @@ https://d3k8wzt41aflvx.cloudfront.net/Mediaset_AU/Live.m3u8
 https://d3k8wzt41aflvx.cloudfront.net/MediasetEU/Live.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/hkZScXf.png" group-title="Other - Free TV",Medjugorje Italia Tv
 https://5f22d76e220e1.streamlock.net/medjugorjeitaliatv/medjugorjeitaliatv/playlist.m3u8
-#EXTINF:-1 tvg-id="Mega.ua" tvg-logo="https://i.imgur.com/F1v69tn.png" group-title="Other - Free TV",Mega
-https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8
 #EXTINF:-1 group-title="Other - Free TV",Miras
 https://alpha.tv.online.tm/hls/ch003.m3u8
 #EXTINF:-1 group-title="Other - Free TV",MNB Гэр бүл
@@ -3412,8 +3321,6 @@ https://59e88b197fb16.streamlock.net:4443/live/canal4/playlist.m3u8
 https://www.ntimedia.it/video/S0B/S0B_master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/b8W3Aah.png" group-title="Other - Free TV",NTV
 http://152.89.62.111:8080/nXyAiP3DNp/QgOuvocpGv/223012
-#EXTINF:-1 tvg-logo="https://i.imgur.com/1yqTZhR.png" group-title="Other - Free TV",Nuova Tv 1
-https://nuovatv.net:8443/tv/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/QWlRuXg.png" group-title="Other - Free TV",Nuova TV Nazionale
 https://stream4.xdevel.com/video0s975955-782/stream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/EDGez2x.png" group-title="Other - Free TV",Nuvola Tv
@@ -3520,8 +3427,8 @@ http://92.114.85.87:8014/play/a00i/index.m3u8
 https://amg01753-narrativeentert-popkids-lggb-xyy5k.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-popkids-lggb/playlist.m3u8
 #EXTINF:-1 tvg-id="PrahaTV.cz" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/praha-tv-cz.png" group-title="Other - Free TV",Praha TV
 https://1977134029.rsc.cdn77.org/1977134029/index.m3u8
-#EXTINF:-1 tvg-id="PrimaMax.cz" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/prima-max-cz.png" group-title="Other - Free TV",Prima MAX
-https://sktv.mxnticek.eu/new/stream.php?ch=PrimaMax
+#EXTINF:-1 tvg-id="PrimaKrimi.cz" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/prima-krimi-cz.png" group-title="Other - Free TV",Prima Krimi
+https://sktv.mxnticek.eu/new/stream.php?ch=PrimaKrimi
 #EXTINF:-1 tvg-logo="https://i.imgur.com/yPuQeEy.jpg" group-title="Other - Free TV",Prima Tv Napoli
 https://57068da1deb21.streamlock.net/primatvnapoli/primatvnapoli/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/YrSSmOL.png" group-title="Other - Free TV",PrimaFREE
@@ -3532,10 +3439,10 @@ https://msh0203.stream.seeweb.it/live/flv:stream2.sdp/playlist.m3u8
 https://cmero-ott-live.ssl.cdn.cra.cz/channels/cme-ro-voyo-news/playlist.m3u8?offsetSeconds=0&url=0
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MwK9HVG.png" group-title="Other - Free TV",Promovideo Tv
 https://media2021.rtvweb.com/promovideo_web/promovideo/playlist.m3u8
+#EXTINF:-1 tvg-id="PTSTaigi.tw" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/thumb/8/8a/PTS_Taigi.svg/500px-PTS_Taigi.svg.png" group-title="Other - Free TV",PTS Taigi (公視台語台) Ⓨ Ⓖ
+https://www.youtube.com/watch?v=6KlRR_DGhmI
 #EXTINF:-1 tvg-id="Puls2.pl" tvg-logo="https://i.imgur.com/EOnzPiZ.png" group-title="Other - Free TV",Puls 2
 https://edge01.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8
-#EXTINF:-1 tvg-id="QatarTelevisionTheHolyQuran.qa" tvg-logo="https://i.imgur.com/N5RB4sp.png" group-title="Other - Free TV",Qatar Television The Holy Quran
-https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master1080p.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8RKY3Du.png" group-title="Other - Free TV",Quarto Canale Flegreo
 http://live.mariatvcdn.com/dialogos/171e41deedf405f10c7dd6311387fb43.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="QuieroTV.mx" tvg-logo="https://graph.facebook.com/quierotvGDL/picture?width=200&height=200" group-title="Other - Free TV",Quiero TV
@@ -3658,6 +3565,8 @@ https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_039/Stream/playlist.m3u
 https://rbb-hls-berlin.akamaized.net/hls/live/2017824/rbb_berlin/master.m3u8
 #EXTINF:-1 tvg-id="RBBBrandenburg.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Rbb_Fernsehen_Logo_2017.08.svg/500px-Rbb_Fernsehen_Logo_2017.08.svg.png" group-title="Other - Free TV",RBB Brandenburg Ⓖ
 https://rbb-hls-brandenburg.akamaized.net/hls/live/2017825/rbb_brandenburg/master.m3u8
+#EXTINF:-1 tvg-id="RBC.br" tvg-logo="https://portal.rbc1.com.br/public/portal/img/layout/logorbc.png" group-title="Other - Free TV",RBC Ⓨ
+https://www.youtube.com/watch?v=oUdd3CsxYaE
 #EXTINF:-1 tvg-id="RDSSocialTV.it" tvg-logo="https://i.imgur.com/TY6FhqI.png" group-title="Other - Free TV",RDS Social TV
 https://stream.rdstv.radio/index.m3u8
 #EXTINF:-1 tvg-id="PlutoTVRealLifeItaly.it" tvg-logo="https://i.imgur.com/FpwqJYw.png" group-title="Other - Free TV",Real life – Pluto TV
@@ -3818,8 +3727,6 @@ https://live.rte.ie/live/a/channel2/channel2.isml/channel2.m3u8
 https://kctv.koryofront.org/stream/ryongnamsan/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/52/Radio1.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="Other - Free TV",Rádió1
 https://budapest-cache-1.antik.sk/live/radio_1/index.m3u8
-#EXTINF:-1 tvg-id="S4C.uk" tvg-logo="https://i.imgur.com/vrcbnBv.png" group-title="Other - Free TV",S4C Ⓖ
-https://live-uk.s4c-cdn.co.uk/out/v1/a0134f1fd5a2461b9422b574566d4442/live_uk.m3u8
 #EXTINF:-1 tvg-id="SABCNews.gh" tvg-logo="https://i.imgur.com/H9q3Q9d.png" group-title="Other - Free TV",SABC News
 https://sabconetanw.cdn.mangomolo.com/news/smil:news.stream.smil/chunklist_b250000_t64MjQwcA==.m3u8
 #EXTINF:-1 tvg-id="Sahara-24.mr" tvg-logo="https://i.imgur.com/nOkf1fU.png" group-title="Other - Free TV",Sahara 24 صحراء
@@ -3836,6 +3743,8 @@ https://allanf181.github.io/adaptive-streams/streams/kr/SBSTV.m3u8
 https://i.mjh.nz/.r/sbs-2syd.m3u8
 #EXTINF:-1 tvg-id="SBSTV.au" tvg-logo="https://i.imgur.com/GBl1ynA.png" group-title="Other - Free TV",SBS Ⓖ
 https://i.mjh.nz/.r/sbs-sbst.m3u8
+#EXTINF:-1 tvg-id="SBTNacional.br" tvg-logo="https://logodownload.org/wp-content/uploads/2013/12/sbt-logo.png" group-title="Other - Free TV",SBT Ⓨ
+https://www.youtube.com/watch?v=ABVQXgr2LW4
 #EXTINF:-1 tvg-logo="https://i.imgur.com/kPxGzPI.png" group-title="Other - Free TV",Scherzi e risate – Pluto TV
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/609404b0a8ec810007d8de9d/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-id="SciFi.pl" tvg-logo="https://i.imgur.com/QEqai8a.png" group-title="Other - Free TV",Sci Fi (Poland)
@@ -3976,6 +3885,8 @@ https://sktv.mxnticek.eu/new/stream.php?ch=TA3
 https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
 #EXTINF:-1 tvg-id="TaiwanPlusTV.tw" tvg-logo="https://i.imgur.com/SfcZyqm.png" group-title="Other - Free TV",Taiwan+
 https://ythls.armelin.one/channel/UC7c6rvyAZLpKGk8ttVnpnLA.m3u8
+#EXTINF:-1 tvg-id="TaiwanPlus.tv" tvg-logo="https://i.imgur.com/SfcZyqm.png" group-title="Other - Free TV",TaiwanPlus Ⓨ
+https://www.youtube.com/watch?v=dZp87qnWelE
 #EXTINF:-1 tvg-id="TalkingPicturesTV.uk" tvg-logo="https://i.imgur.com/S1zoIp7.png" group-title="Other - Free TV",Talking Pictures TV Ⓢ
 http://92.114.85.72:8000/play/a0la
 #EXTINF:-1 tvg-id="TalkTV.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/83/TalkTV_logo.png" group-title="Other - Free TV",TalkTV
@@ -4082,8 +3993,6 @@ https://j78dpr7nyq5r-hls-live.mariatvcdn.it/teleradiopace4/13d74f2cfe921bfbc2626
 https://ed04.top-ix.org/avtvlive/teleritmo/streaming/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Io5w6lT.png" group-title="Other - Free TV",Tele Spazio Messina
 https://rtm.cyberspazio.cloud:5443/LiveApp/streams/049229794390395765037801.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/fqTLtvs.png" group-title="Other - Free TV",Tele Sud Puglia
-https://64b16f23efbee.streamlock.net/telesud/telesud/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/A2XouAd.png" group-title="Other - Free TV",Tele Tricolore
 https://59d7d6f47d7fc.streamlock.net/rs2/rs2/playlist.m3u8
 #EXTINF:-1 tvg-id="Tele5.pl" tvg-logo="https://i.imgur.com/36ZNsIL.png" group-title="Other - Free TV",Tele5 Ⓢ
@@ -4256,6 +4165,8 @@ https://tv-trtturk.medya.trt.com.tr/master.m3u8
 https://stream.mariatvcdn.com/tsd/7c59373bfdb38201b9215ff86f0ce6af.sdp/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/24Anl5o.png" group-title="Other - Free TV",TSN Tele Sondrio News
 https://189790-castr.akamaized.net/633d685a281cd401ae82c2f7/live_bc04bf70449f11ed80952100db9e5fd9/tracks-v1a1/rewind-3600.m3u8
+#EXTINF:-1 tvg-id="TTV.tw" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/4/43/TTV_Home_Channel_with_HD_2016.png" group-title="Other - Free TV",TTV Main Channel (臺灣電視台) Ⓨ Ⓖ
+https://www.youtube.com/watch?v=uDqQo8a7Xmk
 #EXTINF:-1 tvg-id="Motor.Trend.it" tvg-logo="https://i.imgur.com/TjjVjV0.png" group-title="Other - Free TV",Turbo
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8
 #EXTINF:-1 tvg-id="TurkmeneliTV.iq" tvg-logo="https://i.imgur.com/iUhhg4B.png" group-title="Other - Free TV",Turkmeneli TV
@@ -4266,12 +4177,6 @@ http://ts2000tv.streaming.nextware.it:8081/ts2000tv/ts2000tv/chunks.m3u8
 https://livecdn.euw1-0005.jwplive.com/live/sites/J42OBHtp/media/vvNWt4O9/live.isml/.m3u8
 #EXTINF:-1 tvg-id="TV2Fyn.dk" tvg-logo="https://i.imgur.com/4L6AIMH.png" group-title="Other - Free TV",TV 2/Fyn
 https://cdn.jwplayer.com/live/broadcast/igp9r9oc.mpd
-#EXTINF:-1 tvg-id="TV2Nord.dk" tvg-logo="https://i.imgur.com/tEJ22UW.png" group-title="Other - Free TV",TV 2/Nord
-http://grevsen.dk/live/catchuptv/catchuptv/14.m3u8
-#EXTINF:-1 tvg-id="TV2Ost.dk" tvg-logo="https://i.imgur.com/H9l6Ulw.png" group-title="Other - Free TV",TV 2/Øst
-http://grevsen.dk/live/catchuptv/catchuptv/16.m3u8
-#EXTINF:-1 tvg-id="TV2Ostjylland.dk" tvg-logo="https://i.imgur.com/qEUXjHp.png" group-title="Other - Free TV",TV 2/Østjylland
-http://grevsen.dk/live/catchuptv/catchuptv/17.m3u8
 #EXTINF:-1 tvg-id="TV2000.va" tvg-logo="https://i.imgur.com/x7RaK3a.png" group-title="Other - Free TV",TV 2000
 https://hls-live-tv2000.akamaized.net/hls/live/2028510/tv2000/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9d2K1nX.png" group-title="Other - Free TV",Tv Campi Flegrei
@@ -4826,8 +4731,6 @@ http://khkbh.dk:8080/hls/livestream/index.m3u8
 https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
 #EXTINF:-1 tvg-id="KaposTV.hu" tvg-logo="https://kapos.hu/static/keptar/13/b/9490.jpg" group-title="Other - General",Kapos TV
 https://cloudfront44.lexanetwork.com:1344/relay01/broadcast004.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="KecskemetiTV.hu" tvg-logo="https://kecskemetitv.hu/templates/kecskemetitv/img/ktv_logo.png" group-title="Other - General",Kecskemét TV
-http://rtmp1.40e.hu:8000/live/ktv.m3u8
 #EXTINF:-1 tvg-id="KentronTV.am" tvg-logo="https://i.imgur.com/eCaxBFn.png" group-title="Other - General",Kentron TV Ⓢ
 http://stream.mcquack.net/39/index.m3u8
 #EXTINF:-1 tvg-id="KomlosTV.hu" tvg-logo="https://i.imgur.com/MDYb5yz.png" group-title="Other - General",Komlos TV
@@ -4858,6 +4761,8 @@ https://rtvelivestream.rtve.es/rtvesec/cat/la2_cat_main_dvr.m3u8
 https://newscript.gestec-video.com/hls/8TVEVENTOS.m3u8
 #EXTINF:-1 tvg-id="Latina.pe" tvg-logo="https://graph.facebook.com/Latina.pe/picture?width=200&height=200" group-title="Other - General",Latina
 https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="LatinaTV.ve" tvg-logo="https://intervenhosting.net/imagenes/latinatv.jpg" group-title="Other - General",Latina TV
+https://streamtv.latinamedios.com:3413/live/latinatvlive.m3u8
 #EXTINF:-1 tvg-id="LibertasTV.hr" tvg-logo="https://i.imgur.com/4R4fhbd.png" group-title="Other - General",Libertas TV
 https://stream.libertas.tv/memfs/6767a62d-34ce-4756-8df5-0722b0475870.m3u8
 #EXTINF:-1 tvg-id="LNK.lt" tvg-logo="https://i.imgur.com/arCZ56g.png" group-title="Other - General",LNK
@@ -4922,8 +4827,6 @@ https://nrk-live-no.akamaized.net/nrk1/muxed.m3u8
 https://nrk-live-no.akamaized.net/nrk2/muxed.m3u8
 #EXTINF:-1 tvg-id="NTKTV.ua" tvg-logo="https://www.ntktv.ua/bitrix/templates/ntk_copy/images/logo.png" group-title="Other - General",NTK TV
 http://stream.ntktv.ua/s/ntk/ntk.m3u8
-#EXTINF:-1 tvg-id="NTN.ua" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/NTNUA_logo_%282013%29.svg/500px-NTNUA_logo_%282013%29.svg.png" group-title="Other - General",NTN
-https://cdn15.live-tv.cloud/ua_infinitas_tv/ntn-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="NTV.mn" group-title="Other - General",NTV
 https://cdn4.skygo.mn/live/disk1/NTVHD/HLSv3-FTA/NTVHD.m3u8
 #EXTINF:-1 tvg-id="NarTV.fi" tvg-logo="https://i.imgur.com/Ht5yePq.png" group-title="Other - General",När-TV Ⓢ
@@ -5004,8 +4907,6 @@ https://cd198.anystream.uk:9092/iqapp/s4ne/playlist.m3u8
 http://188.237.212.16:8888/live/cameraFeed.m3u8
 #EXTINF:-1 tvg-id="SoyonGegeeruulegchTV.mn" group-title="Other - General",Soyon Geegerulch
 https://cdn4.skygo.mn/live/disk1/SoyonGegeeruulegch/HLSv3-FTA/SoyonGegeeruulegch.m3u8
-#EXTINF:-1 tvg-id="StarTV.mn" group-title="Other - General",Star TV
-https://cdn4.skygo.mn/live/disk1/Star/HLSv3-FTA/Star.m3u8
 #EXTINF:-1 tvg-id="Sundskanalen.se" tvg-logo="https://i.imgur.com/8uT0p3q.jpg" group-title="Other - General",Sundskanalen
 https://stream.sundskanalen.se/live/view/index.m3u8
 #EXTINF:-1 tvg-id="SuperPolsat.pl" tvg-logo="https://i.imgur.com/6KXJRHc.png" group-title="Other - General",Super Polsat Ⓢ
@@ -5068,8 +4969,6 @@ https://tvs.kasumay.international/hls/radiomulhouse.m3u8
 https://sktv.mxnticek.eu/new/stream.php?ch=Nova
 #EXTINF:-1 tvg-id="TVPlus.cl" tvg-logo="https://i.imgur.com/NtuZIEJ.png" group-title="Other - General",TV+
 https://jireh-8-hls-video-us-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/tvmas/tvmas.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TVMidtvest.dk" tvg-logo="https://i.imgur.com/OU7xIVa.png" group-title="Other - General",TV/Midt-Vest
-http://grevsen.dk/live/catchuptv/catchuptv/13.m3u8
 #EXTINF:-1 tvg-id="TV1.bg" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/64/Tv1-new.png" group-title="Other - General",TV1
 https://tv1.cloudcdn.bg/temp/livestream.m3u8
 #EXTINF:-1 tvg-id="TV3CAT.es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/TV3CAT.svg/500px-TV3CAT.svg.png" group-title="Other - General",TV3Cat Ⓖ
@@ -5206,6 +5105,10 @@ https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_parlia
 https://video-ar.radioradicale.it/diretta/camera2/playlist.m3u8
 #EXTINF:-1 tvg-id="ChamberTV.lu" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/2023_Logo_of_the_Chamber_of_Deputies_of_Luxembourg.svg/500px-2023_Logo_of_the_Chamber_of_Deputies_of_Luxembourg.svg.png" group-title="Other - Legislative",Chamber TV
 https://media02.webtvlive.eu/chd-edge/_definst_/smil:chamber_tv_hd.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="CongressChannel1.tw" tvg-logo="https://i.imgur.com/0dVlvsz.png" group-title="Other - Legislative",Congress Channel 1 Ⓨ
+https://www.youtube.com/watch?v=x6XVbD7Ln78
+#EXTINF:-1 tvg-id="CongressChannel2.tw" tvg-logo="https://i.imgur.com/htGr996.png" group-title="Other - Legislative",Congress Channel 2 Ⓨ
+https://www.youtube.com/watch?v=Lj8OWF6nzcg
 #EXTINF:-1 tvg-id="CPACEnglish.ca" tvg-logo="https://i.imgur.com/AbdFD0S.png" group-title="Other - Legislative",CPAC (EN)
 https://d7z3qjdsxbwoq.cloudfront.net/groupa/live/f9809cea-1e07-47cd-a94d-2ddd3e1351db/live.isml/.m3u8
 #EXTINF:-1 tvg-id="TVfromtheDanishParliament.dk" tvg-logo="https://i.imgur.com/RqQDUzX.png" group-title="Other - Legislative",Folketinget TV
