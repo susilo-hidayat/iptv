@@ -181,6 +181,10 @@ jobs:
                                 'Anime & Gaming', 'Anime'],
           }
 
+          # Gagal jenis ini dari server GitHub sering berarti diblokir/lambat dari luar negeri, bukan mati.
+          UNVERIFIABLE = {'ConnectTimeout', 'ReadTimeout', 'ConnectionError', 'http_401', 'http_403',
+                          'http_451', 'media_http_403', 'segment_http_403'}
+
           RADIO_RE = re.compile(r'\b(radio|fm\s*\d|am\s*\d|audio only)\b', re.I)
           BAD_NAME_RE = re.compile(r'\b(test|backup|backup\s*\d+|demo|sample|promo)\b', re.I)
 
@@ -487,9 +491,14 @@ jobs:
 
               entries = []
               failed = Counter()
+              unverified = []
               for cid, (ch, category, candidates) in selected.items():
                   tested = sorted(results.get(cid, []), key=lambda x: x[0])
                   winner = next((x for x in tested if x[2]), None)
+                  if not winner and category == NATIONAL_GROUP:
+                      winner = next((x for x in tested if x[3] in UNVERIFIABLE), None)
+                      if winner:
+                          unverified.append(ch.get('name') or cid)
                   if not winner:
                       failed['no_candidate_passed_playback_test'] += 1
                       continue
@@ -598,6 +607,7 @@ jobs:
                   'excluded': dict(excluded),
                   'source_failures': source_failures,
                   'national_not_published': not_published,
+                  'national_unverified': sorted(unverified),
                   'failed_stream_tests': dict(failed),
                   'validation_note': 'Tests ran from GitHub-hosted runner, not from Indonesia. A passing probe confirms playlist/segment access at test time, not guaranteed zero buffering.'
               }
