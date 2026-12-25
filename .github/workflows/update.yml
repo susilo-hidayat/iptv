@@ -14,18 +14,18 @@ permissions:
 
 concurrency:
   group: iptv-playlist-update
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 45
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.12'
 
@@ -74,16 +74,12 @@ jobs:
                   'PBS Nature', 'Nature', 'Smithsonian Channel', 'Smithsonian',
                   'EarthX', 'Ocean TV', 'Ocean Television', 'Wild TV'
               ],
-              'Science & Technology': [
-                  'NASA TV', 'NASA', 'ESA TV', 'European Space Agency',
-                  'Discovery Science', 'Science Channel', 'Tech TV',
+                  'Science & Technology': [
+                  'NASA TV', 'NASA', 'ESA TV', 'European Space Agency', 'Space TV',
+                  'Space Channel', 'Discovery Science', 'Science Channel', 'Tech TV',
                   'TWiT', 'This Week in Tech'
               ],
-              'Space & Astronomy': [
-                  'NASA TV', 'NASA', 'ESA TV', 'European Space Agency',
-                  'Space TV', 'Space Channel'
-              ],
-              'Documentary & Knowledge': [
+          'Documentary & Knowledge': [
                   'DW Documentary', 'PBS', 'CGTN Documentary', 'Docubox',
                   'Curiosity Channel', 'Real Stories', 'Timeline',
                   'History Hit', 'The Explorers'
@@ -126,25 +122,28 @@ jobs:
               ]
           }
 
-          INDONESIA_CATEGORIES = {
-              'news': 'Indonesia - Berita',
-              'education': 'Indonesia - Pendidikan & Budaya',
-              'culture': 'Indonesia - Pendidikan & Budaya',
-              'religious': 'Indonesia - Pendidikan & Budaya',
-              'documentary': 'Indonesia - Pendidikan & Budaya',
-              'music': 'Indonesia - Hiburan & Musik',
-              'entertainment': 'Indonesia - Hiburan & Musik',
-              'animation': 'Indonesia - Anak',
-              'kids': 'Indonesia - Anak',
-              'sports': 'Indonesia - Olahraga',
-              'general': 'Indonesia - Nasional'
-          }
+          # Indonesia hanya satu kategori: channel televisi nasional.
+          # Daftar ini adalah pagar editorial; bukan seluruh direktori TV Indonesia.
+          ID_NATIONAL_ALLOW = [
+              'RCTI', 'SCTV', 'Indosiar', 'MNCTV', 'MNC TV', 'GTV',
+              'Global TV', 'Trans TV', 'Trans7', 'Trans 7', 'ANTV',
+              'tvOne', 'TV One', 'Metro TV', 'Kompas TV', 'KompasTV',
+              'iNews', 'iNews TV', 'NET', 'NET TV', 'MDTV',
+              'RTV', 'Rajawali TV', 'TVRI', 'TVRI Nasional',
+              'TVRI World', 'TVRI Sport', 'BTV', 'BeritaSatu',
+              'Berita Satu', 'Jawa Pos TV', 'Garuda TV',
+              'Nusantara TV', 'NTV', 'Elshinta TV', 'CNBC Indonesia',
+              'CNN Indonesia', 'IDX Channel', 'SEA Today',
+              'Moji', 'Mentari TV'
+          ]
 
-          REGIONAL_RE = re.compile(
-              r'\b(regional|daerah|jawa barat|jawa tengah|jawa timur|jakarta|'
-              r'bandung|surabaya|semarang|yogyakarta|medan|makassar|bali|'
-              r'kalimantan|sumatera|sulawesi|papua|ntt|ntb|tvri [a-z])\b', re.I
-          )
+          # Nama generik hanya diterima dari negara asal brand (mencegah channel lain bernama sama).
+          GENERIC_ALIASES = {'nature', 'history', 'h2', 'pbs', 'nasa', 'timeline', 'abcnews', 'cna'}
+          ORIGIN_COUNTRIES = {'US', 'UK', 'GB', 'AU', 'SG', 'INT'}
+          NATIONAL_GROUP = 'Indonesia - National TV'
+          MIN_NATIONAL = 5
+          RETENTION = 0.80
+
           RADIO_RE = re.compile(r'\b(radio|fm\s*\d|am\s*\d|audio only)\b', re.I)
           BAD_NAME_RE = re.compile(r'\b(test|backup|backup\s*\d+|demo|sample|promo)\b', re.I)
 
@@ -158,16 +157,19 @@ jobs:
               r.raise_for_status()
               return r.json()
 
-          def exact_alias_match(channel, aliases):
+          def exact_alias_match(channel, aliases, use_alt=True):
               candidates = [channel.get('name', ''), channel.get('id', '').rsplit('.', 1)[0]]
-              candidates += channel.get('alt_names') or []
-              wanted = {norm(x) for x in aliases}
-              return any(norm(x) in wanted for x in candidates if x)
+              if use_alt:
+                  candidates += channel.get('alt_names') or []
+              found = {norm(x) for x in aliases} & {norm(x) for x in candidates if x}
+              if channel.get('country') not in ORIGIN_COUNTRIES | {'ID', 'MY'}:
+                  found -= GENERIC_ALIASES
+              return bool(found)
 
           def intl_category(ch):
               # Prioritas satu kategori per channel; nature dan space lebih spesifik.
               priority = [
-                  'Nature, Wildlife & Environment', 'Space & Astronomy',
+                  'Nature, Wildlife & Environment',
                   'Science & Technology', 'History & Civilization',
                   'Documentary & Knowledge', 'International - News',
                   'Free Movies', 'Free TV Series', 'Japanese Anime',
@@ -179,17 +181,9 @@ jobs:
               return None
 
           def indonesia_category(ch):
-              name = ch.get('name', '')
-              if REGIONAL_RE.search(name):
-                  return 'Indonesia - Regional'
-              cats = ch.get('categories') or []
-              # Satu kategori paling spesifik dipilih, bukan semua tag sumber.
-              for key in ('news', 'education', 'culture', 'religious', 'documentary',
-                          'music', 'entertainment', 'animation', 'kids', 'sports', 'general'):
-                  if key in cats:
-                      return INDONESIA_CATEGORIES[key]
-              # Jangan jadikan Nasional sebagai keranjang penampung.
-              return None
+              # Tidak ada TV lokal/regional atau subkategori Indonesia.
+              # Hanya channel nasional yang dikenal secara eksplisit.
+              return NATIONAL_GROUP if exact_alias_match(ch, ID_NATIONAL_ALLOW, use_alt=False) else None
 
           def choose_category(ch):
               country = ch.get('country')
@@ -205,106 +199,83 @@ jobs:
                   headers['Referer'] = stream['referrer']
               return headers
 
-          def read_small(response, limit=131072):
+          def read_small(response, limit=131072, seconds=20):
               data = bytearray()
-              for chunk in response.iter_content(chunk_size=16384):
-                  if chunk:
-                      data.extend(chunk)
-                  if len(data) >= limit:
+              deadline = time.monotonic() + seconds
+              for chunk in response.iter_content(chunk_size=4096):
+                  data.extend(chunk)
+                  if len(data) >= limit or time.monotonic() > deadline:
                       break
               return bytes(data)
 
-          def resolve_uri(base, uri):
-              return urljoin(base, uri.strip().strip('"'))
+          def fetch(session, url, headers, limit=131072):
+              with session.get(url, headers=headers, timeout=TIMEOUT, stream=True) as r:
+                  if r.status_code not in (200, 206):
+                      return r.status_code, b'', r.url, ''
+                  ctype = (r.headers.get('Content-Type') or '').lower()
+                  return r.status_code, read_small(r, limit), r.url, ctype
 
-          def test_hls(session, url, headers):
-              r = session.get(url, headers=headers, timeout=TIMEOUT, stream=True, allow_redirects=True)
-              if r.status_code != 200:
-                  return False, f'playlist_http_{r.status_code}'
-              body = read_small(r).decode('utf-8', 'ignore')
-              final_url = r.url
-              r.close()
-              if '#EXTM3U' not in body:
-                  return False, 'not_m3u8'
+          def is_media(data):
+              if any(data[i] == 0x47 and data[i + 188] == 0x47
+                     for i in range(max(0, min(188, len(data) - 188)))):
+                  return True
+              if any(tag in data[:128] for tag in (b'ftyp', b'styp', b'moof')):
+                  return True
+              return data.startswith((b'ID3', b'\xff\xf1', b'\xff\xf9'))
 
-              # Master playlist: pilih variant ber-bandwidth tertinggi, lalu fallback variant lain.
-              lines = [x.strip() for x in body.splitlines() if x.strip()]
+          def test_hls(session, url, headers, body, depth=0):
+              lines = [x.strip() for x in body.decode('utf-8', 'ignore').splitlines() if x.strip()]
               variants = []
               for i, line in enumerate(lines[:-1]):
                   if line.startswith('#EXT-X-STREAM-INF:'):
                       bw = re.search(r'BANDWIDTH=(\d+)', line)
-                      variants.append((int(bw.group(1)) if bw else 0, resolve_uri(final_url, lines[i + 1])))
+                      uri = next((x for x in lines[i + 1:] if not x.startswith('#')), None)
+                      if uri:
+                          variants.append((int(bw.group(1)) if bw else 0, urljoin(url, uri)))
               if variants:
-                  variants.sort(reverse=True)
-                  media_urls = [x[1] for x in variants[:3]]
-              else:
-                  media_urls = [final_url]
+                  if depth > 1:
+                      return False, 'playlist_too_deep'
+                  reason = 'no_variant'
+                  for _, variant in sorted(variants, reverse=True)[:3]:
+                      code, data, final, _ = fetch(session, variant, headers)
+                      if code != 200 or b'#EXTM3U' not in data[:64]:
+                          reason = f'media_http_{code}' if code != 200 else 'invalid_media_playlist'
+                          continue
+                      ok, reason = test_hls(session, final, headers, data, depth + 1)
+                      if ok:
+                          return ok, reason
+                  return False, reason
 
-              last_error = 'no_media_segment'
-              for media_url in media_urls:
-                  try:
-                      mr = session.get(media_url, headers=headers, timeout=TIMEOUT, stream=True, allow_redirects=True)
-                      if mr.status_code != 200:
-                          last_error = f'media_http_{mr.status_code}'
-                          mr.close()
-                          continue
-                      mbody = read_small(mr).decode('utf-8', 'ignore')
-                      mfinal = mr.url
-                      mr.close()
-                      if '#EXTM3U' not in mbody:
-                          last_error = 'invalid_media_playlist'
-                          continue
-                      segments = [resolve_uri(mfinal, line.strip())
-                                  for line in mbody.splitlines()
-                                  if line.strip() and not line.strip().startswith('#')]
-                      if not segments:
-                          last_error = 'playlist_without_segment'
-                          continue
-                      passed = 0
-                      for segment in segments[:2]:
-                          sr = session.get(segment, headers={**headers, 'Range': 'bytes=0-65535'},
-                                           timeout=TIMEOUT, stream=True, allow_redirects=True)
-                          if sr.status_code in (200, 206):
-                              chunk = read_small(sr, 65536)
-                              sr.close()
-                              if len(chunk) >= 188:
-                                  passed += 1
-                          else:
-                              last_error = f'segment_http_{sr.status_code}'
-                              sr.close()
-                      if passed == min(2, len(segments)):
-                          return True, 'hls_two_segments_ok' if passed == 2 else 'hls_segment_ok'
-                  except requests.RequestException as e:
-                      last_error = type(e).__name__
-              return False, last_error
+              segments = [urljoin(url, x) for x in lines if not x.startswith('#')]
+              if not segments:
+                  return False, 'playlist_without_segment'
+              encrypted = any(x.startswith('#EXT-X-KEY') and 'METHOD=NONE' not in x for x in lines)
+              # Segmen terbaru: segmen tertua pada siaran langsung bisa sudah kedaluwarsa.
+              for segment in segments[-2:]:
+                  code, data, _, ctype = fetch(session, segment, {**headers, 'Range': 'bytes=0-65535'}, 65536)
+                  if code not in (200, 206):
+                      return False, f'segment_http_{code}'
+                  if not (is_media(data) or (encrypted and len(data) >= 188 and 'text/' not in ctype)):
+                      return False, 'segment_not_media'
+              return True, 'hls_segments_ok'
 
           def test_stream(stream):
               url = stream.get('url', '')
               if not url.startswith(('http://', 'https://')):
                   return False, 'unsupported_url'
-              session = requests.Session()
               headers = make_headers(stream)
-              try:
-                  path = urlparse(url).path.lower()
-                  if path.endswith('.m3u8') or '.m3u8?' in url.lower():
-                      return test_hls(session, url, headers)
-                  r = session.get(url, headers={**headers, 'Range': 'bytes=0-65535'},
-                                  timeout=TIMEOUT, stream=True, allow_redirects=True)
-                  if r.status_code not in (200, 206):
-                      code = r.status_code
-                      r.close()
-                      return False, f'http_{code}'
-                  content = read_small(r, 65536)
-                  ctype = (r.headers.get('Content-Type') or '').lower()
-                  r.close()
-                  if len(content) >= 188 and ('video' in ctype or 'octet-stream' in ctype or
-                                               content[:1] in (b'G', b'\x00')):
-                      return True, 'media_bytes_ok'
-                  return False, 'not_recognized_media'
-              except requests.RequestException as e:
-                  return False, type(e).__name__
-              finally:
-                  session.close()
+              with requests.Session() as session:
+                  try:
+                      code, data, final, ctype = fetch(session, url, headers)
+                      if code not in (200, 206):
+                          return False, f'http_{code}'
+                      if b'#EXTM3U' in data[:64]:
+                          return test_hls(session, final, headers, data)
+                      if is_media(data) or (data and ctype.startswith(('video/', 'audio/'))):
+                          return True, 'media_bytes_ok'
+                      return False, 'not_recognized_media'
+                  except (requests.RequestException, ValueError) as e:
+                      return False, type(e).__name__
 
           def quality_score(stream):
               q = (stream.get('quality') or '').lower()
@@ -332,8 +303,6 @@ jobs:
                   country = ch.get('country')
                   if country not in ('ID', 'MY', 'SG') and not intl_category(ch):
                       excluded['not_curated_international'] += 1
-                      continue
-                  if country not in ('ID', 'MY', 'SG') and not intl_category(ch):
                       continue
                   if ch.get('is_nsfw') or ch.get('closed') or ch.get('replaced_by'):
                       excluded['closed_or_nsfw'] += 1
@@ -401,6 +370,8 @@ jobs:
                       'country': ch.get('country'),
                       'category': category,
                       'url': stream['url'],
+                      'referrer': stream.get('referrer'),
+                      'user_agent': stream.get('user_agent'),
                       'quality': stream.get('quality') or '',
                       'test': reason
                   })
@@ -423,11 +394,9 @@ jobs:
 
               # Urutan kategori stabil dan satu channel hanya punya satu group-title.
               category_order = [
-                  'Indonesia - Nasional', 'Indonesia - Berita', 'Indonesia - Regional',
-                  'Indonesia - Pendidikan & Budaya', 'Indonesia - Hiburan & Musik',
-                  'Indonesia - Anak', 'Indonesia - Olahraga', 'Malaysia', 'Singapore',
+                  NATIONAL_GROUP, 'Malaysia', 'Singapore',
                   'International - News', 'Documentary & Knowledge',
-                  'Science & Technology', 'Space & Astronomy',
+                  'Science & Technology',
                   'Nature, Wildlife & Environment', 'History & Civilization',
                   'Free Movies', 'Free TV Series', 'Japanese Anime',
                   'Entertainment', 'Kids & Family'
@@ -438,11 +407,32 @@ jobs:
               if not entries:
                   raise RuntimeError('Tidak ada stream yang lolos; playlist lama dipertahankan.')
 
+              national = sum(x['category'] == NATIONAL_GROUP for x in entries)
+              previous = 0
+              if os.path.exists(OUT):
+                  with open(OUT, encoding='utf-8') as f:
+                      previous = sum(f'group-title="{NATIONAL_GROUP}"' in line for line in f)
+              if national < MIN_NATIONAL or national < previous * RETENTION:
+                  raise RuntimeError(f'Channel nasional hanya {national} (sebelumnya {previous}); '
+                                     f'playlist lama dipertahankan. Gagal uji: {dict(failed)}')
+
+              published = {x['id'] for x in entries}
+              not_published = {
+                  ch.get('name') or cid: sorted({r[3] for r in results.get(cid, []) if not r[2]}) or ['tanpa link layak']
+                  for cid, ch in channel_by_id.items()
+                  if ch.get('country') == 'ID' and indonesia_category(ch) and cid not in published
+                  and not (ch.get('closed') or ch.get('replaced_by'))
+              }
+
               lines = ['#EXTM3U']
               for item in entries:
                   name = item['name'].replace('"', "'")
                   group = item['category'].replace('"', "'")
                   lines.append(f'#EXTINF:-1 group-title="{group}",{name}')
+                  if item['referrer']:
+                      lines.append(f"#EXTVLCOPT:http-referrer={item['referrer']}")
+                  if item['user_agent']:
+                      lines.append(f"#EXTVLCOPT:http-user-agent={item['user_agent']}")
                   lines.append(item['url'])
               playlist = '\n'.join(lines) + '\n'
 
@@ -458,6 +448,7 @@ jobs:
                   'by_category': dict(Counter(x['category'] for x in entries)),
                   'by_country': dict(Counter(x['country'] for x in entries)),
                   'excluded': dict(excluded),
+                  'national_not_published': not_published,
                   'failed_stream_tests': dict(failed),
                   'validation_note': 'Tests ran from GitHub-hosted runner, not from Indonesia. A passing probe confirms playlist/segment access at test time, not guaranteed zero buffering.'
               }
@@ -472,12 +463,13 @@ jobs:
 
       - name: Commit updated playlist
         run: |
-          if git diff --quiet -- playlist.m3u playlist-report.json; then
-            echo 'No playlist changes.'
-            exit 0
-          fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add playlist.m3u playlist-report.json
+          if git diff --cached --quiet; then
+            echo 'No playlist changes.'
+            exit 0
+          fi
           git commit -m 'Update validated IPTV playlist'
+          git pull --rebase --autostash
           git push
