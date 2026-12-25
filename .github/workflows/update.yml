@@ -1,0 +1,163 @@
+name: Update playlist
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    paths: [.github/workflows/update.yml]
+permissions:
+  contents: write
+concurrency: update-playlist
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          cat > generate.py <<'PY'
+          #!/usr/bin/env python3
+          """Bangun playlist.m3u hanya dari link yang lolos tes. Tanpa dependensi."""
+          import re, sys, urllib.request, urllib.error
+          from urllib.parse import urljoin
+          from concurrent.futures import ThreadPoolExecutor
+
+          BASE = "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/{}.m3u"
+          UA = "Mozilla/5.0"
+          FREETV = "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"
+          MIN_CHANNELS = 30  # pengaman: hasil terlalu sedikit = jangan timpa playlist lama
+
+          LOCAL = {"id": "Indonesia", "my": "Malaysia", "sg": "Singapura", "th": "Thailand",
+                   "ph": "Filipina", "vn": "Vietnam", "bn": "Brunei", "kh": "Kamboja",
+                   "la": "Laos", "mm": "Myanmar", "tl": "Timor-Leste"}
+          INTL_FILES = ["us", "uk", "qa", "de", "fr", "jp", "kr", "tr", "cn"]
+          # Internasional: hanya siaran gratis. Nama dicocokkan di AWAL nama channel.
+          INTL = {
+              "Berita": ["Al Jazeera", "DW English", "France 24", "Euronews", "TRT World",
+                         "Bloomberg", "ABC News Live", "CBS News", "NBC News NOW", "Sky News",
+                         "NHK World", "Arirang", "CGTN", "CNA"],
+              "Dokumenter": ["CGTN Documentary", "DW Deutsch", "NASA", "Love Nature",
+                             "Real Wild", "Wild Earth", "Docurama", "PBS Nature"],
+              "Hiburan": ["Red Bull TV", "FashionTV", "Tastemade", "FailArmy", "MTV Biggest Pop"],
+              "Kartun & Anak": ["PBS Kids", "Toon Goggles", "Kartoon Channel", "Pocket.watch",
+                                "BabyFirst", "Ryan and Friends"],
+          }
+          # Channel berbayar: dibuang walau ada di sumber (restream tanpa izin).
+          BLOCK = re.compile(r"\b(HBO|Cinemax|Disney|Cartoon Network|Nickelodeon|Nick Jr|"
+                             r"Discovery|Nat Geo|National Geographic|ESPN|beIN|Fox Sports|"
+                             r"Animax|AXN|Warner|Boomerang|Animal Planet)\b", re.I)
+
+          def fetch(url, headers, limit=200_000):
+              req = urllib.request.Request(url, headers=headers)
+              with urllib.request.urlopen(req, timeout=12) as r:
+                  return r.read(limit), r.geturl()
+
+          def parse(text):
+              item = None
+              for line in map(str.strip, text.splitlines()):
+                  if line.startswith("#EXTINF"):
+                      tid = re.search(r'tvg-id="([^"]*)"', line)
+                      grp = re.search(r'group-title="([^"]*)"', line)
+                      item = {"grp": grp.group(1) if grp else "", "name": line.rsplit(",", 1)[-1].strip(),
+                              "id": tid.group(1).split("@")[0] if tid else "", "headers": {}}
+                  elif line.startswith("#EXTVLCOPT:http-") and item:
+                      key, _, val = line[len("#EXTVLCOPT:http-"):].partition("=")
+                      item["headers"]["Referer" if key == "referrer" else "User-Agent"] = val
+                  elif line and not line.startswith("#") and item:
+                      item["url"] = line
+                      yield item
+                      item = None
+
+          def check(ch):
+              first = probe(ch)
+              return probe(ch) if first == "mati" else first  # coba ulang sekali
+
+          def probe(ch):
+              """'ok', 'geo' (ditolak karena lokasi), atau 'mati'."""
+              h = {"User-Agent": UA, **ch["headers"]}
+              try:
+                  url = ch["url"]
+                  for _ in range(3):  # master -> variant -> segmen
+                      body, url = fetch(url, h)
+                      if not body.lstrip().startswith(b"#EXTM3U"):
+                          return "mati"
+                      text = body.decode("utf-8", "ignore")
+                      uris = [l.strip() for l in text.splitlines() if l.strip() and not l.startswith("#")]
+                      if not uris:
+                          return "mati"
+                      if "#EXT-X-STREAM-INF" in text:
+                          url = urljoin(url, uris[0])
+                          continue
+                      seg, _ = fetch(urljoin(url, uris[-1]), h, 4096)
+                      return "ok" if seg else "mati"
+                  return "mati"
+              except urllib.error.HTTPError as e:
+                  return "geo" if e.code in (403, 451) else "mati"
+              except Exception:
+                  return "mati"
+
+          def clean(name):
+              return re.sub(r"\s*(\(\d+[pi]\)|\[.*?\]|[\u2460-\u24ff])", "", name).strip()
+
+          def collect():
+              cands = []  # (grup, kunci, item)
+              for code in list(LOCAL) + INTL_FILES + ["freetv"]:
+                  try:
+                      text = fetch(FREETV if code == "freetv" else BASE.format(code), {"User-Agent": UA}, 20_000_000)[0].decode("utf-8", "ignore")
+                  except Exception as e:
+                      print(f"lewati {code}: {e}", file=sys.stderr)
+                      continue
+                  for ch in parse(text):
+                      name = clean(ch["name"])
+                      if BLOCK.search(name):
+                          continue
+                      local = LOCAL.get(code) or (ch.get("grp") if ch.get("grp") in LOCAL.values() else None)
+                      if local:
+                          group = local
+                      else:
+                          hits = [(len(w), g) for g, words in INTL.items() for w in words
+                                  if re.match(re.escape(w) + r"\b", name, re.I)]
+                          if not hits:
+                              continue
+                          group = max(hits)[1]
+                      cands.append((group, re.sub(r"\W", "", name.lower()), ch))
+              return cands
+
+          def main():
+              cands = collect()
+              with ThreadPoolExecutor(40) as pool:
+                  results = list(pool.map(lambda c: check(c[2]), cands))
+              best = {}
+              for (group, key, ch), status in zip(cands, results):
+                  # Indonesia yang geo-block tetap disimpan: server GitHub ada di luar negeri.
+                  geo_id = group == "Indonesia" and status == "geo"
+                  if status != "ok" and not geo_id:
+                      continue
+                  rank = 0 if status == "ok" else 1
+                  if key not in best or rank < best[key][0]:  # link cadangan pertama yang hidup
+                      best[key] = (rank, "Indonesia (belum terverifikasi)" if geo_id else group, ch)
+              if len(best) < MIN_CHANNELS:
+                  sys.exit(f"Hanya {len(best)} channel lolos; playlist lama dipertahankan.")
+              order = ["Indonesia", "Indonesia (belum terverifikasi)"] + list(LOCAL.values())[1:] + list(INTL)
+              out = ["#EXTM3U"]
+              for _, group, ch in sorted(best.values(), key=lambda b: (order.index(b[1]), b[2]["name"])):
+                  out.append(f'#EXTINF:-1 tvg-id="{ch["id"]}" group-title="{group}",{clean(ch["name"])}')
+                  for k, v in ch["headers"].items():
+                      out.append(f"#EXTVLCOPT:http-{'referrer' if k == 'Referer' else 'user-agent'}={v}")
+                  out.append(ch["url"])
+              with open("playlist.m3u", "w", encoding="utf-8") as f:
+                  f.write("\n".join(out) + "\n")
+              print(f"{len(best)} channel dari {len(cands)} kandidat")
+
+          if __name__ == "__main__":
+              main()
+          PY
+          python generate.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add playlist.m3u
+          git diff --cached --quiet || (git commit -m "Update playlist" && git push)
