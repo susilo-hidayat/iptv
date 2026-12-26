@@ -267,8 +267,6 @@ https://jmp2.uk/plu-5dbc2f98777f2e0009934ae7.m3u8
 https://jmp2.uk/plu-5f21ea08007a49000762d349.m3u8
 #EXTINF:-1 group-title="Science & Technology",Space Live
 https://jmp2.uk/stvp-GB3800007C5
-#EXTINF:-1 group-title="Science & Technology",Space TV
-https://operativmm.az/tvs/space/stream8/index.m3u8
 #EXTINF:-1 group-title="Science & Technology",Wonder
 https://lds-wonder-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Nature, Wildlife & Environment",Animal Planet
@@ -331,8 +329,6 @@ http://88.212.15.50/live/axn_hun/index.m3u8
 #EXTINF:-1 group-title="Free Movies",AXN Crime
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/viasat_film/index.m3u8
-#EXTINF:-1 group-title="Free Movies",Box Hits
-http://antm.dynu.net:14285/rtp/232.84.1.10:8034
 #EXTINF:-1 group-title="Free Movies",British Screen Classics
 https://jmp2.uk/stvp-GB32000024G
 #EXTINF:-1 group-title="Free Movies",Charge!
@@ -342,7 +338,7 @@ https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
 #EXTINF:-1 group-title="Free Movies",Cine Romantico
 https://d1si3n1st4nkgb.cloudfront.net/10502/88886011/hls/master.m3u8?ads.xumo_channelId=88886011
 #EXTINF:-1 group-title="Free Movies",Cine Sony
-https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
+http://186.148.196.82:8001/play/a0a4
 #EXTINF:-1 group-title="Free Movies",Cinema One Global
 http://edge02.cdn.omxx.net/live/ar/ae/osn/c1/index.m3u8
 #EXTINF:-1 group-title="Free Movies",Cinemax
@@ -357,8 +353,12 @@ https://jmp2.uk/stvp-USAJ30000148W
 https://jmp2.uk/stvp-USBB3200015M8
 #EXTINF:-1 group-title="Free Movies",DUST
 https://dqi7ayt2o24fn.cloudfront.net/playlist.m3u8
+#EXTINF:-1 group-title="Free Movies",Ebony TV by Lionsgate
+https://jmp2.uk/stvp-USBD2500012DH
 #EXTINF:-1 group-title="Free Movies",FILMBOX+ Action
 http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_action/index.m3u8
+#EXTINF:-1 group-title="Free Movies",FILMBOX+ Comedy
+https://nosignal1.antenaplay.ro/hls/fb-comedy-hd/index.m3u8
 #EXTINF:-1 group-title="Free Movies",FILMBOX+ Emotion
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 https://webtvstream.bhtelecom.ba/filmbox_extra.m3u8
@@ -398,8 +398,6 @@ https://maverick-maverick-black-cinema-3-us.roku.wurl.tv/playlist.m3u8
 http://185.9.2.18/chid_375/index.m3u8
 #EXTINF:-1 group-title="Free Movies",MBC Max
 http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8
-#EXTINF:-1 group-title="Free Movies",MCI Television
-https://video.ejeserver.com/live/mcitelevision.m3u8
 #EXTINF:-1 group-title="Free Movies",Movies Action
 https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8
 #EXTINF:-1 group-title="Free Movies",Movies Thriller
@@ -765,6 +763,8 @@ https://linear-897.frequency.stream/dist/cineverse/897/hls/master/playlist.m3u8
 https://plex-xumoent-ch485-e7l5l.fast.nbcuni.com/live/master_5.m3u8
 #EXTINF:-1 group-title="Entertainment",NHK World Premium
 https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
+#EXTINF:-1 group-title="Entertainment",Olelo 55
+https://cdn3.wowza.com/5/V2Y2VmhqMEFDTUkx/olelo/G0125_013/playlist.m3u8
 #EXTINF:-1 group-title="Entertainment",Outlaw
 https://content.uplynk.com/channel/1f93c13275024afb9e0ead299624073d.m3u8
 #EXTINF:-1 group-title="Entertainment",People Are Awesome
@@ -799,8 +799,6 @@ https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tv5_monde_fbs/live.livx/pla
 https://amg00627-banijaygroup-wipeoutxtraau-samsungau-ashbl.amagi.tv/playlist/amg00627-banijaygroup-wipeoutxtraau-samsungau/playlist.m3u8
 #EXTINF:-1 group-title="Entertainment",Xplore TV
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00111-hearstmediaprod-xploreintlnl-samsungnl/playlist.m3u8
-#EXTINF:-1 group-title="Entertainment",XPTV2
-https://janus.xpbroadcasting.com:8443/hls/xptv2.m3u8
 #EXTINF:-1 group-title="Kids & Family",3ABN Kids
 https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8
 #EXTINF:-1 group-title="Kids & Family",4Kids TV
@@ -851,8 +849,6 @@ http://edge02.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
 http://85.237.89.70:9590/uk-s/Cartoonito-HD/index.m3u8
 #EXTINF:-1 group-title="Kids & Family",Cartoonito MENA
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8
-#EXTINF:-1 group-title="Kids & Family",CBeebies Asia
-http://antm.dynu.net:14285/rtp/232.84.3.200:11122
 #EXTINF:-1 group-title="Kids & Family",Christian Youth Channel CYC
 http://media3.smc-host.com:1935/cycnow.com/smil:cyc.smil/playlist.m3u8
 #EXTINF:-1 group-title="Kids & Family",Dennis and Gnasher
@@ -900,6 +896,8 @@ https://jmp2.uk/stvp-GB2400013F6
 https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8
 #EXTINF:-1 group-title="Kids & Family",Minika Go
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
+#EXTINF:-1 group-title="Kids & Family",Minimax
+https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/minimaxy/usergendxny9zrnd.m3u8
 #EXTINF:-1 group-title="Kids & Family",Minimax CEE
 http://88.212.15.50/live/test_minimax/playlist.m3u8
 #EXTINF:-1 group-title="Kids & Family",Moonbug
@@ -910,14 +908,14 @@ http://edge02.cdn.omxx.net/live/ar/ae/osn/moonbug_kids/index.m3u8
 https://amg00627-amg00627c23-samsung-au-4110.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Kids & Family",Mr Bean Live Action
 https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8
+#EXTINF:-1 group-title="Kids & Family",My Little Pony
+https://jmp2.uk/stvp-US2900011CJ
 #EXTINF:-1 group-title="Kids & Family",Nick Jr.
 http://edge02.cdn.omxx.net/live/bg/bg/nickelodeon/nick_jr/index.m3u8
 #EXTINF:-1 group-title="Kids & Family",Nick Jr. Arabia
 http://85.237.89.159:3342/ar-s/Nick-jr/index.m3u8
 #EXTINF:-1 group-title="Kids & Family",Nicktoons
 http://91.235.165.117:8001/play/a061/index.m3u8
-#EXTINF:-1 group-title="Kids & Family",Nicktoons Scandinavia
-http://edge02.cdn.omxx.net/live/se/se/nickelodeon/nicktoons/index.m3u8
 #EXTINF:-1 group-title="Kids & Family",Ninja Kidz TV
 https://playworksdigital-ninjakidztv-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="Kids & Family",PBS Kids
