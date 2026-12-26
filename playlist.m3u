@@ -204,10 +204,6 @@ https://jmp2.uk/stvp-US2000010PO
 https://jmp2.uk/stvp-US33000171M
 #EXTINF:-1 group-title="Documentary & Knowledge",Military Heroes
 https://jmp2.uk/stvp-USBC39000204J
-#EXTINF:-1 group-title="Documentary & Knowledge",Military History
-#EXTVLCOPT:http-referrer=https://bhoomtv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/154.0.0.0 Safari/537.36
-https://frndly.keralive.workers.dev/v1/master/840a24ccd7c75076211d060179b3ad0c64fdc6ca/militaryhistory_live_nr/ab44a8245afe413db1169317ee5cda08/index.m3u8?type=ae2
 #EXTINF:-1 group-title="Documentary & Knowledge",Modern Marvels
 https://jmp2.uk/stvp-GB2700009R7
 #EXTINF:-1 group-title="Documentary & Knowledge",Modern Marvels Presented by History
@@ -238,13 +234,15 @@ https://kqeddt2.lls.pbs.org/kqeddt2-hls.m3u8
 #EXTINF:-1 group-title="Documentary & Knowledge",Pet Collective
 https://jmp2.uk/rok-69791edb54d953268aa8933e2cb29a32.m3u8
 #EXTINF:-1 group-title="Documentary & Knowledge",Reelz
-http://edge02.cdn.omxx.net/live/en/us/unit/reelz/index.m3u8
+https://a-cdn.klowdtv.com/live2/reelz_720p/playlist.m3u8
 #EXTINF:-1 group-title="Documentary & Knowledge",Reelz Famous & Infamous
 https://linear-190.frequency.stream/mt/vizio/190/hls/master/playlist.m3u8
 #EXTINF:-1 group-title="Documentary & Knowledge",River Monsters
 https://jmp2.uk/stvp-GB2100006GK
 #EXTINF:-1 group-title="Documentary & Knowledge",Rovr Pets
 https://jmp2.uk/stvp-USBC2400024FN
+#EXTINF:-1 group-title="Documentary & Knowledge",StarTalk
+https://jmp2.uk/stvp-US52000010Y
 #EXTINF:-1 group-title="Documentary & Knowledge",The Explorers
 https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8
 #EXTINF:-1 group-title="Documentary & Knowledge",The Nest
@@ -267,6 +265,8 @@ https://jmp2.uk/plu-5dbc2f98777f2e0009934ae7.m3u8
 https://jmp2.uk/plu-5f21ea08007a49000762d349.m3u8
 #EXTINF:-1 group-title="Science & Technology",Space Live
 https://jmp2.uk/stvp-GB3800007C5
+#EXTINF:-1 group-title="Science & Technology",Space TV
+https://operativmm.az/tvs/space/stream8/index.m3u8
 #EXTINF:-1 group-title="Science & Technology",Wonder
 https://lds-wonder-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Nature, Wildlife & Environment",Animal Planet
@@ -318,8 +318,6 @@ https://stream-cdn-iad.vaughnsoft.net/play/live_a_neflix01.flv
 https://direct.animationvideophoto.fr/avptv/auto/index.m3u8
 #EXTINF:-1 group-title="Free Movies",ARTFLIX Movie Classics
 https://amogonetworx-artflix-1-nl.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 group-title="Free Movies",AXN
-http://edge02.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8
 #EXTINF:-1 group-title="Free Movies",AXN Black
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://88.212.15.50/live/test_black/playlist.m3u8
@@ -329,6 +327,8 @@ http://88.212.15.50/live/axn_hun/index.m3u8
 #EXTINF:-1 group-title="Free Movies",AXN Crime
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/viasat_film/index.m3u8
+#EXTINF:-1 group-title="Free Movies",Box Hits
+http://antm.dynu.net:14285/rtp/232.84.1.10:8034
 #EXTINF:-1 group-title="Free Movies",British Screen Classics
 https://jmp2.uk/stvp-GB32000024G
 #EXTINF:-1 group-title="Free Movies",Charge!
@@ -398,6 +398,8 @@ https://maverick-maverick-black-cinema-3-us.roku.wurl.tv/playlist.m3u8
 http://185.9.2.18/chid_375/index.m3u8
 #EXTINF:-1 group-title="Free Movies",MBC Max
 http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8
+#EXTINF:-1 group-title="Free Movies",MCI Television
+https://video.ejeserver.com/live/mcitelevision.m3u8
 #EXTINF:-1 group-title="Free Movies",Movies Action
 https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8
 #EXTINF:-1 group-title="Free Movies",Movies Thriller
@@ -442,12 +444,10 @@ http://23.237.104.27:8080/USA_STARZ/index.m3u8
 http://edge02.cdn.omxx.net/live/en/us/unit/starz_encore/index.m3u8
 #EXTINF:-1 group-title="Free Movies",SYFY
 http://edge02.cdn.omxx.net/live/en/us/unit/syfy/index.m3u8
-#EXTINF:-1 group-title="Free Movies",TCM
-http://edge02.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8
 #EXTINF:-1 group-title="Free Movies",TCM Cinema
 http://edge02.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
 #EXTINF:-1 group-title="Free Movies",TCM Middle East
-http://edge02.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_tcm_hd/index.m3u8
 #EXTINF:-1 group-title="Free Movies",The Movie Channel
 http://edge02.cdn.omxx.net/live/en/us/unit/the_movie_channel/index.m3u8
 #EXTINF:-1 group-title="Free Movies",Universal Cinema
@@ -671,7 +671,7 @@ https://hls.botflix.tv/tv/index.m3u8
 #EXTINF:-1 group-title="Entertainment",Bounce
 http://23.237.104.106:8080/USA_BOUNCE/index.m3u8
 #EXTINF:-1 group-title="Entertainment",Bravo
-http://edge02.cdn.omxx.net/live/en/us/unit/bravo/index.m3u8
+http://41.205.93.154/BRAVO/index.m3u8
 #EXTINF:-1 group-title="Entertainment",Buzzr
 http://23.237.104.106:8080/USA_BUZZR/index.m3u8
 #EXTINF:-1 group-title="Entertainment",Celeb TV UK
@@ -751,8 +751,6 @@ https://6b88cde9.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdX
 http://185.9.2.18/chid_378/index.m3u8
 #EXTINF:-1 group-title="Entertainment",MBC America
 https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/624ff8f9-db18-da92-4d42-896fa2ff3eb3/source/index.m3u8
-#EXTINF:-1 group-title="Entertainment",MBC+ Variety
-http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8
 #EXTINF:-1 group-title="Entertainment",Merit Street
 https://d9069ugodwkju.cloudfront.net/Merit_Street.m3u8
 #EXTINF:-1 group-title="Entertainment",MHZ
@@ -799,6 +797,8 @@ https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tv5_monde_fbs/live.livx/pla
 https://amg00627-banijaygroup-wipeoutxtraau-samsungau-ashbl.amagi.tv/playlist/amg00627-banijaygroup-wipeoutxtraau-samsungau/playlist.m3u8
 #EXTINF:-1 group-title="Entertainment",Xplore TV
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00111-hearstmediaprod-xploreintlnl-samsungnl/playlist.m3u8
+#EXTINF:-1 group-title="Entertainment",XPTV2
+https://janus.xpbroadcasting.com:8443/hls/xptv2.m3u8
 #EXTINF:-1 group-title="Kids & Family",3ABN Kids
 https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8
 #EXTINF:-1 group-title="Kids & Family",4Kids TV
@@ -816,7 +816,7 @@ https://jmp2.uk/stvp-USBD350002338
 #EXTINF:-1 group-title="Kids & Family",BabyFirst
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 #EXTINF:-1 group-title="Kids & Family",BabyTV
-http://edge02.cdn.omxx.net/live/fr/fr/unit/baby_tv/index.m3u8
+http://138.121.15.230:9002/BABY-TV/index.m3u8
 #EXTINF:-1 group-title="Kids & Family",Barbie and Friends
 https://jmp2.uk/stvp-USBD490000209
 #EXTINF:-1 group-title="Kids & Family",Barney and Friends
@@ -849,6 +849,8 @@ http://edge02.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
 http://85.237.89.70:9590/uk-s/Cartoonito-HD/index.m3u8
 #EXTINF:-1 group-title="Kids & Family",Cartoonito MENA
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8
+#EXTINF:-1 group-title="Kids & Family",CBeebies Asia
+http://antm.dynu.net:14285/rtp/232.84.3.200:11122
 #EXTINF:-1 group-title="Kids & Family",Christian Youth Channel CYC
 http://media3.smc-host.com:1935/cycnow.com/smil:cyc.smil/playlist.m3u8
 #EXTINF:-1 group-title="Kids & Family",Dennis and Gnasher
@@ -958,5 +960,3 @@ https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=37
 https://fastly.live.brightcove.com/6369851620112/us-east-1/15364602001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicGZncmlmLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiMTUzNjQ2MDIwMDEiLCJlaG4iOiJmYXN0bHkubGl2ZS5icmlnaHRjb3ZlLmNvbSIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiMTUzNjQ2MDIwMDEiXSwianRpIjoiNjM2OTg1MTYyMDExMiJ9.zRE6fD9JwdbNLUIK5zgvlTAvXCQ3HeeE5p0yH0Pd3-Q/playlist-hls.m3u8
 #EXTINF:-1 group-title="Kids & Family",TVS Hi Tops
 https://rpn.bozztv.com/gusa/gusa-hitops/index.m3u8
-#EXTINF:-1 group-title="Kids & Family",Watch it KID!
-https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2245
