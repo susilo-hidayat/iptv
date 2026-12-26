@@ -1,43 +1,43 @@
 {
-  "generated_utc": "2026-12-25T23:46:38Z",
-  "total_channels": 453,
+  "generated_utc": "2026-12-26T00:00:10Z",
+  "total_channels": 439,
   "by_category": {
-    "Indonesia - National TV": 8,
+    "Indonesia - National TV": 20,
     "Malaysia": 2,
     "Singapore": 3,
     "International - News": 14,
-    "Documentary & Knowledge": 80,
+    "Documentary & Knowledge": 77,
     "Science & Technology": 8,
     "Nature, Wildlife & Environment": 7,
     "History & Civilization": 3,
     "Free Movies": 80,
-    "Free TV Series": 80,
-    "Japanese Anime": 8,
+    "Free TV Series": 59,
+    "Japanese Anime": 6,
     "Entertainment": 80,
     "Kids & Family": 80
   },
   "by_country": {
-    "ID": 8,
+    "ID": 20,
     "MY": 2,
     "SG": 3,
     "AU": 4,
-    "UK": 38,
-    "US": 192,
+    "UK": 37,
+    "US": 202,
     "CN": 5,
-    "DE": 8,
-    "PL": 8,
-    "FR": 8,
+    "DE": 11,
+    "PL": 9,
+    "FR": 7,
     "JP": 2,
     "IE": 1,
     "AE": 9,
     "TR": 2,
-    "INT": 98,
-    "RO": 3,
+    "INT": 59,
+    "RO": 4,
     "IN": 6,
     "NL": 5,
-    "CA": 11,
     "BG": 6,
     "HU": 3,
+    "CA": 10,
     "ES": 5,
     "RU": 2,
     "CH": 2,
@@ -47,6 +47,7 @@
     "VN": 1,
     "BR": 1,
     "PH": 1,
+    "IL": 1,
     "SA": 3,
     "CO": 1,
     "AR": 1,
@@ -63,53 +64,32 @@
   },
   "excluded": {
     "not_curated_international": 25107,
-    "no_stream_candidates": 3572,
-    "geo_labelled_or_other_language": 1673,
+    "no_stream_candidates": 3589,
+    "geo_labelled_or_other_language": 1684,
     "closed_or_nsfw": 612,
     "blocked_by_user": 1,
     "no_category": 312,
-    "radio_or_bad_name": 27,
+    "radio_or_bad_name": 26,
     "asean_not_allowlisted": 158,
-    "duplicate_channel": 44,
-    "over_limit": 673
+    "duplicate_channel": 41,
+    "over_limit": 395
   },
-  "source_failures": {},
+  "source_failures": {
+    "samsung-us": "HTTPError",
+    "roku": "HTTPError"
+  },
   "national_not_published": {
-    "ANTV": [
-      "http_401"
-    ],
-    "BeritaSatu": [
-      "ConnectionError"
-    ],
-    "CNBC Indonesia": [
-      "ReadTimeout"
-    ],
-    "CNN Indonesia": [
-      "ConnectionError",
-      "ReadTimeout"
-    ],
     "Elshinta TV": [
       "tanpa link layak"
     ],
     "Garuda TV": [
       "http_404"
     ],
-    "GTV": [
-      "ConnectTimeout",
-      "http_403",
-      "http_404"
-    ],
     "IDX Channel": [
       "tanpa link layak"
     ],
-    "Indosiar": [
-      "ConnectTimeout"
-    ],
     "iNews": [
       "tanpa link layak"
-    ],
-    "Kompas TV": [
-      "ConnectionError"
     ],
     "Mentari TV": [
       "tanpa link layak"
@@ -120,40 +100,37 @@
     "MNCTV": [
       "tanpa link layak"
     ],
-    "Nusantara TV": [
-      "ConnectTimeout",
-      "ConnectionError"
-    ],
     "RTV": [
       "tanpa link layak"
-    ],
-    "SCTV": [
-      "ConnectTimeout",
-      "ConnectionError"
-    ],
-    "Trans7": [
-      "ReadTimeout"
-    ],
-    "Trans TV": [
-      "ReadTimeout"
-    ],
-    "TVRI Sport": [
-      "ConnectTimeout",
-      "ConnectionError"
     ]
   },
+  "national_unverified": [
+    "ANTV",
+    "BeritaSatu",
+    "CNBC Indonesia",
+    "CNN Indonesia",
+    "GTV",
+    "Indosiar",
+    "Kompas TV",
+    "Nusantara TV",
+    "SCTV",
+    "TVRI Sport",
+    "Trans TV",
+    "Trans7"
+  ],
   "failed_stream_tests": {
-    "no_candidate_passed_playback_test": 92,
-    "ConnectTimeout": 15,
-    "http_403": 11,
-    "ReadTimeout": 1,
+    "no_candidate_passed_playback_test": 85,
+    "http_401": 1,
+    "ConnectTimeout": 25,
+    "http_403": 13,
     "not_recognized_media": 4,
-    "ConnectionError": 7,
+    "ConnectionError": 16,
     "http_400": 1,
-    "http_502": 4,
+    "http_502": 5,
+    "ReadTimeout": 6,
     "http_404": 5,
     "media_http_404": 2,
-    "segment_http_403": 4,
+    "segment_http_403": 2,
     "http_451": 1
   },
   "validation_note": "Tests ran from GitHub-hosted runner, not from Indonesia. A passing probe confirms playlist/segment access at test time, not guaranteed zero buffering."
