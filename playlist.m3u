@@ -90,7 +90,7 @@ https://dash4.antik.sk/live/test_skynews/playlist.m3u8
 #EXTINF:-1 group-title="International - News",Sky News Arabia
 https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8
 #EXTINF:-1 group-title="International - News",TRT World
-https://cdn.pishow.tv/ott/live/266/master.m3u8
+https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8
 #EXTINF:-1 group-title="Documentary & Knowledge",5 Exploring Britain
 https://jmp2.uk/stvp-GBAK3504501A
 #EXTINF:-1 group-title="Documentary & Knowledge",Adventure Earth
@@ -276,7 +276,7 @@ http://213.91.179.28:8000/play/a05r
 #EXTINF:-1 group-title="Nature, Wildlife & Environment",BBC Earth
 https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8
 #EXTINF:-1 group-title="Nature, Wildlife & Environment",Love Nature
-https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8
+https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
 #EXTINF:-1 group-title="Nature, Wildlife & Environment",National Geographic Wild
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a0cu
@@ -333,8 +333,6 @@ http://88.212.15.50/live/axn_hun/index.m3u8
 #EXTINF:-1 group-title="Free Movies",AXN Crime
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/viasat_film/index.m3u8
-#EXTINF:-1 group-title="Free Movies",Box Hits
-http://antm.dynu.net:14285/rtp/232.84.1.10:8034
 #EXTINF:-1 group-title="Free Movies",British Screen Classics
 https://jmp2.uk/stvp-GB32000024G
 #EXTINF:-1 group-title="Free Movies",Charge!
@@ -355,6 +353,8 @@ http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
 http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
 #EXTINF:-1 group-title="Free Movies",CINEVAULT
 https://jmp2.uk/stvp-USAJ30000148W
+#EXTINF:-1 group-title="Free Movies",CINEVAULT: Classics
+https://jmp2.uk/stvp-USBB3200015M8
 #EXTINF:-1 group-title="Free Movies",DUST
 https://dqi7ayt2o24fn.cloudfront.net/playlist.m3u8
 #EXTINF:-1 group-title="Free Movies",FILMBOX+ Action
@@ -770,7 +770,7 @@ https://cdn3.wowza.com/5/V2Y2VmhqMEFDTUkx/olelo/G0125_013/playlist.m3u8
 #EXTINF:-1 group-title="Entertainment",Outlaw
 https://content.uplynk.com/channel/1f93c13275024afb9e0ead299624073d.m3u8
 #EXTINF:-1 group-title="Entertainment",People Are Awesome
-https://3ab76e42.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1Blb3BsZUFyZUF3ZXNvbWVfSExT/playlist.m3u8
+https://mumbai-edge.smartplaytv.in/PeopleAreAwesome/index.m3u8
 #EXTINF:-1 group-title="Entertainment",Pets.TV
 https://a-cdn.klowdtv.com/live2/petstv_720p/playlist.m3u8
 #EXTINF:-1 group-title="Entertainment",Qwest TV
@@ -851,8 +851,6 @@ http://edge02.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
 http://85.237.89.70:9590/uk-s/Cartoonito-HD/index.m3u8
 #EXTINF:-1 group-title="Kids & Family",Cartoonito MENA
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8
-#EXTINF:-1 group-title="Kids & Family",CBeebies Asia
-http://antm.dynu.net:14285/rtp/232.84.3.200:11122
 #EXTINF:-1 group-title="Kids & Family",Christian Youth Channel CYC
 http://media3.smc-host.com:1935/cycnow.com/smil:cyc.smil/playlist.m3u8
 #EXTINF:-1 group-title="Kids & Family",Dennis and Gnasher
@@ -914,6 +912,8 @@ https://amg00627-amg00627c23-samsung-au-4110.playouts.now.amagi.tv/playlist.m3u8
 https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8
 #EXTINF:-1 group-title="Kids & Family",My Little Pony
 https://jmp2.uk/stvp-US2900011CJ
+#EXTINF:-1 group-title="Kids & Family",Nick en Espaol
+https://jmp2.uk/stvp-US39000177S
 #EXTINF:-1 group-title="Kids & Family",Nick Jr.
 http://edge02.cdn.omxx.net/live/bg/bg/nickelodeon/nick_jr/index.m3u8
 #EXTINF:-1 group-title="Kids & Family",Nick Jr. Arabia

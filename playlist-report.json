@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-27T05:50:02Z",
+  "generated_utc": "2026-12-27T13:22:55Z",
   "total_channels": 465,
   "by_category": {
     "Indonesia - National TV": 20,
@@ -21,7 +21,7 @@
     "MY": 2,
     "SG": 3,
     "AU": 4,
-    "UK": 37,
+    "UK": 36,
     "US": 193,
     "CN": 5,
     "DE": 8,
@@ -31,7 +31,7 @@
     "IE": 1,
     "AE": 9,
     "TR": 2,
-    "INT": 98,
+    "INT": 100,
     "RO": 4,
     "IN": 6,
     "NL": 4,
@@ -44,7 +44,6 @@
     "AZ": 1,
     "ZA": 1,
     "CM": 1,
-    "VN": 1,
     "BR": 1,
     "PH": 1,
     "SA": 3,
@@ -63,15 +62,15 @@
   },
   "excluded": {
     "not_curated_international": 25108,
-    "no_stream_candidates": 3566,
-    "geo_labelled_or_other_language": 1683,
+    "no_stream_candidates": 3578,
+    "geo_labelled_or_other_language": 1673,
     "closed_or_nsfw": 612,
     "blocked_by_user": 1,
     "no_category": 312,
     "radio_or_bad_name": 27,
     "asean_not_allowlisted": 158,
-    "duplicate_channel": 45,
-    "over_limit": 675
+    "duplicate_channel": 46,
+    "over_limit": 673
   },
   "source_failures": {},
   "national_not_published": {
@@ -111,15 +110,16 @@
     "Nusantara TV",
     "SCTV",
     "TVRI Sport",
+    "TVRI World",
     "Trans TV",
     "Trans7"
   ],
   "failed_stream_tests": {
-    "no_candidate_passed_playback_test": 76,
+    "no_candidate_passed_playback_test": 75,
     "http_401": 1,
-    "ConnectTimeout": 26,
-    "http_403": 15,
-    "ReadTimeout": 7,
+    "ConnectTimeout": 19,
+    "http_403": 13,
+    "ReadTimeout": 8,
     "not_recognized_media": 4,
     "ConnectionError": 16,
     "http_400": 1,
