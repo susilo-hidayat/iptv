@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-26T21:53:53Z",
+  "generated_utc": "2026-12-27T05:50:02Z",
   "total_channels": 465,
   "by_category": {
     "Indonesia - National TV": 20,
@@ -21,24 +21,24 @@
     "MY": 2,
     "SG": 3,
     "AU": 4,
-    "UK": 38,
-    "US": 192,
+    "UK": 37,
+    "US": 193,
     "CN": 5,
     "DE": 8,
-    "PL": 9,
+    "PL": 8,
     "FR": 8,
     "JP": 2,
     "IE": 1,
-    "AE": 8,
+    "AE": 9,
     "TR": 2,
-    "INT": 100,
+    "INT": 98,
     "RO": 4,
     "IN": 6,
     "NL": 4,
-    "CA": 10,
+    "CA": 11,
     "BG": 6,
     "HU": 3,
-    "ES": 4,
+    "ES": 5,
     "RU": 2,
     "CH": 2,
     "AZ": 1,
@@ -63,15 +63,15 @@
   },
   "excluded": {
     "not_curated_international": 25108,
-    "no_stream_candidates": 3569,
-    "geo_labelled_or_other_language": 1680,
+    "no_stream_candidates": 3566,
+    "geo_labelled_or_other_language": 1683,
     "closed_or_nsfw": 612,
     "blocked_by_user": 1,
     "no_category": 312,
     "radio_or_bad_name": 27,
     "asean_not_allowlisted": 158,
-    "duplicate_channel": 42,
-    "over_limit": 669
+    "duplicate_channel": 45,
+    "over_limit": 675
   },
   "source_failures": {},
   "national_not_published": {
@@ -115,12 +115,11 @@
     "Trans7"
   ],
   "failed_stream_tests": {
-    "no_candidate_passed_playback_test": 85,
+    "no_candidate_passed_playback_test": 76,
     "http_401": 1,
-    "ConnectTimeout": 21,
-    "http_403": 13,
-    "ReadTimeout": 8,
-    "media_http_504": 1,
+    "ConnectTimeout": 26,
+    "http_403": 15,
+    "ReadTimeout": 7,
     "not_recognized_media": 4,
     "ConnectionError": 16,
     "http_400": 1,
@@ -128,8 +127,7 @@
     "http_404": 5,
     "media_http_404": 2,
     "segment_http_403": 4,
-    "http_451": 1,
-    "segment_http_504": 1
+    "http_451": 1
   },
   "validation_note": "Tests ran from GitHub-hosted runner, not from Indonesia. A passing probe confirms playlist/segment access at test time, not guaranteed zero buffering."
 }
