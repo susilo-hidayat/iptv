@@ -101,6 +101,8 @@ https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/
 https://jmp2.uk/stvp-GB2700011DR
 #EXTINF:-1 group-title="Documentary & Knowledge",Backstage
 https://d2ah48mnofquik.cloudfront.net/Backstage.m3u8
+#EXTINF:-1 group-title="Documentary & Knowledge",BBC Four
+http://85.237.89.70:9590/uk-s/BBC-Four-HD/index.m3u8
 #EXTINF:-1 group-title="Documentary & Knowledge",Bloomberg Originals
 https://e96a7526.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0Jsb29tYmVyZ09yaWdpbmFsc19ITFM/playlist.m3u8
 #EXTINF:-1 group-title="Documentary & Knowledge",Brave Wilderness
@@ -113,6 +115,8 @@ https://jmp2.uk/stvp-GB4600003RY
 https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
 #EXTINF:-1 group-title="Documentary & Knowledge",Court TV
 https://jmp2.uk/stvp-USBA34000049Z
+#EXTINF:-1 group-title="Documentary & Knowledge",Crime + Investigation
+https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/crymeinv2/usergen9o4n2srnd.m3u8
 #EXTINF:-1 group-title="Documentary & Knowledge",Curiosity Channel
 https://jmp2.uk/plu-6576c20fb3801200084786c9.m3u8
 #EXTINF:-1 group-title="Documentary & Knowledge",Curiosity Explora
@@ -239,10 +243,6 @@ https://jmp2.uk/stvp-US4100031FK
 https://jmp2.uk/stvp-USBC2100009GT
 #EXTINF:-1 group-title="Documentary & Knowledge",The Nest
 https://fast-channels.sinclairstoryline.com/THENEST/index.m3u8
-#EXTINF:-1 group-title="Documentary & Knowledge",The Wicked Tuna Channel
-https://jmp2.uk/stvp-GBBC900004G9
-#EXTINF:-1 group-title="Documentary & Knowledge",The Yorkshire Vet
-https://jmp2.uk/stvp-US5000051IN
 #EXTINF:-1 group-title="Documentary & Knowledge",Unidentified
 https://d3ify425qsio2d.cloudfront.net/playlist.m3u8
 #EXTINF:-1 group-title="Documentary & Knowledge",WaterBear
@@ -251,6 +251,8 @@ https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/playlist/amg
 https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8
 #EXTINF:-1 group-title="Science & Technology",InWonder
 https://amg00861-terninternation-inwonder-samsungau-1k63k.amagi.tv/playlist/amg00861-terninternation-inwonder-samsungau/playlist.m3u8
+#EXTINF:-1 group-title="Science & Technology",MediBizTV
+https://43wrzjnpqoxe-hls-live.wmncdn.net/marinebiztvlive/marinebiztvlive/playlist.m3u8
 #EXTINF:-1 group-title="Science & Technology",Pluto TV Science
 https://jmp2.uk/plu-563a970aa1a1f7fe7c9daad7.m3u8
 #EXTINF:-1 group-title="Science & Technology",Pluto TV Space
@@ -321,8 +323,6 @@ http://88.212.15.50/live/axn_hun/index.m3u8
 #EXTINF:-1 group-title="Free Movies",AXN Crime
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/viasat_film/index.m3u8
-#EXTINF:-1 group-title="Free Movies",Box Hits
-http://antm.dynu.net:14285/rtp/232.84.1.10:8034
 #EXTINF:-1 group-title="Free Movies",British Screen Classics
 https://jmp2.uk/stvp-GB32000024G
 #EXTINF:-1 group-title="Free Movies",Charge!
@@ -430,6 +430,8 @@ https://amg02784-amg02784c2-amgplt0002.playout.now3.amagi.tv/ts-eu-w1-n2/playlis
 https://a-cdn.klowdtv.com/live2/nost_720p/playlist.m3u8
 #EXTINF:-1 group-title="Free Movies",OuterSphere
 https://d3o593mz1glx8d.cloudfront.net/OuterSphere_US.m3u8
+#EXTINF:-1 group-title="Free Movies",Paramount Network
+http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
 #EXTINF:-1 group-title="Free Movies",Pluto TV Movies
 https://jmp2.uk/plu-5c5c3b948002db3c3e0b262e.m3u8
 #EXTINF:-1 group-title="Free Movies",Riah TV
@@ -674,8 +676,6 @@ https://tv.phil.rocks/live/stream.m3u8
 https://v2.tustreaming.cl/chilechannel/index.m3u8
 #EXTINF:-1 group-title="Entertainment",Comet
 https://fast-channels.sinclairstoryline.com/COMET/index.m3u8
-#EXTINF:-1 group-title="Entertainment",Crime + Investigation
-http://23.237.104.106:8080/USA_CRIME_INVESTIGATION/index.m3u8
 #EXTINF:-1 group-title="Entertainment",Discovery Channel
 http://45.251.32.131:8096/DISCOVERY_HD/index.m3u8
 #EXTINF:-1 group-title="Entertainment",Discovery Channel Latin America
@@ -767,6 +767,8 @@ https://linear-142.frequency.stream/dist/24i/142/hls/master/playlist.m3u8
 https://a-cdn.klowdtv.com/live2/rightnowtv_720p/playlist.m3u8
 #EXTINF:-1 group-title="Entertainment",Roar
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02104-imagicommcommun-kokibreaking-ono/playlist.m3u8
+#EXTINF:-1 group-title="Entertainment",Soweto TV
+https://cdn.freevisiontv.co.za/sttv/smil:soweto.stream.smil/playlist.m3u8
 #EXTINF:-1 group-title="Entertainment",Stories by AMC
 https://amc-amcpresents-1-us.xumo.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="Entertainment",The Graham Norton Show
@@ -833,8 +835,6 @@ https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
 https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8
 #EXTINF:-1 group-title="Kids & Family",Cartoonito
 http://85.237.89.70:9590/uk-s/Cartoonito-HD/index.m3u8
-#EXTINF:-1 group-title="Kids & Family",CBeebies Asia
-http://antm.dynu.net:14285/rtp/232.84.3.200:11122
 #EXTINF:-1 group-title="Kids & Family",Christian Youth Channel CYC
 http://media3.smc-host.com:1935/cycnow.com/smil:cyc.smil/playlist.m3u8
 #EXTINF:-1 group-title="Kids & Family",Dennis and Gnasher
@@ -847,6 +847,8 @@ http://5.57.74.130/Disney/index.m3u8
 http://58.147.140.106:8000/play/a0bi/index.m3u8
 #EXTINF:-1 group-title="Kids & Family",Disney Junior
 https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/disjr/usergendxvoq4rnd.m3u8
+#EXTINF:-1 group-title="Kids & Family",Disney XD
+http://85.237.89.70:9590/uk-s/Disney-XD/index.m3u8
 #EXTINF:-1 group-title="Kids & Family",ducktv
 https://jmp2.uk/stvp-ESBC4700001GR
 #EXTINF:-1 group-title="Kids & Family",Giggle Mug
