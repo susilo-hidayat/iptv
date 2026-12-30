@@ -27,6 +27,8 @@ https://op-group1-swiftservehd-1.dens.tv/h/h234/index.m3u8
 #EXTVLCOPT:http-referrer=dens.tv/tv-local
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36
 https://op-flashcon-digdayahd-1.dens.tv/h/h223/index.m3u8
+#EXTINF:-1 group-title="Indonesia - National TV",Metro TV
+https://edge.medcom.id/live-edge/smil:metro.smil/playlist.m3u8
 #EXTINF:-1 group-title="Indonesia - National TV",Moji
 https://op-flashcon-digdayahd-1.dens.tv/h/h207/01.m3u8
 #EXTINF:-1 group-title="Indonesia - National TV",Nusantara TV
@@ -85,6 +87,8 @@ https://cdn.pishow.tv/ott/live/455/master.m3u8
 https://dash4.antik.sk/live/test_skynews/playlist.m3u8
 #EXTINF:-1 group-title="International - News",TRT World
 https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8
+#EXTINF:-1 group-title="Documentary & Knowledge",13 WTHR
+https://jmp2.uk/stvp-USBD420001406
 #EXTINF:-1 group-title="Documentary & Knowledge",Adventure Earth
 https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8
 #EXTINF:-1 group-title="Documentary & Knowledge",American Heroes Channel
@@ -107,8 +111,6 @@ https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
 https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
 #EXTINF:-1 group-title="Documentary & Knowledge",Court TV
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8
-#EXTINF:-1 group-title="Documentary & Knowledge",Crime + Investigation
-https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/crymeinv2/usergen9o4n2srnd.m3u8
 #EXTINF:-1 group-title="Documentary & Knowledge",Crime 360
 https://f82e592c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQ3JpbWUzNjBfSExT/playlist.m3u8
 #EXTINF:-1 group-title="Documentary & Knowledge",Curiosity NOW
@@ -127,8 +129,6 @@ https://cc-mgr91yrk4pehy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da6
 http://194.213.121.1:4321/udp/228.0.0.226:1234
 #EXTINF:-1 group-title="Documentary & Knowledge",Documentary+
 https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8
-#EXTINF:-1 group-title="Documentary & Knowledge",Forensic Files
-https://jmp2.uk/rok-62945e18ab825bfd8b4995d9bd14917b.m3u8
 #EXTINF:-1 group-title="Documentary & Knowledge",Get.factual
 https://d1nhni5l2n8hjt.cloudfront.net/gf.m3u8
 #EXTINF:-1 group-title="Documentary & Knowledge",H2
@@ -157,6 +157,8 @@ https://frndly.keralive.workers.dev/v1/master/840a24ccd7c75076211d060179b3ad0c64
 http://213.91.179.28:8000/play/a0ct
 #EXTINF:-1 group-title="Documentary & Knowledge",NatureTime
 https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8
+#EXTINF:-1 group-title="Documentary & Knowledge",On The Case
+https://jmp2.uk/plu-62cd971cec90c20007081050.m3u8
 #EXTINF:-1 group-title="Documentary & Knowledge",PBS
 https://kqeddt2.lls.pbs.org/kqeddt2-hls.m3u8
 #EXTINF:-1 group-title="Documentary & Knowledge",Pluto TV Documentaries
@@ -275,8 +277,6 @@ https://webtvstream.bhtelecom.ba/filmbox_premium.m3u8
 #EXTINF:-1 group-title="Free Movies",FILMBOX+ Love & Crime
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 https://webtvstream.bhtelecom.ba/filmbox_stars.m3u8
-#EXTINF:-1 group-title="Free Movies",FilmRise True Crime
-https://jmp2.uk/rok-ebb810a8868251f18ac64056834c749a.m3u8
 #EXTINF:-1 group-title="Free Movies",FilmRise Western
 https://dz05z8iljgvbe.cloudfront.net/master.m3u8
 #EXTINF:-1 group-title="Free Movies",FreeTV Movies 10 Stars
@@ -317,6 +317,8 @@ http://185.9.2.18/chid_375/index.m3u8
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
 #EXTINF:-1 group-title="Free Movies",MCI Television
 https://video.ejeserver.com/live/mcitelevision.m3u8
+#EXTINF:-1 group-title="Free Movies",Movie Hub
+https://jmp2.uk/stvp-USBA3000041ZP
 #EXTINF:-1 group-title="Free Movies",Movies Action
 https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8
 #EXTINF:-1 group-title="Free Movies",Movies Thriller
@@ -341,14 +343,10 @@ https://a-cdn.klowdtv.com/live2/nost_720p/playlist.m3u8
 https://d3o593mz1glx8d.cloudfront.net/OuterSphere_US.m3u8
 #EXTINF:-1 group-title="Free Movies",Paramount Network
 http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
-#EXTINF:-1 group-title="Free Movies",Pluto TV Movies
-https://jmp2.uk/plu-5ad8d3a31b95267e225e4e09.m3u8
 #EXTINF:-1 group-title="Free Movies",Riah TV
 https://tv.riahstudio.com/live.m3u8
 #EXTINF:-1 group-title="Free Movies",Scares by Shudder
 https://aka-live1050.delivery.roku.com/bf4fff9b-e81f-4dcb-baaf-71b75e091599/t2-origin/out/v1/live.m3u8
-#EXTINF:-1 group-title="Free Movies",SkyShowtime 1
-https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi1%2Fusergendxn430rnd-got.htm
 #EXTINF:-1 group-title="Free Movies",SkyShowtime 2
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi2%2Fusergendxj85trnd-got.htm
 #EXTINF:-1 group-title="Free Movies",Sony Movies
@@ -366,40 +364,33 @@ http://23.237.104.106:8080/USA_SYFY/index.m3u8
 https://rpn.bozztv.com/gusa/gusa-tvsdriveinmovie/index.m3u8
 #EXTINF:-1 group-title="Free Movies",Universal Cinema
 http://45.167.1.138:8000/play/a06m
+#EXTINF:-1 group-title="Free Movies",Universal Premiere
+http://45.130.161.15:8000/play/a03f/index.m3u8
 #EXTINF:-1 group-title="Free Movies",Viasat Kino
 http://91.235.165.117:8001/play/a055/index.m3u8
-#EXTINF:-1 group-title="Free Movies",Viasat Kino Action
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://138.201.201.47/playlist.php?id=viasat_action
+#EXTINF:-1 group-title="Free Movies",Warner TV
+http://91.235.165.117:8001/play/a08h/index.m3u8
 #EXTINF:-1 group-title="Free Movies",Warner TV Asia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Warner/HLSv3-FTA/Warner.m3u8
 #EXTINF:-1 group-title="Free Movies",Watch it Scream!
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2246
+#EXTINF:-1 group-title="Free Movies",Whiplash Cinema
+https://cdn.whiplash.cc/whiplash-cinema/index.m3u8
 #EXTINF:-1 group-title="Free Movies",Wu Tang Collection
 https://dbrb49pjoymg4.cloudfront.net/10001/99991745/hls/master.m3u8?ads.xumo_channelId=99991745
 #EXTINF:-1 group-title="Free TV Series",21 Jump Street
 https://jmp2.uk/stvp-USBB320000397
-#EXTINF:-1 group-title="Free TV Series",40 y 20
-https://jmp2.uk/stvp-US4000064JE
 #EXTINF:-1 group-title="Free TV Series",48 Hours
 https://dai.google.com/linear/hls/event/JUr94WL2QAiVpGNHY5n5dA/master.m3u8
-#EXTINF:-1 group-title="Free TV Series",5Drama
-http://94.130.33.171:8089/33/index.m3u8
-#EXTINF:-1 group-title="Free TV Series",A&E Alaska State Troopers
-https://jmp2.uk/stvp-US1900023QQ
 #EXTINF:-1 group-title="Free TV Series",A&E Live PD: Greatest Shifts
 https://jmp2.uk/stvp-US900059YT
-#EXTINF:-1 group-title="Free TV Series",Acorn TV Mysteries
-https://jmp2.uk/stvp-US35000201T
-#EXTINF:-1 group-title="Free TV Series",AFV with Alfonso Ribeiro
-https://jmp2.uk/stvp-US4100038R9
 #EXTINF:-1 group-title="Free TV Series",All Reality by WE tv
 https://amc-absolutereality-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="Free TV Series",All Weddings WE tv
 https://amc-allweddings-1-us.xumo.wurl.tv/playlist.m3u8
-#EXTINF:-1 group-title="Free TV Series",American Crimes
-https://jmp2.uk/stvp-USBD42000250Q
+#EXTINF:-1 group-title="Free TV Series",Americas Funniest Home Videos
+https://jmp2.uk/stvp-US4100039PO
 #EXTINF:-1 group-title="Free TV Series",Anger Management Channel
 https://amg00353-lionsgatestudio-angermgmt-samsungau-o9jg9.amagi.tv/playlist/amg00353-lionsgatestudio-angermgmt-samsungau/playlist.m3u8
 #EXTINF:-1 group-title="Free TV Series",Antiques Roadshow UK
@@ -428,8 +419,8 @@ https://amg00276-amg00276c2-samsung-gb-3485.playouts.now.amagi.tv/playlist.m3u8
 http://138.121.15.230:9002/EUROPA-EUROPA/index.m3u8
 #EXTINF:-1 group-title="Free TV Series",Fear Factor
 https://amg00627-banijaygroup-fearfactor-samsungau-9vdod.amagi.tv/playlist/amg00627-banijaygroup-fearfactor-samsungau/playlist.m3u8
-#EXTINF:-1 group-title="Free TV Series",FilmRise Mysteries
-https://jmp2.uk/rok-16722bc43ef05012afa2297def830266.m3u8
+#EXTINF:-1 group-title="Free TV Series",Felicity
+https://jmp2.uk/stvp-US4100029G5
 #EXTINF:-1 group-title="Free TV Series",Ghost Hunters
 https://amg00353-amg00353c30-samsung-au-3440.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Free TV Series",HauntTV
@@ -458,7 +449,7 @@ https://amc-twdfanexperience-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="Free TV Series",TNT Series Latin America
 https://streaming.onnethn.com/TNT_SERIES/index.m3u8
 #EXTINF:-1 group-title="Free TV Series",True Crime
-http://94.130.33.171:8089/49/index.m3u8
+https://b6cca454.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9UcnVlQ3JpbWVVS2Zyb21DQlNSZWFsaXR5X0hMUw/playlist.m3u8
 #EXTINF:-1 group-title="Free TV Series",Universal Crime
 https://xumo-xumoent-vc-107-xmuvk.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 group-title="Free TV Series",Unsolved Mysteries
@@ -475,24 +466,16 @@ https://linear-900.frequency.stream/dist/cineverse/900/hls/master/playlist.m3u8
 https://dvu7aia8rjlfm.cloudfront.net/master.m3u8
 #EXTINF:-1 group-title="Japanese Anime",RetroCrush
 https://linear-899.frequency.stream/dist/cineverse/899/hls/master/playlist.m3u8
+#EXTINF:-1 group-title="Entertainment",1KZN TV
+https://cdn.freevisiontv.co.za/sttv/smil:1kzn.stream.smil/playlist.m3u8
 #EXTINF:-1 group-title="Entertainment",30A Georgia Hollywood Review
 https://30a-tv.com/gh.m3u8
 #EXTINF:-1 group-title="Entertainment",30A Sidewalks
 https://30a-tv.com/sidewalks.m3u8
 #EXTINF:-1 group-title="Entertainment",30A Television Channel
 https://30a-tv.com/feeds/masters/30atv.m3u8
-#EXTINF:-1 group-title="Entertainment",4seven
-http://94.130.33.171:8089/29/index.m3u8
-#EXTINF:-1 group-title="Entertainment",5Action
-http://94.130.33.171:8089/54/index.m3u8
-#EXTINF:-1 group-title="Entertainment",5STAR
-http://94.130.33.171:8089/31/index.m3u8
-#EXTINF:-1 group-title="Entertainment",5USA
-http://94.130.33.171:8089/32/index.m3u8
 #EXTINF:-1 group-title="Entertainment",60 Days In by A&E
 https://jmp2.uk/stvp-USBD42000073E
-#EXTINF:-1 group-title="Entertainment",ABC TV Plus
-https://c.mjh.nz/abc-tv-plus.m3u8
 #EXTINF:-1 group-title="Entertainment",Absolute Reality by WE TV
 https://amc-absolutereality-1-us.plex.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="Entertainment",Ace TV
@@ -519,12 +502,14 @@ http://41.205.93.154/BRAVO/index.m3u8
 http://23.237.104.106:8080/USA_BUZZR/index.m3u8
 #EXTINF:-1 group-title="Entertainment",Celeb TV UK
 https://tv.phil.rocks/live/stream.m3u8
-#EXTINF:-1 group-title="Entertainment",Challenge
-http://94.130.33.171:8089/56/index.m3u8
 #EXTINF:-1 group-title="Entertainment",Chile Channel
 https://v2.tustreaming.cl/chilechannel/index.m3u8
+#EXTINF:-1 group-title="Entertainment",Circle Country
+https://circle-roku.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Entertainment",Comet
 https://fast-channels.sinclairstoryline.com/COMET/index.m3u8
+#EXTINF:-1 group-title="Entertainment",Crime + Investigation
+http://23.237.104.106:8080/USA_CRIME_INVESTIGATION/index.m3u8
 #EXTINF:-1 group-title="Entertainment",Discovery Channel
 http://45.251.32.131:8096/DISCOVERY_HD/index.m3u8
 #EXTINF:-1 group-title="Entertainment",Discovery Channel Latin America
@@ -580,8 +565,6 @@ https://bdd9b4ef.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionplus-tablo/playlist.m3u8
 #EXTINF:-1 group-title="Entertainment",ION TV
 https://wurlewscripps.global.transmit.live/hls/68b9b0338cacd6fc468c222c/v1/scripps_ion_1/vizio_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 group-title="Entertainment",Island Luck TV
-https://cdn3.wowza.com/5/dFA0TmRpeFdNVXhT/NetUp/ILTV.stream/playlist.m3u8
 #EXTINF:-1 group-title="Entertainment",ITV3
 http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8
 #EXTINF:-1 group-title="Entertainment",Justice Central.TV
@@ -598,8 +581,6 @@ https://d9069ugodwkju.cloudfront.net/Merit_Street.m3u8
 https://mhz-samsung-linear-ca.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="Entertainment",Midnight Pulp
 https://linear-897.frequency.stream/dist/cineverse/897/hls/master/playlist.m3u8
-#EXTINF:-1 group-title="Entertainment",More4
-http://94.130.33.171:8089/28/index.m3u8
 #EXTINF:-1 group-title="Entertainment",NBC LX Home
 https://plex-xumoent-ch485-e7l5l.fast.nbcuni.com/live/master_5.m3u8
 #EXTINF:-1 group-title="Entertainment",NHK World Premium
@@ -616,6 +597,8 @@ https://a-cdn.klowdtv.com/live2/petstv_720p/playlist.m3u8
 https://qwestjazz-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-qwestjazz-rakuten/CDN/master.m3u8
 #EXTINF:-1 group-title="Entertainment",Revry LatinX
 https://linear-142.frequency.stream/dist/24i/142/hls/master/playlist.m3u8
+#EXTINF:-1 group-title="Entertainment",Right Now TV
+https://a-cdn.klowdtv.com/live2/rightnowtv_720p/playlist.m3u8
 #EXTINF:-1 group-title="Entertainment",Roar
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02104-imagicommcommun-kokibreaking-ono/playlist.m3u8
 #EXTINF:-1 group-title="Entertainment",Stories by AMC
@@ -630,16 +613,22 @@ http://45.171.64.30:6060/play/a03i/index.m3u8
 https://amg00793-amg00793c5-vizio-us-2666.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbctopgear8minother-vizious/playlist.m3u8
 #EXTINF:-1 group-title="Entertainment",TV5Monde France Belgium Switzerland Monaco
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tv5_monde_fbs/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="Entertainment",U&Drama
-http://94.130.33.171:8089/61/index.m3u8
+#EXTINF:-1 group-title="Entertainment",Universal Reality
+http://45.130.161.15:8000/play/a03h/index.m3u8
 #EXTINF:-1 group-title="Entertainment",Wipeout Xtra
 https://amg00627-banijaygroup-wipeoutxtraau-samsungau-ashbl.amagi.tv/playlist/amg00627-banijaygroup-wipeoutxtraau-samsungau/playlist.m3u8
 #EXTINF:-1 group-title="Entertainment",Xplore TV
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00111-hearstmediaprod-xploreintlnl-samsungnl/playlist.m3u8
+#EXTINF:-1 group-title="Entertainment",XPTV2
+https://janus.xpbroadcasting.com:8443/hls/xptv2.m3u8
+#EXTINF:-1 group-title="Entertainment",Young Hollywood
+https://younghollywood-rakuten-samsung.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="Entertainment",YTA TV
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=16767
+#EXTINF:-1 group-title="Entertainment",Zee One
+https://536ec699.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9aZWVXb3JsZC0xX0hMUw/playlist.m3u8
 #EXTINF:-1 group-title="Kids & Family",3ABN Kids
 https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8
-#EXTINF:-1 group-title="Kids & Family",90's Kids
-https://jmp2.uk/plu-6452c814939a590008567a3b.m3u8
 #EXTINF:-1 group-title="Kids & Family",90s Kids TV 2
 https://jmp2.uk/plu-6452c77ed3fdde00080eb3a8.m3u8
 #EXTINF:-1 group-title="Kids & Family",ABC Entertains
@@ -648,8 +637,6 @@ https://c.mjh.nz/abc-me.m3u8
 https://c.mjh.nz/abc-kids.m3u8
 #EXTINF:-1 group-title="Kids & Family",Akili Kids!
 https://m6.livecdn.io/akilikids.co.ke/akilikids.smil/playlist.m3u8
-#EXTINF:-1 group-title="Kids & Family",All Babies Channel
-https://jmp2.uk/stvp-USBD3300019OU
 #EXTINF:-1 group-title="Kids & Family",Baby Shark TV
 https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="Kids & Family",BabyFirst
@@ -678,6 +665,8 @@ http://media3.smc-host.com:1935/cycnow.com/smil:cyc.smil/playlist.m3u8
 http://45.251.32.131:8096/DISCOVERY_KIDS/index.m3u8
 #EXTINF:-1 group-title="Kids & Family",Disney Channel
 http://87.120.179.187:8000/play/a010
+#EXTINF:-1 group-title="Kids & Family",Disney Channel EMEA
+http://5.57.74.130/Disney/index.m3u8
 #EXTINF:-1 group-title="Kids & Family",Disney International HD
 http://58.147.140.106:8000/play/a0bi/index.m3u8
 #EXTINF:-1 group-title="Kids & Family",Disney Junior
@@ -695,6 +684,8 @@ https://5f22d76e220e1.streamlock.net/iuniortv/iuniortv/chunklist_w774879328.m3u8
 #EXTINF:-1 group-title="Kids & Family",JimJam
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/jim_jam_hun/index.m3u8
+#EXTINF:-1 group-title="Kids & Family",JimJam MEA
+http://204.152.198.164:520/stream/pruebas/jimjamme/master.m3u8
 #EXTINF:-1 group-title="Kids & Family",Kartoon Channel!
 https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Kids & Family",Lego Channel
@@ -718,12 +709,16 @@ https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg0
 http://88.212.15.50/live/test_nick_jr/playlist.m3u8
 #EXTINF:-1 group-title="Kids & Family",Nick Jr. Arabia
 http://85.237.89.159:3342/ar-s/Nick-jr/index.m3u8
+#EXTINF:-1 group-title="Kids & Family",Nick Jr. Pluto TV
+https://jmp2.uk/plu-5ca6748a37b88b269472dad9.m3u8
 #EXTINF:-1 group-title="Kids & Family",Nick/Comedy Central +1
 http://90.183.52.46:4000/play/a046/index.m3u8
 #EXTINF:-1 group-title="Kids & Family",Nickelodeon
 https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php
 #EXTINF:-1 group-title="Kids & Family",Nickelodeon Arabia
 http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
+#EXTINF:-1 group-title="Kids & Family",Nickelodeon Pluto TV
+https://jmp2.uk/plu-5ca673e0d0bd6c2689c94ce3.m3u8
 #EXTINF:-1 group-title="Kids & Family",Nicktoons
 http://91.235.165.117:8001/play/a061/index.m3u8
 #EXTINF:-1 group-title="Kids & Family",Nicktoons Arabia
