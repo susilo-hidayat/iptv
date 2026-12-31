@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-31T06:26:51Z",
+  "generated_utc": "2026-12-31T19:53:40Z",
   "total_channels": 363,
   "by_category": {
-    "Indonesia - National TV": 21,
+    "Indonesia - National TV": 20,
     "Malaysia": 2,
     "Singapore": 3,
     "International - News": 11,
@@ -11,18 +11,18 @@
     "Nature, Wildlife & Environment": 7,
     "History & Civilization": 3,
     "Free Movies": 80,
-    "Free TV Series": 37,
+    "Free TV Series": 38,
     "Japanese Anime": 3,
     "Entertainment": 80,
     "Kids & Family": 68
   },
   "by_country": {
-    "ID": 21,
+    "ID": 20,
     "MY": 2,
     "SG": 3,
     "AU": 4,
-    "UK": 32,
-    "US": 195,
+    "UK": 31,
+    "US": 200,
     "CN": 4,
     "DE": 7,
     "PL": 8,
@@ -30,10 +30,10 @@
     "JP": 2,
     "IE": 1,
     "TR": 2,
-    "RO": 8,
+    "RO": 7,
     "IN": 8,
     "NL": 4,
-    "BG": 6,
+    "BG": 7,
     "HU": 3,
     "CA": 8,
     "ES": 4,
@@ -50,7 +50,6 @@
     "AE": 6,
     "CO": 1,
     "SA": 2,
-    "UA": 2,
     "AR": 1,
     "RS": 1,
     "KR": 1,
@@ -59,19 +58,19 @@
     "BS": 1,
     "KE": 1,
     "SK": 1,
-    "CZ": 2
+    "CZ": 1
   },
   "excluded": {
     "not_curated_international": 25169,
-    "no_stream_candidates": 3701,
-    "geo_labelled_or_other_language": 1587,
+    "no_stream_candidates": 3704,
+    "geo_labelled_or_other_language": 1583,
     "closed_or_nsfw": 616,
     "blocked_by_user": 1,
     "no_category": 312,
     "radio_or_bad_name": 27,
     "asean_not_allowlisted": 158,
-    "duplicate_channel": 30,
-    "over_limit": 71
+    "duplicate_channel": 28,
+    "over_limit": 72
   },
   "source_failures": {},
   "national_not_published": {
@@ -95,6 +94,9 @@
     ],
     "RTV": [
       "tanpa link layak"
+    ],
+    "TVRI World": [
+      "http_502"
     ]
   },
   "national_unverified": [
@@ -111,19 +113,19 @@
     "Trans7"
   ],
   "failed_stream_tests": {
-    "no_candidate_passed_playback_test": 793,
-    "http_429": 155,
+    "no_candidate_passed_playback_test": 808,
+    "http_429": 157,
     "http_401": 1,
-    "http_403": 8,
-    "ReadTimeout": 12,
+    "http_403": 7,
+    "http_404": 10,
     "ConnectTimeout": 19,
     "not_recognized_media": 4,
     "ConnectionError": 16,
     "http_400": 1,
-    "http_502": 3,
-    "http_404": 5,
+    "ReadTimeout": 7,
+    "http_503": 1,
     "media_http_404": 2,
-    "segment_http_403": 2,
+    "segment_http_403": 1,
     "http_451": 1
   },
   "validation_note": "Tests ran from GitHub-hosted runner, not from Indonesia. A passing probe confirms playlist/segment access at test time, not guaranteed zero buffering."
