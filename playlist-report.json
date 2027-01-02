@@ -1,28 +1,28 @@
 {
-  "generated_utc": "2027-01-01T19:55:05Z",
-  "total_channels": 360,
+  "generated_utc": "2027-01-02T06:23:44Z",
+  "total_channels": 361,
   "by_category": {
-    "Indonesia - National TV": 20,
+    "Indonesia - National TV": 21,
     "Malaysia": 2,
     "Singapore": 3,
     "International - News": 11,
-    "Documentary & Knowledge": 41,
+    "Documentary & Knowledge": 43,
     "Science & Technology": 6,
     "Nature, Wildlife & Environment": 7,
     "History & Civilization": 3,
     "Free Movies": 80,
-    "Free TV Series": 37,
+    "Free TV Series": 38,
     "Japanese Anime": 3,
     "Entertainment": 80,
-    "Kids & Family": 67
+    "Kids & Family": 64
   },
   "by_country": {
-    "ID": 20,
+    "ID": 21,
     "MY": 2,
     "SG": 3,
     "AU": 4,
-    "UK": 31,
-    "US": 199,
+    "UK": 33,
+    "US": 198,
     "CN": 4,
     "DE": 7,
     "PL": 8,
@@ -44,11 +44,13 @@
     "BR": 1,
     "MX": 1,
     "IL": 3,
+    "IR": 1,
     "PK": 2,
     "AE": 6,
     "CO": 1,
     "SA": 2,
-    "RO": 5,
+    "RO": 2,
+    "UA": 1,
     "AR": 1,
     "RS": 1,
     "GH": 1,
@@ -62,15 +64,15 @@
   },
   "excluded": {
     "not_curated_international": 25175,
-    "no_stream_candidates": 3691,
-    "geo_labelled_or_other_language": 1586,
+    "no_stream_candidates": 3710,
+    "geo_labelled_or_other_language": 1570,
     "closed_or_nsfw": 622,
     "blocked_by_user": 1,
     "no_category": 312,
     "radio_or_bad_name": 27,
     "asean_not_allowlisted": 158,
-    "duplicate_channel": 26,
-    "over_limit": 76
+    "duplicate_channel": 29,
+    "over_limit": 77
   },
   "source_failures": {},
   "national_not_published": {
@@ -88,9 +90,6 @@
     ],
     "Mentari TV": [
       "tanpa link layak"
-    ],
-    "Metro TV": [
-      "media_http_404"
     ],
     "MNCTV": [
       "tanpa link layak"
@@ -113,17 +112,16 @@
     "Trans7"
   ],
   "failed_stream_tests": {
-    "no_candidate_passed_playback_test": 802,
-    "http_429": 162,
+    "no_candidate_passed_playback_test": 794,
+    "http_429": 161,
     "http_401": 1,
-    "http_403": 7,
-    "ReadTimeout": 12,
-    "ConnectTimeout": 19,
+    "http_403": 8,
+    "ReadTimeout": 9,
+    "ConnectTimeout": 18,
     "not_recognized_media": 4,
     "ConnectionError": 15,
     "http_400": 1,
-    "http_503": 1,
-    "http_404": 6,
+    "http_404": 4,
     "media_http_404": 2,
     "segment_http_403": 1,
     "http_451": 1
